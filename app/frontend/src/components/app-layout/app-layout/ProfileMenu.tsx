@@ -109,7 +109,7 @@ export const ProfileMenu: React.FC<ProfileMenuProps> = ({
                     <DropdownMenuItem
                       key={language.code}
                       className={cn("cursor-pointer gap-2 pl-7", active && "bg-muted font-medium")}
-                      onSelect={() => void changeLanguage(language.code, "wildfire-app_language")}
+                      onSelect={() => void changeLanguage(language.code, "ccus-app_language")}
                     >
                       <span aria-hidden className="text-sm leading-none">{language.flag}</span>
                       <span className="min-w-0 flex-1 truncate">{language.nativeName}</span>

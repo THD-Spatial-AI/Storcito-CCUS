@@ -77,7 +77,7 @@ export const AppLayoutSidebar: React.FC<AppLayoutSidebarProps> = ({
       navigateHome?.();
     }
   };
-  const flame = <img src="/images/logo/storcito-flame.png" alt="" className="size-6 object-contain brightness-[0.6] saturate-150" />;
+  const appName = t("common.appName", "CCUS Assessment");
   const divider = <div className={cn("h-px bg-border", expanded ? "mx-1 w-auto" : "w-6")} />;
 
   return (
@@ -90,8 +90,8 @@ export const AppLayoutSidebar: React.FC<AppLayoutSidebarProps> = ({
             <>
               <div className="flex min-w-0 items-center gap-1.5">
                 <a href="/" onClick={goHome} className="flex min-w-0 items-center gap-2 rounded-lg px-1 py-1 hover:bg-accent">
-                  <span className="flex size-8 shrink-0 items-center justify-center">{flame}</span>
-                  <span className="truncate text-[15px] font-semibold tracking-tight text-foreground">Storcito</span>
+                  <img src="/images/logo/app-logo.png" alt="STORCITO" className="h-4 w-auto object-contain dark:invert" />
+                  <span className="truncate text-[10px] font-semibold uppercase tracking-[0.12em] text-amber-600 dark:text-amber-400">CCUS</span>
                 </a>
                 {/* version beside name */}
                 <WhatsNewDialog version={APP_VERSION} />
@@ -112,19 +112,19 @@ export const AppLayoutSidebar: React.FC<AppLayoutSidebarProps> = ({
             </>
           ) : (
             <>
-              {/* flame goes home */}
+              {/* monogram goes home */}
               <Tooltip>
                 <TooltipTrigger asChild>
                   <a
                     href="/"
                     onClick={goHome}
-                    aria-label={t("common.appName", "Wildfire Risk Assessment")}
+                    aria-label={appName}
                     className="flex size-9 items-center justify-center rounded-xl border border-border bg-background shadow-sm transition-colors hover:bg-accent"
                   >
-                    {flame}
+                    <span aria-hidden className="text-base font-bold leading-none text-[#57507f] dark:text-violet-300">S</span>
                   </a>
                 </TooltipTrigger>
-                <TooltipContent side="right">Storcito</TooltipContent>
+                <TooltipContent side="right">{appName}</TooltipContent>
               </Tooltip>
               {/* visible open button */}
               <Tooltip>
