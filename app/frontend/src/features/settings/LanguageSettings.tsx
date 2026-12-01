@@ -17,8 +17,9 @@ const LanguageSettings: React.FC = () => {
     return 'border-gray-200 dark:border-gray-700 bg-background hover:border-gray-400 dark:hover:border-gray-500 hover:bg-gray-50 dark:hover:bg-gray-800';
   };
 
+  // two compact columns
   return (
-    <div className="space-y-1.5">
+    <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
       {languages.map((language) => (
         <button
           key={language.code}
