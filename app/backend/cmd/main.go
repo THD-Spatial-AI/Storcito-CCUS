@@ -10,6 +10,7 @@ import (
 
 	"go.uber.org/automaxprocs/maxprocs"
 
+	"spatialhub_backend/internal/adoptnet0"
 	"spatialhub_backend/internal/apitoken"
 	"spatialhub_backend/internal/cache"
 	"spatialhub_backend/internal/config"
@@ -301,7 +302,7 @@ func buildRouteDeps(cfg *config.Config, deps *AppDependencies) routes.Deps {
 		ModelHandler:               modelHandler,
 		GeocodingHandler:           geocodingHandler,
 		WebserviceClient:           deps.WebserviceClient,
-		CO2NodesHandler:            co2nodeshandler.NewHandler(deps.DB, storeco2client.NewClient(cfg.StoreCO2URL)),
+		CO2NodesHandler:            co2nodeshandler.NewHandler(deps.DB, storeco2client.NewClient(cfg.StoreCO2URL), adoptnet0.NewClient(cfg.AdoptNet0URL)),
 		RoutingHandler:             routinghandler.NewHandler(deps.DB, routing.NewRunner(storeco2client.NewClient(cfg.StoreCO2URL))),
 		CO2SourcesHandler:          co2sourceshandler.NewHandler(storeco2client.NewClient(cfg.StoreCO2URL)),
 		SurveyHandler:              surveyhandler.NewHandler(loadSurvey(cfg.SurveyDataDir)),

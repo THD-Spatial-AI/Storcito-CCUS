@@ -17,6 +17,7 @@ import (
 	"platform.local/common/pkg/httputil"
 	"platform.local/common/pkg/models"
 
+	"spatialhub_backend/internal/adoptnet0"
 	"spatialhub_backend/internal/storeco2"
 )
 
@@ -60,13 +61,15 @@ func cleanState(state *string, countryCode *string) *string {
 
 // Serves node catalogue.
 type Handler struct {
-	db    *gorm.DB
-	store *storeco2.Client
+	db         *gorm.DB
+	store      *storeco2.Client
+	adopt      *adoptnet0.Client
+	adoptCache adoptCache
 }
 
 // NewHandler builds it.
-func NewHandler(db *gorm.DB, store *storeco2.Client) *Handler {
-	return &Handler{db: db, store: store}
+func NewHandler(db *gorm.DB, store *storeco2.Client, adopt *adoptnet0.Client) *Handler {
+	return &Handler{db: db, store: store, adopt: adopt}
 }
 
 // List catalogue nodes.
