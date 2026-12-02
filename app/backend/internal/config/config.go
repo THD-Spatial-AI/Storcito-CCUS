@@ -13,6 +13,8 @@ const (
 	defaultGeoserverURL  = "http://localhost:8083"
 	defaultStoreCO2Host  = "localhost"
 	defaultStoreCO2Port  = "8020"
+	defaultAdoptNet0Host = "localhost"
+	defaultAdoptNet0Port = "8030"
 )
 
 type Config struct {
@@ -24,6 +26,7 @@ type Config struct {
 	GeoserverServiceURL  string // GeoServer control plane.
 	GeoserverPublicURL   string // Public WMS URL.
 	StoreCO2URL          string // STORE_CO2 API.
+	AdoptNet0URL         string // AdOpT service.
 	SurveyDataDir        string // RUB survey sheets.
 	CallbackSecret       string // Callback secret.
 }
@@ -42,6 +45,7 @@ func LoadFromEnv() (*Config, error) {
 		GeoserverServiceURL:  platformconfig.GetEnv("GEOSERVER_SERVICE_URL", defaultGeoserverURL),
 		GeoserverPublicURL:   platformconfig.GetEnv("GEOSERVER_PUBLIC_URL", defaultGeoserverURL),
 		StoreCO2URL:          storeCO2URL(),
+		AdoptNet0URL:         adoptNet0URL(),
 		SurveyDataDir:        strings.TrimSpace(os.Getenv("SURVEY_DATA_DIR")),
 		CallbackSecret:       os.Getenv("CALLBACK_SECRET"),
 	}, nil
@@ -70,5 +74,15 @@ func storeCO2URL() string {
 	}
 	host := platformconfig.GetEnv("STORECO2_HOST", defaultStoreCO2Host)
 	port := platformconfig.GetEnv("STORECO2_PORT", defaultStoreCO2Port)
+	return fmt.Sprintf("http://%s:%s", host, port)
+}
+
+// adoptNet0URL prefers ADOPTNET0_URL.
+func adoptNet0URL() string {
+	if url := strings.TrimSpace(os.Getenv("ADOPTNET0_URL")); url != "" {
+		return strings.TrimRight(url, "/")
+	}
+	host := platformconfig.GetEnv("ADOPTNET0_HOST", defaultAdoptNet0Host)
+	port := platformconfig.GetEnv("ADOPTNET0_PORT", defaultAdoptNet0Port)
 	return fmt.Sprintf("http://%s:%s", host, port)
 }
