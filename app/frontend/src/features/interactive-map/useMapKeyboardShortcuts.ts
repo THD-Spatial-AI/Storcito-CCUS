@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import type { Map as OlMap } from 'ol';
+import { motionMs } from "@/lib/motion";
 
 interface Options {
   /** New-model shortcut. */
@@ -58,23 +59,23 @@ export function useMapKeyboardShortcuts(
       switch (event.key) {
         case '+':
         case '=':
-          view.animate({ zoom: zoom + ZOOM_STEP, duration: 200 });
+          view.animate({ zoom: zoom + ZOOM_STEP, duration: motionMs(200) });
           break;
         case '-':
         case '_':
-          view.animate({ zoom: zoom - ZOOM_STEP, duration: 200 });
+          view.animate({ zoom: zoom - ZOOM_STEP, duration: motionMs(200) });
           break;
         case 'ArrowLeft':
-          view.animate({ center: [center[0] - panX, center[1]], duration: 200 });
+          view.animate({ center: [center[0] - panX, center[1]], duration: motionMs(200) });
           break;
         case 'ArrowRight':
-          view.animate({ center: [center[0] + panX, center[1]], duration: 200 });
+          view.animate({ center: [center[0] + panX, center[1]], duration: motionMs(200) });
           break;
         case 'ArrowUp':
-          view.animate({ center: [center[0], center[1] + panY], duration: 200 });
+          view.animate({ center: [center[0], center[1] + panY], duration: motionMs(200) });
           break;
         case 'ArrowDown':
-          view.animate({ center: [center[0], center[1] - panY], duration: 200 });
+          view.animate({ center: [center[0], center[1] - panY], duration: motionMs(200) });
           break;
         case 'n':
         case 'N':
