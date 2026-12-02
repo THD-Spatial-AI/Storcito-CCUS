@@ -8,6 +8,7 @@ interface BrowserNotification {
   type: 'success' | 'error' | 'info' | 'warning';
   read: boolean;
   created_at: string;
+  model_id?: number;
 }
 
 interface InAppNotification {
@@ -16,6 +17,7 @@ interface InAppNotification {
   message: string;
   type: 'success' | 'error' | 'info' | 'warning';
   timestamp: Date;
+  modelId?: number;
 }
 
 const NOTIFICATION_ICON = '/images/logo/app-logo.png';
@@ -100,6 +102,7 @@ export const useBrowserNotifications = (enabled: boolean, useInAppPanel = true) 
           message: notification.message,
           type: notification.type,
           timestamp: new Date(),
+          modelId: notification.model_id,
         });
       }
 

@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import type { QueryClient } from "@tanstack/react-query";
-import { useEffect } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { notificationsService } from "@/features/notifications/services/notifications";
 import { subscribeToNotificationStream } from "@/features/notifications/services/notificationStream";
 
@@ -138,3 +138,46 @@ export const useClearAllNotificationsMutation = () =>
     () => notificationsService.clearAll(),
     (old) => ({ ...old, notifications: [] }),
   );
+
+export type NotificationTab = "all" | "model" | "system";
+
+// maintenance is system
+export const isSystemNotification = (n: Notification) => n.type === "maintenance" || Boolean(n.service);
+
+/** tab filter actions */
+export function useNotificationTabs(notifications: Notification[]) {
+  const [tab, setTab] = useState<NotificationTab>("all");
+  const markOne = useMarkNotificationReadMutation();
+  const markAll = useMarkAllNotificationsReadMutation();
+
+  const visible = useMemo(
+    () => (tab === "all" ? notifications : notifications.filter((n) => (tab === "system") === isSystemNotification(n))),
+    [notifications, tab],
+  );
+  const unread = useMemo(() => {
+    const open = notifications.filter((n) => !n.read);
+    const system = open.filter(isSystemNotification).length;
+    return { all: open.length, model: open.length - system, system };
+  }, [notifications]);
+
+  // only this tab
+  const markVisibleRead = async () => {
+    try {
+      if (tab === "all") await markAll.mutateAsync();
+      else await Promise.all(visible.filter((n) => !n.read).map((n) => markOne.mutateAsync(n.id)));
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Failed to mark as read:", error);
+    }
+  };
+
+  const markRead = async (id: number | string) => {
+    try {
+      await markOne.mutateAsync(id);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Failed to mark as read:", error);
+    }
+  };
+
+  // server clears everything
+  return { tab, setTab, visible, unread, markRead, markVisibleRead, canClear: tab === "all" };
+}
