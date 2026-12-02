@@ -46,7 +46,12 @@ export function ModelStatusTabs({
 	return (
 		<div className="flex flex-wrap items-center gap-x-1 gap-y-2 border-b border-border px-2 sm:px-3">
 			{/* Tour target: the tabs only, not the full-width row. */}
-			<div data-tour="status-tabs" className="flex flex-wrap items-center gap-x-1 gap-y-2">
+			<div
+				data-tour="status-tabs"
+				role="group"
+				aria-label={t("model.statusFilter", "Filter by status")}
+				className="flex flex-wrap items-center gap-x-1 gap-y-2"
+			>
 			{tabs.map((tab) => {
 				const isActive = activeTab === tab;
 				const isEmpty = statsLoaded && countOf(tab) === 0;
