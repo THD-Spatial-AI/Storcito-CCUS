@@ -232,6 +232,10 @@ jobs:
           echo '=== [PROD] Building CCUS App image ==='
           docker build --no-cache --provenance=false --sbom=false \
             --build-arg VITE_CARTO_BASEMAP_API_KEY="${{ secrets.VITE_CARTO_BASEMAP_API_KEY }}" \
+            --build-arg VITE_WORKSHOP_MODE="${{ vars.VITE_WORKSHOP_MODE || 'false' }}" \
+            --build-arg VITE_FEEDBACK_API_URL="${{ vars.VITE_FEEDBACK_API_URL || '/feedback-api' }}" \
+            --build-arg VITE_WORKSHOP_TOKEN="${{ secrets.WORKSHOP_TOKEN }}" \
+            --build-arg VITE_WORKSHOP_TAG="${{ vars.VITE_WORKSHOP_TAG }}" \
             -t "${APP_IMAGE}" -f app/backend/Dockerfile .
           docker image prune -f
           echo '=== [PROD] Build complete ==='

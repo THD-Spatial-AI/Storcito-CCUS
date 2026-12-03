@@ -43,6 +43,11 @@ RUN npm ci --legacy-peer-deps || npm install --legacy-peer-deps
 COPY app/frontend .
 # Basemap key.
 ARG VITE_CARTO_BASEMAP_API_KEY=
+# Workshop feedback overlay.
+ARG VITE_WORKSHOP_MODE=false
+ARG VITE_FEEDBACK_API_URL=/feedback-api
+ARG VITE_WORKSHOP_TOKEN=
+ARG VITE_WORKSHOP_TAG=
 RUN npm run build
 
 # Ubuntu runtime image.
