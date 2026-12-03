@@ -2604,6 +2604,14 @@
         "noData": "No AdOpT data for this site",
         "emitter": "Emitter",
         "sink": "Sink"
+      },
+      "region": {
+        "question": "Which region?",
+        "info": "AdOpT takes every emitter in these regions, so the sites from step 2 only help to find the codes.",
+        "level": "NUTS level",
+        "fromSelection": "Regions of your selected sites:",
+        "placeholder": "Other code, e.g. NL13",
+        "addCode": "Add a NUTS code"
       }
     },
     "layer5": {

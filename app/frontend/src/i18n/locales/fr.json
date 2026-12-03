@@ -2600,6 +2600,14 @@
         "noData": "Pas de données AdOpT pour ce site",
         "emitter": "Émetteur",
         "sink": "Puits"
+      },
+      "region": {
+        "question": "Quelle région ?",
+        "info": "AdOpT prend tous les émetteurs de ces régions ; les sites de l'étape 2 servent seulement à trouver les codes.",
+        "level": "Niveau NUTS",
+        "fromSelection": "Régions de vos sites choisis :",
+        "placeholder": "Autre code, p. ex. NL13",
+        "addCode": "Ajouter un code NUTS"
       }
     },
     "layer5": {

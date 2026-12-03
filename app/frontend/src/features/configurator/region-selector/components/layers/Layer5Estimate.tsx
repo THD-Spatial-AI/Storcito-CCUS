@@ -9,6 +9,7 @@ import { LayerShell } from "./shared/LayerShell";
 import { QuestionSection } from "../wizard";
 import { CaseTypePicker } from "./estimate/CaseTypePicker";
 import { SitePicker } from "./estimate/SitePicker";
+import { RegionPicker } from "./estimate/RegionPicker";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
@@ -54,6 +55,19 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = ({ ctx }) => {
               description={sitesHint[application]}
             >
               <SitePicker selectedNodeIds={ctx.state.selectedNodeIds} application={application} />
+            </QuestionSection>
+          )}
+          {application === "region" && (
+            <QuestionSection
+              compact
+              index={2}
+              title={t("configurator.estimate.region.question", "Which region?")}
+              description={t(
+                "configurator.estimate.region.info",
+                "AdOpT takes every emitter in these regions, so the sites from step 2 only help to find the codes.",
+              )}
+            >
+              <RegionPicker selectedNodeIds={ctx.state.selectedNodeIds} />
             </QuestionSection>
           )}
         </div>

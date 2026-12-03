@@ -2600,6 +2600,14 @@
         "noData": "Sin datos de AdOpT para este emplazamiento",
         "emitter": "Emisor",
         "sink": "Sumidero"
+      },
+      "region": {
+        "question": "¿Qué región?",
+        "info": "AdOpT toma todos los emisores de estas regiones; los emplazamientos del paso 2 solo ayudan a encontrar los códigos.",
+        "level": "Nivel NUTS",
+        "fromSelection": "Regiones de sus emplazamientos elegidos:",
+        "placeholder": "Otro código, p. ej. NL13",
+        "addCode": "Añadir un código NUTS"
       }
     },
     "layer5": {

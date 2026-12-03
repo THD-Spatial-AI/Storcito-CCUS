@@ -2596,6 +2596,14 @@
         "noData": "Sem dados AdOpT para este local",
         "emitter": "Emissor",
         "sink": "Sumidouro"
+      },
+      "region": {
+        "question": "Que região?",
+        "info": "O AdOpT usa todos os emissores destas regiões; os locais do passo 2 só ajudam a encontrar os códigos.",
+        "level": "Nível NUTS",
+        "fromSelection": "Regiões dos seus locais escolhidos:",
+        "placeholder": "Outro código, p. ex. NL13",
+        "addCode": "Adicionar um código NUTS"
       }
     },
     "layer5": {

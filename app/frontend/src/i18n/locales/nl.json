@@ -2614,6 +2614,14 @@
         "noData": "Geen AdOpT-gegevens voor deze locatie",
         "emitter": "Uitstoter",
         "sink": "Opslaglocatie"
+      },
+      "region": {
+        "question": "Welke regio?",
+        "info": "AdOpT neemt alle uitstoters in deze regio's, de locaties uit stap 2 helpen alleen om de codes te vinden.",
+        "level": "NUTS-niveau",
+        "fromSelection": "Regio's van uw gekozen locaties:",
+        "placeholder": "Andere code, bijv. NL13",
+        "addCode": "NUTS-code toevoegen"
       }
     },
     "layer5": {

@@ -2610,6 +2610,14 @@
         "noData": "Brak danych AdOpT dla tej lokalizacji",
         "emitter": "Źródło",
         "sink": "Odbiornik"
+      },
+      "region": {
+        "question": "Który region?",
+        "info": "AdOpT bierze wszystkie źródła w tych regionach, lokalizacje z kroku 2 pomagają tylko znaleźć kody.",
+        "level": "Poziom NUTS",
+        "fromSelection": "Regiony Twoich wybranych lokalizacji:",
+        "placeholder": "Inny kod, np. NL13",
+        "addCode": "Dodaj kod NUTS"
       }
     },
     "layer5": {

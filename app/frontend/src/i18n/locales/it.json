@@ -2606,6 +2606,14 @@
         "noData": "Nessun dato AdOpT per questo sito",
         "emitter": "Emettitore",
         "sink": "Pozzo"
+      },
+      "region": {
+        "question": "Quale regione?",
+        "info": "AdOpT prende tutti gli emettitori di queste regioni, i siti del passo 2 servono solo a trovare i codici.",
+        "level": "Livello NUTS",
+        "fromSelection": "Regioni dei tuoi siti scelti:",
+        "placeholder": "Altro codice, es. NL13",
+        "addCode": "Aggiungi un codice NUTS"
       }
     },
     "layer5": {

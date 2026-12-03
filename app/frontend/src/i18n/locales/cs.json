@@ -2610,6 +2610,14 @@
         "noData": "Pro tuto lokalitu nejsou data AdOpT",
         "emitter": "Zdroj",
         "sink": "Jímka"
+      },
+      "region": {
+        "question": "Který region?",
+        "info": "AdOpT vezme všechny zdroje v těchto regionech, lokality z kroku 2 jen pomáhají najít kódy.",
+        "level": "Úroveň NUTS",
+        "fromSelection": "Regiony vašich vybraných lokalit:",
+        "placeholder": "Jiný kód, např. NL13",
+        "addCode": "Přidat kód NUTS"
       }
     },
     "layer5": {

@@ -2604,6 +2604,14 @@
         "noData": "Ingen AdOpT-data for dette stedet",
         "emitter": "Utslippskilde",
         "sink": "Mottaker"
+      },
+      "region": {
+        "question": "Hvilken region?",
+        "info": "AdOpT tar med alle utslippskilder i disse regionene, stedene fra steg 2 hjelper bare med å finne kodene.",
+        "level": "NUTS-nivå",
+        "fromSelection": "Regioner for stedene du har valgt:",
+        "placeholder": "Annen kode, f.eks. NL13",
+        "addCode": "Legg til en NUTS-kode"
       }
     },
     "layer5": {

@@ -2604,6 +2604,14 @@
         "noData": "Keine AdOpT-Daten für diesen Standort",
         "emitter": "Emittent",
         "sink": "Senke"
+      },
+      "region": {
+        "question": "Welche Region?",
+        "info": "AdOpT nimmt alle Emittenten in diesen Regionen, die Standorte aus Schritt 2 helfen nur, die Codes zu finden.",
+        "level": "NUTS-Ebene",
+        "fromSelection": "Regionen Ihrer ausgewählten Standorte:",
+        "placeholder": "Anderer Code, z. B. NL13",
+        "addCode": "NUTS-Code hinzufügen"
       }
     },
     "layer5": {
