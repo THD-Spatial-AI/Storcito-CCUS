@@ -22,6 +22,7 @@ import (
 	geocodinghandler "spatialhub_backend/internal/handler/geocoding"
 	grouphandler "spatialhub_backend/internal/handler/group"
 	notificationshandler "spatialhub_backend/internal/handler/notifications"
+	optimisationhandler "spatialhub_backend/internal/handler/optimisation"
 	routinghandler "spatialhub_backend/internal/handler/routing"
 	settingshandler "spatialhub_backend/internal/handler/settings"
 	surveyhandler "spatialhub_backend/internal/handler/survey"
@@ -303,6 +304,7 @@ func buildRouteDeps(cfg *config.Config, deps *AppDependencies) routes.Deps {
 		GeocodingHandler:           geocodingHandler,
 		WebserviceClient:           deps.WebserviceClient,
 		CO2NodesHandler:            co2nodeshandler.NewHandler(deps.DB, storeco2client.NewClient(cfg.StoreCO2URL), adoptnet0.NewClient(cfg.AdoptNet0URL)),
+		OptimisationHandler:        optimisationhandler.NewHandler(deps.DB, adoptnet0.NewClient(cfg.AdoptNet0URL)),
 		RoutingHandler:             routinghandler.NewHandler(deps.DB, routing.NewRunner(storeco2client.NewClient(cfg.StoreCO2URL))),
 		CO2SourcesHandler:          co2sourceshandler.NewHandler(storeco2client.NewClient(cfg.StoreCO2URL)),
 		SurveyHandler:              surveyhandler.NewHandler(loadSurvey(cfg.SurveyDataDir)),
