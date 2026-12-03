@@ -2594,6 +2594,18 @@
           "label": "Trova partner",
           "description": "Un sito, AdOpT cerca partner nei dintorni"
         }
+      },
+      "sites": {
+        "question": "Quali siti?",
+        "hintExisting": "Scegli almeno un emettitore e un pozzo.",
+        "hintPointToPoint": "Scegli un emettitore e un pozzo.",
+        "hintFindPartners": "Scegli un sito. Per un emettitore AdOpT cerca pozzi, per un pozzo cerca emettitori.",
+        "loading": "Verifica dei siti per cui AdOpT ha dati…",
+        "unavailable": "Il servizio AdOpT non è raggiungibile al momento. Riprova più tardi.",
+        "usable": "{{usable}} dei tuoi {{total}} siti hanno dati AdOpT.",
+        "noData": "Nessun dato AdOpT per questo sito",
+        "emitter": "Emettitore",
+        "sink": "Pozzo"
       }
     },
     "layer5": {

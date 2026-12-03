@@ -2584,6 +2584,18 @@
           "label": "Encontrar parceiros",
           "description": "Um local, o AdOpT procura parceiros à volta"
         }
+      },
+      "sites": {
+        "question": "Que locais?",
+        "hintExisting": "Escolha pelo menos um emissor e um sumidouro.",
+        "hintPointToPoint": "Escolha um emissor e um sumidouro.",
+        "hintFindPartners": "Escolha um local. Para um emissor o AdOpT procura sumidouros; para um sumidouro, emissores.",
+        "loading": "A verificar para que locais o AdOpT tem dados…",
+        "unavailable": "O serviço AdOpT não está acessível neste momento. Tente mais tarde.",
+        "usable": "{{usable}} dos seus {{total}} locais têm dados AdOpT.",
+        "noData": "Sem dados AdOpT para este local",
+        "emitter": "Emissor",
+        "sink": "Sumidouro"
       }
     },
     "layer5": {

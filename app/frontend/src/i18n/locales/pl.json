@@ -2598,6 +2598,18 @@
           "label": "Znajdź partnerów",
           "description": "Jedna lokalizacja, AdOpT szuka partnerów w okolicy"
         }
+      },
+      "sites": {
+        "question": "Które lokalizacje?",
+        "hintExisting": "Wybierz co najmniej jedno źródło i jeden odbiornik.",
+        "hintPointToPoint": "Wybierz jedno źródło i jeden odbiornik.",
+        "hintFindPartners": "Wybierz jedną lokalizację. Dla źródła AdOpT szuka odbiorników, dla odbiornika – źródeł.",
+        "loading": "Sprawdzanie, dla których lokalizacji AdOpT ma dane…",
+        "unavailable": "Usługa AdOpT jest teraz niedostępna. Spróbuj ponownie później.",
+        "usable": "{{usable}} z {{total}} Twoich lokalizacji ma dane AdOpT.",
+        "noData": "Brak danych AdOpT dla tej lokalizacji",
+        "emitter": "Źródło",
+        "sink": "Odbiornik"
       }
     },
     "layer5": {

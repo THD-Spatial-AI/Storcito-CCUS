@@ -2588,6 +2588,18 @@
           "label": "Buscar socios",
           "description": "Un emplazamiento, AdOpT busca socios a su alrededor"
         }
+      },
+      "sites": {
+        "question": "¿Qué emplazamientos?",
+        "hintExisting": "Elija al menos un emisor y un sumidero.",
+        "hintPointToPoint": "Elija un emisor y un sumidero.",
+        "hintFindPartners": "Elija un emplazamiento. Para un emisor AdOpT busca sumideros; para un sumidero, emisores.",
+        "loading": "Comprobando para qué emplazamientos tiene datos AdOpT…",
+        "unavailable": "El servicio AdOpT no está disponible ahora. Inténtelo más tarde.",
+        "usable": "{{usable}} de sus {{total}} emplazamientos tienen datos de AdOpT.",
+        "noData": "Sin datos de AdOpT para este emplazamiento",
+        "emitter": "Emisor",
+        "sink": "Sumidero"
       }
     },
     "layer5": {

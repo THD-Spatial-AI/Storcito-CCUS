@@ -2588,6 +2588,18 @@
           "label": "Trouver des partenaires",
           "description": "Un site, AdOpT cherche des partenaires autour"
         }
+      },
+      "sites": {
+        "question": "Quels sites ?",
+        "hintExisting": "Choisissez au moins un émetteur et un puits.",
+        "hintPointToPoint": "Choisissez un émetteur et un puits.",
+        "hintFindPartners": "Choisissez un site. Pour un émetteur, AdOpT cherche des puits ; pour un puits, des émetteurs.",
+        "loading": "Vérification des sites pour lesquels AdOpT a des données…",
+        "unavailable": "Le service AdOpT est injoignable pour le moment. Réessayez plus tard.",
+        "usable": "{{usable}} de vos {{total}} sites ont des données AdOpT.",
+        "noData": "Pas de données AdOpT pour ce site",
+        "emitter": "Émetteur",
+        "sink": "Puits"
       }
     },
     "layer5": {

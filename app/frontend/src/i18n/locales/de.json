@@ -2592,6 +2592,18 @@
           "label": "Partner finden",
           "description": "Ein Standort, AdOpT sucht Partner in der Umgebung"
         }
+      },
+      "sites": {
+        "question": "Welche Standorte?",
+        "hintExisting": "Wählen Sie mindestens einen Emittenten und eine Senke.",
+        "hintPointToPoint": "Wählen Sie einen Emittenten und eine Senke.",
+        "hintFindPartners": "Wählen Sie einen Standort. Bei einem Emittenten sucht AdOpT Senken, bei einer Senke Emittenten.",
+        "loading": "Prüfe, für welche Standorte AdOpT Daten hat…",
+        "unavailable": "Der AdOpT-Dienst ist gerade nicht erreichbar. Versuchen Sie es später erneut.",
+        "usable": "{{usable}} von Ihren {{total}} Standorten haben AdOpT-Daten.",
+        "noData": "Keine AdOpT-Daten für diesen Standort",
+        "emitter": "Emittent",
+        "sink": "Senke"
       }
     },
     "layer5": {

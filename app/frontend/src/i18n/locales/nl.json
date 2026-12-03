@@ -2602,6 +2602,18 @@
           "label": "Partners zoeken",
           "description": "Eén locatie, AdOpT zoekt partners in de buurt"
         }
+      },
+      "sites": {
+        "question": "Welke locaties?",
+        "hintExisting": "Kies minstens één uitstoter en één opslaglocatie.",
+        "hintPointToPoint": "Kies één uitstoter en één opslaglocatie.",
+        "hintFindPartners": "Kies één locatie. Bij een uitstoter zoekt AdOpT opslaglocaties, bij een opslaglocatie uitstoters.",
+        "loading": "Controleren voor welke locaties AdOpT gegevens heeft…",
+        "unavailable": "De AdOpT-dienst is nu niet bereikbaar. Probeer het later opnieuw.",
+        "usable": "{{usable}} van uw {{total}} locaties hebben AdOpT-gegevens.",
+        "noData": "Geen AdOpT-gegevens voor deze locatie",
+        "emitter": "Uitstoter",
+        "sink": "Opslaglocatie"
       }
     },
     "layer5": {

@@ -2592,6 +2592,18 @@
           "label": "Finn partnere",
           "description": "Ett sted, AdOpT ser etter partnere rundt det"
         }
+      },
+      "sites": {
+        "question": "Hvilke steder?",
+        "hintExisting": "Velg minst én utslippskilde og én mottaker.",
+        "hintPointToPoint": "Velg én utslippskilde og én mottaker.",
+        "hintFindPartners": "Velg ett sted. For en utslippskilde ser AdOpT etter mottakere, for en mottaker etter utslippskilder.",
+        "loading": "Sjekker hvilke steder AdOpT har data for…",
+        "unavailable": "AdOpT-tjenesten kan ikke nås akkurat nå. Prøv igjen senere.",
+        "usable": "{{usable}} av dine {{total}} steder har AdOpT-data.",
+        "noData": "Ingen AdOpT-data for dette stedet",
+        "emitter": "Utslippskilde",
+        "sink": "Mottaker"
       }
     },
     "layer5": {

@@ -3,18 +3,30 @@ import { Lock } from "lucide-react";
 import { useTranslation } from "@/i18n";
 import { useAuth } from "@/providers/auth-provider";
 import { hasMinimumAccessLevel } from "@/utils/access-level";
+import { useEstimateStore } from "@/features/optimisation";
 
 import { LayerShell } from "./shared/LayerShell";
 import { QuestionSection } from "../wizard";
 import { CaseTypePicker } from "./estimate/CaseTypePicker";
+import { SitePicker } from "./estimate/SitePicker";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
-export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = () => {
+export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = ({ ctx }) => {
   const { t } = useTranslation();
   const { user } = useAuth();
   // backend only lets experts in for now
   const isExpert = hasMinimumAccessLevel(user?.access_level, "expert");
+  const application = useEstimateStore((state) => state.application);
+
+  const sitesHint: Record<string, string> = {
+    existing_projects: t("configurator.estimate.sites.hintExisting", "Pick at least one emitter and one sink."),
+    point_to_point: t("configurator.estimate.sites.hintPointToPoint", "Pick one emitter and one sink."),
+    find_partners: t(
+      "configurator.estimate.sites.hintFindPartners",
+      "Pick one site. For an emitter AdOpT looks for sinks, for a sink it looks for emitters.",
+    ),
+  };
 
   return (
     <LayerShell
@@ -25,14 +37,26 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = () => {
       nextStepHint={t("configurator.estimate.nextStepHint", "Next we'll do a final review before saving.")}
     >
       {isExpert ? (
-        <QuestionSection
-          compact
-          index={1}
-          title={t("configurator.estimate.typeQuestion", "What do you want to estimate?")}
-          description={t("configurator.estimate.typeInfo", "Each type uses your sites in a different way.")}
-        >
-          <CaseTypePicker />
-        </QuestionSection>
+        <div className="space-y-6">
+          <QuestionSection
+            compact
+            index={1}
+            title={t("configurator.estimate.typeQuestion", "What do you want to estimate?")}
+            description={t("configurator.estimate.typeInfo", "Each type uses your sites in a different way.")}
+          >
+            <CaseTypePicker />
+          </QuestionSection>
+          {application && application !== "region" && (
+            <QuestionSection
+              compact
+              index={2}
+              title={t("configurator.estimate.sites.question", "Which sites?")}
+              description={sitesHint[application]}
+            >
+              <SitePicker selectedNodeIds={ctx.state.selectedNodeIds} application={application} />
+            </QuestionSection>
+          )}
+        </div>
       ) : (
         <div className="flex items-start gap-2 rounded-lg border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
           <Lock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />

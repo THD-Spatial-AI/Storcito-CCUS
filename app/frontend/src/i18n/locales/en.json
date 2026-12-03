@@ -2592,6 +2592,18 @@
           "label": "Find partners",
           "description": "One site, AdOpT looks for partners around it"
         }
+      },
+      "sites": {
+        "question": "Which sites?",
+        "hintExisting": "Pick at least one emitter and one sink.",
+        "hintPointToPoint": "Pick one emitter and one sink.",
+        "hintFindPartners": "Pick one site. For an emitter AdOpT looks for sinks, for a sink it looks for emitters.",
+        "loading": "Checking which sites AdOpT has data for…",
+        "unavailable": "The AdOpT service can't be reached right now. Try again later.",
+        "usable": "{{usable}} of your {{total}} sites have AdOpT data.",
+        "noData": "No AdOpT data for this site",
+        "emitter": "Emitter",
+        "sink": "Sink"
       }
     },
     "layer5": {

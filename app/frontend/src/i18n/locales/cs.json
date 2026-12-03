@@ -2598,6 +2598,18 @@
           "label": "Najít partnery",
           "description": "Jedna lokalita, AdOpT hledá partnery v okolí"
         }
+      },
+      "sites": {
+        "question": "Které lokality?",
+        "hintExisting": "Vyberte alespoň jeden zdroj a jednu jímku.",
+        "hintPointToPoint": "Vyberte jeden zdroj a jednu jímku.",
+        "hintFindPartners": "Vyberte jednu lokalitu. U zdroje AdOpT hledá jímky, u jímky zdroje.",
+        "loading": "Ověřuji, pro které lokality má AdOpT data…",
+        "unavailable": "Služba AdOpT je teď nedostupná. Zkuste to později.",
+        "usable": "{{usable}} z vašich {{total}} lokalit má data AdOpT.",
+        "noData": "Pro tuto lokalitu nejsou data AdOpT",
+        "emitter": "Zdroj",
+        "sink": "Jímka"
       }
     },
     "layer5": {
