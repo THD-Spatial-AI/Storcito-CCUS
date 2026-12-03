@@ -2622,6 +2622,34 @@
         "fromSelection": "Regio's van uw gekozen locaties:",
         "placeholder": "Andere code, bijv. NL13",
         "addCode": "NUTS-code toevoegen"
+      },
+      "options": {
+        "question": "Nog opties?",
+        "info": "Ongewijzigd gelden de standaardwaarden van het model.",
+        "modes": "Vervoerswijzen",
+        "mode": {
+          "pipeline": "Pijpleiding",
+          "road": "Weg",
+          "rail": "Spoor"
+        },
+        "sinks": "Opslaglocaties",
+        "storageOnly": "Alleen opslag",
+        "storageAndUtilisers": "Opslag en gebruikers",
+        "newConnections": "Verbindingen",
+        "newConnectionsHint": "Standaard worden alleen verbindingen gebruikt die al in STORE_CO2 bestaan. De meeste paren locaties hebben er geen, en de controle meldt dat dan.",
+        "allowNew": "Nieuwe verbindingen toestaan",
+        "ruralOnly": "Alleen landelijke locaties",
+        "storageAnywhere": "Opslag buiten de regio is toegestaan",
+        "minEmitter": "Kleinste uitstoter (t CO₂/jaar)",
+        "maxKm": "Langste verbinding (km)",
+        "maxKmHint": "Leeg betekent geen limiet.",
+        "partnerKinds": "Partneropslaglocaties",
+        "partnerKindsHint": "Alleen gebruikt als de locatie een uitstoter is.",
+        "sinkKind": {
+          "storage": "Opslag",
+          "export_terminal": "Exportterminal",
+          "utiliser": "Gebruiker"
+        }
       }
     },
     "layer5": {

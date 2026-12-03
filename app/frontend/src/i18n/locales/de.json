@@ -2612,6 +2612,34 @@
         "fromSelection": "Regionen Ihrer ausgewählten Standorte:",
         "placeholder": "Anderer Code, z. B. NL13",
         "addCode": "NUTS-Code hinzufügen"
+      },
+      "options": {
+        "question": "Weitere Optionen?",
+        "info": "Unverändert gelten die Standardwerte des Modells.",
+        "modes": "Transportarten",
+        "mode": {
+          "pipeline": "Pipeline",
+          "road": "Straße",
+          "rail": "Bahn"
+        },
+        "sinks": "Senken",
+        "storageOnly": "Nur Speicherung",
+        "storageAndUtilisers": "Speicherung und Nutzer",
+        "newConnections": "Verbindungen",
+        "newConnectionsHint": "Standardmäßig werden nur Verbindungen genutzt, die es in STORE_CO2 schon gibt. Die meisten Standortpaare haben keine, das zeigt die Prüfung dann an.",
+        "allowNew": "Neue Verbindungen erlauben",
+        "ruralOnly": "Nur ländliche Standorte",
+        "storageAnywhere": "Speicherung außerhalb der Region ist erlaubt",
+        "minEmitter": "Kleinster Emittent (t CO₂/Jahr)",
+        "maxKm": "Längste Verbindung (km)",
+        "maxKmHint": "Leer bedeutet keine Grenze.",
+        "partnerKinds": "Partnersenken",
+        "partnerKindsHint": "Gilt nur, wenn der Standort ein Emittent ist.",
+        "sinkKind": {
+          "storage": "Speicher",
+          "export_terminal": "Exportterminal",
+          "utiliser": "Nutzer"
+        }
       }
     },
     "layer5": {

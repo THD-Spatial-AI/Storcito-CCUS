@@ -2618,6 +2618,34 @@
         "fromSelection": "Regiony Twoich wybranych lokalizacji:",
         "placeholder": "Inny kod, np. NL13",
         "addCode": "Dodaj kod NUTS"
+      },
+      "options": {
+        "question": "Jakieś opcje?",
+        "info": "Bez zmian obowiązują domyślne wartości modelu.",
+        "modes": "Rodzaje transportu",
+        "mode": {
+          "pipeline": "Rurociąg",
+          "road": "Droga",
+          "rail": "Kolej"
+        },
+        "sinks": "Odbiorniki",
+        "storageOnly": "Tylko składowanie",
+        "storageAndUtilisers": "Składowanie i odbiorcy",
+        "newConnections": "Połączenia",
+        "newConnectionsHint": "Domyślnie używane są tylko połączenia, które już istnieją w STORE_CO2. Większość par lokalizacji ich nie ma i sprawdzenie to pokaże.",
+        "allowNew": "Zezwól na nowe połączenia",
+        "ruralOnly": "Tylko lokalizacje wiejskie",
+        "storageAnywhere": "Składowanie poza regionem jest dozwolone",
+        "minEmitter": "Najmniejsze źródło (t CO₂/rok)",
+        "maxKm": "Najdłuższe połączenie (km)",
+        "maxKmHint": "Puste oznacza brak limitu.",
+        "partnerKinds": "Odbiorniki partnerskie",
+        "partnerKindsHint": "Używane tylko, gdy lokalizacja jest źródłem.",
+        "sinkKind": {
+          "storage": "Składowisko",
+          "export_terminal": "Terminal eksportowy",
+          "utiliser": "Odbiorca"
+        }
       }
     },
     "layer5": {

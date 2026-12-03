@@ -2604,6 +2604,34 @@
         "fromSelection": "Regiões dos seus locais escolhidos:",
         "placeholder": "Outro código, p. ex. NL13",
         "addCode": "Adicionar um código NUTS"
+      },
+      "options": {
+        "question": "Alguma opção?",
+        "info": "Se não os alterar, usam-se os valores predefinidos do modelo.",
+        "modes": "Modos de transporte",
+        "mode": {
+          "pipeline": "Gasoduto",
+          "road": "Estrada",
+          "rail": "Ferrovia"
+        },
+        "sinks": "Sumidouros",
+        "storageOnly": "Só armazenamento",
+        "storageAndUtilisers": "Armazenamento e utilizadores",
+        "newConnections": "Ligações",
+        "newConnectionsHint": "Por predefinição só se usam ligações que já existem no STORE_CO2. A maioria dos pares de locais não tem nenhuma, e a verificação vai indicá-lo.",
+        "allowNew": "Permitir novas ligações",
+        "ruralOnly": "Só locais rurais",
+        "storageAnywhere": "É permitido armazenamento fora da região",
+        "minEmitter": "Menor emissor (t CO₂/ano)",
+        "maxKm": "Ligação mais longa (km)",
+        "maxKmHint": "Vazio significa sem limite.",
+        "partnerKinds": "Sumidouros parceiros",
+        "partnerKindsHint": "Só se usa se o local for um emissor.",
+        "sinkKind": {
+          "storage": "Armazenamento",
+          "export_terminal": "Terminal de exportação",
+          "utiliser": "Utilizador"
+        }
       }
     },
     "layer5": {

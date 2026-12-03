@@ -2614,6 +2614,34 @@
         "fromSelection": "Regioni dei tuoi siti scelti:",
         "placeholder": "Altro codice, es. NL13",
         "addCode": "Aggiungi un codice NUTS"
+      },
+      "options": {
+        "question": "Qualche opzione?",
+        "info": "Se non li cambi, valgono i valori predefiniti del modello.",
+        "modes": "Modalità di trasporto",
+        "mode": {
+          "pipeline": "Condotta",
+          "road": "Strada",
+          "rail": "Ferrovia"
+        },
+        "sinks": "Pozzi",
+        "storageOnly": "Solo stoccaggio",
+        "storageAndUtilisers": "Stoccaggio e utilizzatori",
+        "newConnections": "Collegamenti",
+        "newConnectionsHint": "Di default si usano solo i collegamenti che esistono già in STORE_CO2. La maggior parte delle coppie di siti non ne ha, e la verifica lo segnalerà.",
+        "allowNew": "Consenti nuovi collegamenti",
+        "ruralOnly": "Solo siti rurali",
+        "storageAnywhere": "Lo stoccaggio fuori dalla regione è consentito",
+        "minEmitter": "Emettitore più piccolo (t CO₂/anno)",
+        "maxKm": "Collegamento più lungo (km)",
+        "maxKmHint": "Vuoto significa nessun limite.",
+        "partnerKinds": "Pozzi partner",
+        "partnerKindsHint": "Usato solo se il sito è un emettitore.",
+        "sinkKind": {
+          "storage": "Stoccaggio",
+          "export_terminal": "Terminale di esportazione",
+          "utiliser": "Utilizzatore"
+        }
       }
     },
     "layer5": {

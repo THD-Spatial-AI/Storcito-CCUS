@@ -10,6 +10,7 @@ import { QuestionSection } from "../wizard";
 import { CaseTypePicker } from "./estimate/CaseTypePicker";
 import { SitePicker } from "./estimate/SitePicker";
 import { RegionPicker } from "./estimate/RegionPicker";
+import { CaseOptionsForm } from "./estimate/CaseOptionsForm";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
@@ -68,6 +69,16 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = ({ ctx }) => {
               )}
             >
               <RegionPicker selectedNodeIds={ctx.state.selectedNodeIds} />
+            </QuestionSection>
+          )}
+          {application && (
+            <QuestionSection
+              compact
+              index={3}
+              title={t("configurator.estimate.options.question", "Any options?")}
+              description={t("configurator.estimate.options.info", "Left as they are, the model defaults are used.")}
+            >
+              <CaseOptionsForm application={application} />
             </QuestionSection>
           )}
         </div>

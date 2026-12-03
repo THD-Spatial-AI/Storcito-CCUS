@@ -2608,6 +2608,34 @@
         "fromSelection": "Regiones de sus emplazamientos elegidos:",
         "placeholder": "Otro código, p. ej. NL13",
         "addCode": "Añadir un código NUTS"
+      },
+      "options": {
+        "question": "¿Alguna opción?",
+        "info": "Si no los cambia, se usan los valores por defecto del modelo.",
+        "modes": "Modos de transporte",
+        "mode": {
+          "pipeline": "Tubería",
+          "road": "Carretera",
+          "rail": "Ferrocarril"
+        },
+        "sinks": "Sumideros",
+        "storageOnly": "Solo almacenamiento",
+        "storageAndUtilisers": "Almacenamiento y usuarios",
+        "newConnections": "Conexiones",
+        "newConnectionsHint": "Por defecto solo se usan las conexiones que ya existen en STORE_CO2. La mayoría de los pares de emplazamientos no tienen ninguna, y la comprobación lo indicará.",
+        "allowNew": "Permitir conexiones nuevas",
+        "ruralOnly": "Solo emplazamientos rurales",
+        "storageAnywhere": "Se permite almacenamiento fuera de la región",
+        "minEmitter": "Emisor más pequeño (t CO₂/año)",
+        "maxKm": "Conexión más larga (km)",
+        "maxKmHint": "Vacío significa sin límite.",
+        "partnerKinds": "Sumideros socios",
+        "partnerKindsHint": "Solo se usa si el emplazamiento es un emisor.",
+        "sinkKind": {
+          "storage": "Almacenamiento",
+          "export_terminal": "Terminal de exportación",
+          "utiliser": "Usuario"
+        }
       }
     },
     "layer5": {

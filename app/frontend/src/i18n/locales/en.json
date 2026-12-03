@@ -2612,6 +2612,34 @@
         "fromSelection": "Regions of your selected sites:",
         "placeholder": "Other code, e.g. NL13",
         "addCode": "Add a NUTS code"
+      },
+      "options": {
+        "question": "Any options?",
+        "info": "Left as they are, the model defaults are used.",
+        "modes": "Transport modes",
+        "mode": {
+          "pipeline": "Pipeline",
+          "road": "Road",
+          "rail": "Rail"
+        },
+        "sinks": "Sinks",
+        "storageOnly": "Storage only",
+        "storageAndUtilisers": "Storage and utilisers",
+        "newConnections": "Connections",
+        "newConnectionsHint": "By default only connections that already exist in STORE_CO2 are used. Most pairs of sites have none, so the check will say so.",
+        "allowNew": "Allow new connections",
+        "ruralOnly": "Rural sites only",
+        "storageAnywhere": "Storage outside the region is allowed",
+        "minEmitter": "Smallest emitter (t CO₂/yr)",
+        "maxKm": "Longest connection (km)",
+        "maxKmHint": "Empty means no limit.",
+        "partnerKinds": "Partner sinks",
+        "partnerKindsHint": "Only used when the site is an emitter.",
+        "sinkKind": {
+          "storage": "Storage",
+          "export_terminal": "Export terminal",
+          "utiliser": "Utiliser"
+        }
       }
     },
     "layer5": {

@@ -2618,6 +2618,34 @@
         "fromSelection": "Regiony vašich vybraných lokalit:",
         "placeholder": "Jiný kód, např. NL13",
         "addCode": "Přidat kód NUTS"
+      },
+      "options": {
+        "question": "Nějaké možnosti?",
+        "info": "Pokud je nezměníte, platí výchozí hodnoty modelu.",
+        "modes": "Druhy dopravy",
+        "mode": {
+          "pipeline": "Potrubí",
+          "road": "Silnice",
+          "rail": "Železnice"
+        },
+        "sinks": "Jímky",
+        "storageOnly": "Jen ukládání",
+        "storageAndUtilisers": "Ukládání a odběratelé",
+        "newConnections": "Spojení",
+        "newConnectionsHint": "Ve výchozím stavu se používají jen spojení, která už v STORE_CO2 existují. Většina dvojic lokalit žádné nemá a kontrola to ohlásí.",
+        "allowNew": "Povolit nová spojení",
+        "ruralOnly": "Jen venkovské lokality",
+        "storageAnywhere": "Ukládání mimo region je povoleno",
+        "minEmitter": "Nejmenší zdroj (t CO₂/rok)",
+        "maxKm": "Nejdelší spojení (km)",
+        "maxKmHint": "Prázdné znamená bez omezení.",
+        "partnerKinds": "Partnerské jímky",
+        "partnerKindsHint": "Použije se jen u zdroje.",
+        "sinkKind": {
+          "storage": "Úložiště",
+          "export_terminal": "Exportní terminál",
+          "utiliser": "Odběratel"
+        }
       }
     },
     "layer5": {

@@ -1,20 +1,13 @@
 import { useMemo, useState, type FC, type FormEvent } from "react";
 import { Plus } from "lucide-react";
 import { useTranslation } from "@/i18n";
-import { cn } from "@/lib/utils";
 
 import { useEnsureNodes, useNodesQuery } from "@/features/co2-nodes";
 import { useEstimateStore, type NutsLevel } from "@/features/optimisation";
 
-const LEVELS: NutsLevel[] = ["nuts1", "nuts2", "nuts3"];
+import { chipClass } from "./chip";
 
-const chipClass = (active: boolean) =>
-  cn(
-    "rounded-full border px-2.5 py-1 text-xs font-medium transition-colors duration-150",
-    active
-      ? "border-primary bg-primary/10 text-primary"
-      : "border-border bg-card text-muted-foreground hover:border-muted-foreground/40 hover:text-foreground",
-  );
+const LEVELS: NutsLevel[] = ["nuts1", "nuts2", "nuts3"];
 
 /** NUTS level and codes. */
 export const RegionPicker: FC<{ selectedNodeIds: number[] }> = ({ selectedNodeIds }) => {

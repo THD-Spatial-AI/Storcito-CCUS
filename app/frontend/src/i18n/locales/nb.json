@@ -2612,6 +2612,34 @@
         "fromSelection": "Regioner for stedene du har valgt:",
         "placeholder": "Annen kode, f.eks. NL13",
         "addCode": "Legg til en NUTS-kode"
+      },
+      "options": {
+        "question": "Noen valg?",
+        "info": "Lar du dem stå, brukes modellens standardverdier.",
+        "modes": "Transportmåter",
+        "mode": {
+          "pipeline": "Rørledning",
+          "road": "Vei",
+          "rail": "Jernbane"
+        },
+        "sinks": "Mottakere",
+        "storageOnly": "Bare lagring",
+        "storageAndUtilisers": "Lagring og brukere",
+        "newConnections": "Forbindelser",
+        "newConnectionsHint": "Som standard brukes bare forbindelser som allerede finnes i STORE_CO2. De fleste stedspar har ingen, og sjekken vil si fra om det.",
+        "allowNew": "Tillat nye forbindelser",
+        "ruralOnly": "Bare landlige steder",
+        "storageAnywhere": "Lagring utenfor regionen er tillatt",
+        "minEmitter": "Minste utslippskilde (t CO₂/år)",
+        "maxKm": "Lengste forbindelse (km)",
+        "maxKmHint": "Tomt betyr ingen grense.",
+        "partnerKinds": "Partnermottakere",
+        "partnerKindsHint": "Brukes bare når stedet er en utslippskilde.",
+        "sinkKind": {
+          "storage": "Lager",
+          "export_terminal": "Eksportterminal",
+          "utiliser": "Bruker"
+        }
       }
     },
     "layer5": {

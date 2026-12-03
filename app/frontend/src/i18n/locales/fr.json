@@ -2608,6 +2608,34 @@
         "fromSelection": "Régions de vos sites choisis :",
         "placeholder": "Autre code, p. ex. NL13",
         "addCode": "Ajouter un code NUTS"
+      },
+      "options": {
+        "question": "Des options ?",
+        "info": "Sans modification, les valeurs par défaut du modèle sont utilisées.",
+        "modes": "Modes de transport",
+        "mode": {
+          "pipeline": "Pipeline",
+          "road": "Route",
+          "rail": "Rail"
+        },
+        "sinks": "Puits",
+        "storageOnly": "Stockage seulement",
+        "storageAndUtilisers": "Stockage et utilisateurs",
+        "newConnections": "Connexions",
+        "newConnectionsHint": "Par défaut, seules les connexions qui existent déjà dans STORE_CO2 sont utilisées. La plupart des paires de sites n'en ont pas, et la vérification le signalera.",
+        "allowNew": "Autoriser de nouvelles connexions",
+        "ruralOnly": "Sites ruraux seulement",
+        "storageAnywhere": "Le stockage hors de la région est autorisé",
+        "minEmitter": "Plus petit émetteur (t CO₂/an)",
+        "maxKm": "Connexion la plus longue (km)",
+        "maxKmHint": "Vide signifie sans limite.",
+        "partnerKinds": "Puits partenaires",
+        "partnerKindsHint": "Utilisé seulement si le site est un émetteur.",
+        "sinkKind": {
+          "storage": "Stockage",
+          "export_terminal": "Terminal d'export",
+          "utiliser": "Utilisateur"
+        }
       }
     },
     "layer5": {
