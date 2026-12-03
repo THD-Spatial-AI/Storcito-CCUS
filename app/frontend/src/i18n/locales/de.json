@@ -2640,6 +2640,14 @@
           "export_terminal": "Exportterminal",
           "utiliser": "Nutzer"
         }
+      },
+      "check": {
+        "question": "Funktioniert es?",
+        "info": "AdOpT prüft die Standorte und Verbindungen. Das dauert eine Sekunde, nicht die ganze Schätzung.",
+        "button": "Fall prüfen",
+        "failed": "Die Prüfung ist fehlgeschlagen.",
+        "size": "{{emitters}} Emittenten, {{sinks}} Senken, {{connections}} Verbindungen",
+        "ok": "Der Fall kann geschätzt werden."
       }
     },
     "layer5": {

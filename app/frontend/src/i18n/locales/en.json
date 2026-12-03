@@ -2640,6 +2640,14 @@
           "export_terminal": "Export terminal",
           "utiliser": "Utiliser"
         }
+      },
+      "check": {
+        "question": "Does it work?",
+        "info": "AdOpT checks the sites and connections. It takes a second, not the full estimate.",
+        "button": "Check the case",
+        "failed": "The check failed.",
+        "size": "{{emitters}} emitters, {{sinks}} sinks, {{connections}} connections",
+        "ok": "The case can be estimated."
       }
     },
     "layer5": {

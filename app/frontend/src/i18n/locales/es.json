@@ -2636,6 +2636,14 @@
           "export_terminal": "Terminal de exportación",
           "utiliser": "Usuario"
         }
+      },
+      "check": {
+        "question": "¿Funciona?",
+        "info": "AdOpT comprueba los emplazamientos y las conexiones. Tarda un segundo, no toda la estimación.",
+        "button": "Comprobar el caso",
+        "failed": "La comprobación falló.",
+        "size": "{{emitters}} emisores, {{sinks}} sumideros, {{connections}} conexiones",
+        "ok": "El caso se puede estimar."
       }
     },
     "layer5": {

@@ -2636,6 +2636,14 @@
           "export_terminal": "Terminal d'export",
           "utiliser": "Utilisateur"
         }
+      },
+      "check": {
+        "question": "Est-ce que ça fonctionne ?",
+        "info": "AdOpT vérifie les sites et les connexions. Cela prend une seconde, pas toute l'estimation.",
+        "button": "Vérifier le cas",
+        "failed": "La vérification a échoué.",
+        "size": "{{emitters}} émetteurs, {{sinks}} puits, {{connections}} connexions",
+        "ok": "Le cas peut être estimé."
       }
     },
     "layer5": {

@@ -2642,6 +2642,14 @@
           "export_terminal": "Terminale di esportazione",
           "utiliser": "Utilizzatore"
         }
+      },
+      "check": {
+        "question": "Funziona?",
+        "info": "AdOpT controlla i siti e i collegamenti. Ci vuole un secondo, non tutta la stima.",
+        "button": "Verifica il caso",
+        "failed": "La verifica non è riuscita.",
+        "size": "{{emitters}} emettitori, {{sinks}} pozzi, {{connections}} collegamenti",
+        "ok": "Il caso può essere stimato."
       }
     },
     "layer5": {

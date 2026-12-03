@@ -2650,6 +2650,14 @@
           "export_terminal": "Exportterminal",
           "utiliser": "Gebruiker"
         }
+      },
+      "check": {
+        "question": "Werkt het?",
+        "info": "AdOpT controleert de locaties en verbindingen. Dat duurt een seconde, niet de hele schatting.",
+        "button": "Case controleren",
+        "failed": "De controle is mislukt.",
+        "size": "{{emitters}} uitstoters, {{sinks}} opslaglocaties, {{connections}} verbindingen",
+        "ok": "De case kan worden geschat."
       }
     },
     "layer5": {

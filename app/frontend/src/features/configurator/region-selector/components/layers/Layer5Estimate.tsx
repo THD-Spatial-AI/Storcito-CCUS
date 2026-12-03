@@ -11,6 +11,7 @@ import { CaseTypePicker } from "./estimate/CaseTypePicker";
 import { SitePicker } from "./estimate/SitePicker";
 import { RegionPicker } from "./estimate/RegionPicker";
 import { CaseOptionsForm } from "./estimate/CaseOptionsForm";
+import { CaseCheck } from "./estimate/CaseCheck";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
@@ -79,6 +80,19 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = ({ ctx }) => {
               description={t("configurator.estimate.options.info", "Left as they are, the model defaults are used.")}
             >
               <CaseOptionsForm application={application} />
+            </QuestionSection>
+          )}
+          {application && (
+            <QuestionSection
+              compact
+              index={4}
+              title={t("configurator.estimate.check.question", "Does it work?")}
+              description={t(
+                "configurator.estimate.check.info",
+                "AdOpT checks the sites and connections. It takes a second, not the full estimate.",
+              )}
+            >
+              <CaseCheck />
             </QuestionSection>
           )}
         </div>

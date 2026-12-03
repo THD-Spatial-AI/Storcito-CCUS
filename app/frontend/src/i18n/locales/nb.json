@@ -2640,6 +2640,14 @@
           "export_terminal": "Eksportterminal",
           "utiliser": "Bruker"
         }
+      },
+      "check": {
+        "question": "Fungerer det?",
+        "info": "AdOpT sjekker stedene og forbindelsene. Det tar et sekund, ikke hele estimatet.",
+        "button": "Sjekk caset",
+        "failed": "Sjekken mislyktes.",
+        "size": "{{emitters}} utslippskilder, {{sinks}} mottakere, {{connections}} forbindelser",
+        "ok": "Caset kan estimeres."
       }
     },
     "layer5": {
