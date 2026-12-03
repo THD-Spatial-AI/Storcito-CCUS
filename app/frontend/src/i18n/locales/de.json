@@ -2572,7 +2572,27 @@
     "estimate": {
       "purpose": "Eine Überschlagsschätzung mit AdOpT-NET0: Jeder Emittent scheidet sein gesamtes CO₂ ab und der Bedarf ist über das Jahr konstant.",
       "nextStepHint": "Als Nächstes folgt die abschließende Prüfung vor dem Speichern.",
-      "expertOnly": "Die Schätzung ist vorerst nur für Expertinnen und Experten verfügbar. Sie können mit der abschließenden Prüfung fortfahren."
+      "expertOnly": "Die Schätzung ist vorerst nur für Expertinnen und Experten verfügbar. Sie können mit der abschließenden Prüfung fortfahren.",
+      "typeQuestion": "Was möchten Sie schätzen?",
+      "typeInfo": "Jeder Typ nutzt Ihre Standorte auf andere Weise.",
+      "types": {
+        "existing_projects": {
+          "label": "Ausgewählte Standorte",
+          "description": "Die von Ihnen gewählten Emittenten und Senken, über bestehende Verbindungen"
+        },
+        "region": {
+          "label": "Region",
+          "description": "Alle Emittenten einer NUTS-Region und wohin ihr CO₂ gehen kann"
+        },
+        "point_to_point": {
+          "label": "Punkt zu Punkt",
+          "description": "Ein Emittent und eine Senke"
+        },
+        "find_partners": {
+          "label": "Partner finden",
+          "description": "Ein Standort, AdOpT sucht Partner in der Umgebung"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

@@ -5,6 +5,8 @@ import { useAuth } from "@/providers/auth-provider";
 import { hasMinimumAccessLevel } from "@/utils/access-level";
 
 import { LayerShell } from "./shared/LayerShell";
+import { QuestionSection } from "../wizard";
+import { CaseTypePicker } from "./estimate/CaseTypePicker";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
@@ -22,7 +24,16 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = () => {
       )}
       nextStepHint={t("configurator.estimate.nextStepHint", "Next we'll do a final review before saving.")}
     >
-      {!isExpert && (
+      {isExpert ? (
+        <QuestionSection
+          compact
+          index={1}
+          title={t("configurator.estimate.typeQuestion", "What do you want to estimate?")}
+          description={t("configurator.estimate.typeInfo", "Each type uses your sites in a different way.")}
+        >
+          <CaseTypePicker />
+        </QuestionSection>
+      ) : (
         <div className="flex items-start gap-2 rounded-lg border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
           <Lock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <p>

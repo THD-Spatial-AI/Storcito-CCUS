@@ -2582,7 +2582,27 @@
     "estimate": {
       "purpose": "Een globale schatting met AdOpT-NET0: elke uitstoter vangt al zijn CO₂ af en de vraag is het hele jaar gelijk.",
       "nextStepHint": "Daarna volgt de laatste controle voor het opslaan.",
-      "expertOnly": "De schatting is voorlopig alleen beschikbaar voor expertgebruikers. U kunt doorgaan naar de laatste controle."
+      "expertOnly": "De schatting is voorlopig alleen beschikbaar voor expertgebruikers. U kunt doorgaan naar de laatste controle.",
+      "typeQuestion": "Wat wilt u schatten?",
+      "typeInfo": "Elk type gebruikt uw locaties op een andere manier.",
+      "types": {
+        "existing_projects": {
+          "label": "Gekozen locaties",
+          "description": "De uitstoters en opslaglocaties die u kiest, via bestaande verbindingen"
+        },
+        "region": {
+          "label": "Regio",
+          "description": "Alle uitstoters in een NUTS-regio en waar hun CO₂ heen kan"
+        },
+        "point_to_point": {
+          "label": "Punt tot punt",
+          "description": "Eén uitstoter en één opslaglocatie"
+        },
+        "find_partners": {
+          "label": "Partners zoeken",
+          "description": "Eén locatie, AdOpT zoekt partners in de buurt"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

@@ -2578,7 +2578,27 @@
     "estimate": {
       "purpose": "Wstępne oszacowanie w AdOpT-NET0: każdy emitent wychwytuje całe swoje CO₂, a zapotrzebowanie jest stałe przez cały rok.",
       "nextStepHint": "Następnie sprawdzimy wszystko przed zapisaniem.",
-      "expertOnly": "Na razie szacunek jest dostępny tylko dla użytkowników eksperckich. Możesz przejść do końcowego sprawdzenia."
+      "expertOnly": "Na razie szacunek jest dostępny tylko dla użytkowników eksperckich. Możesz przejść do końcowego sprawdzenia.",
+      "typeQuestion": "Co chcesz oszacować?",
+      "typeInfo": "Każdy typ wykorzystuje Twoje lokalizacje w inny sposób.",
+      "types": {
+        "existing_projects": {
+          "label": "Wybrane lokalizacje",
+          "description": "Wybrane przez Ciebie źródła i odbiorniki, na istniejących połączeniach"
+        },
+        "region": {
+          "label": "Region",
+          "description": "Wszystkie źródła w regionie NUTS i dokąd może trafić ich CO₂"
+        },
+        "point_to_point": {
+          "label": "Punkt–punkt",
+          "description": "Jedno źródło i jeden odbiornik"
+        },
+        "find_partners": {
+          "label": "Znajdź partnerów",
+          "description": "Jedna lokalizacja, AdOpT szuka partnerów w okolicy"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

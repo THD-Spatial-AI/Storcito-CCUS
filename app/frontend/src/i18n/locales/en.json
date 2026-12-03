@@ -2572,7 +2572,27 @@
     "estimate": {
       "purpose": "A screening estimate with AdOpT-NET0: every emitter captures all its CO₂ and the demand is flat over the year.",
       "nextStepHint": "Next we'll do a final review before saving.",
-      "expertOnly": "The estimate is only available for expert users for now. You can go on to the final review."
+      "expertOnly": "The estimate is only available for expert users for now. You can go on to the final review.",
+      "typeQuestion": "What do you want to estimate?",
+      "typeInfo": "Each type uses your sites in a different way.",
+      "types": {
+        "existing_projects": {
+          "label": "Selected sites",
+          "description": "The emitters and sinks you pick, on existing connections"
+        },
+        "region": {
+          "label": "Region",
+          "description": "Every emitter in a NUTS region and where its CO₂ can go"
+        },
+        "point_to_point": {
+          "label": "Point to point",
+          "description": "One emitter and one sink"
+        },
+        "find_partners": {
+          "label": "Find partners",
+          "description": "One site, AdOpT looks for partners around it"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

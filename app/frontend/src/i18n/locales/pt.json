@@ -2564,7 +2564,27 @@
     "estimate": {
       "purpose": "Uma estimativa preliminar com AdOpT-NET0: cada emissor capta todo o seu CO₂ e a procura é constante ao longo do ano.",
       "nextStepHint": "A seguir faremos uma revisão final antes de guardar.",
-      "expertOnly": "Por agora, a estimativa só está disponível para utilizadores especialistas. Pode avançar para a revisão final."
+      "expertOnly": "Por agora, a estimativa só está disponível para utilizadores especialistas. Pode avançar para a revisão final.",
+      "typeQuestion": "O que pretende estimar?",
+      "typeInfo": "Cada tipo usa os seus locais de forma diferente.",
+      "types": {
+        "existing_projects": {
+          "label": "Locais escolhidos",
+          "description": "Os emissores e sumidouros que escolher, em ligações existentes"
+        },
+        "region": {
+          "label": "Região",
+          "description": "Todos os emissores de uma região NUTS e para onde pode ir o seu CO₂"
+        },
+        "point_to_point": {
+          "label": "Ponto a ponto",
+          "description": "Um emissor e um sumidouro"
+        },
+        "find_partners": {
+          "label": "Encontrar parceiros",
+          "description": "Um local, o AdOpT procura parceiros à volta"
+        }
+      }
     },
     "layer5": {
       "purpose": "Reveja a configuração do modelo antes de guardar. O cálculo usará as datas, a área e as fontes de dados selecionadas.",

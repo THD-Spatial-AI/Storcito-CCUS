@@ -2568,7 +2568,27 @@
     "estimate": {
       "purpose": "Une estimation préliminaire avec AdOpT-NET0 : chaque émetteur capte tout son CO₂ et la demande est constante sur l'année.",
       "nextStepHint": "Ensuite, une vérification finale avant l'enregistrement.",
-      "expertOnly": "L'estimation n'est disponible que pour les utilisateurs experts pour l'instant. Vous pouvez passer à la vérification finale."
+      "expertOnly": "L'estimation n'est disponible que pour les utilisateurs experts pour l'instant. Vous pouvez passer à la vérification finale.",
+      "typeQuestion": "Que voulez-vous estimer ?",
+      "typeInfo": "Chaque type utilise vos sites d'une manière différente.",
+      "types": {
+        "existing_projects": {
+          "label": "Sites choisis",
+          "description": "Les émetteurs et puits que vous choisissez, sur les connexions existantes"
+        },
+        "region": {
+          "label": "Région",
+          "description": "Tous les émetteurs d'une région NUTS et où leur CO₂ peut aller"
+        },
+        "point_to_point": {
+          "label": "Point à point",
+          "description": "Un émetteur et un puits"
+        },
+        "find_partners": {
+          "label": "Trouver des partenaires",
+          "description": "Un site, AdOpT cherche des partenaires autour"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

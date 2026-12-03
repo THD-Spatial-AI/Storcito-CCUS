@@ -2578,7 +2578,27 @@
     "estimate": {
       "purpose": "Orientační odhad v AdOpT-NET0: každý emitent zachytí veškerý svůj CO₂ a poptávka je po celý rok stejná.",
       "nextStepHint": "Následuje závěrečná kontrola před uložením.",
-      "expertOnly": "Odhad je zatím dostupný jen pro expertní uživatele. Můžete pokračovat na závěrečnou kontrolu."
+      "expertOnly": "Odhad je zatím dostupný jen pro expertní uživatele. Můžete pokračovat na závěrečnou kontrolu.",
+      "typeQuestion": "Co chcete odhadnout?",
+      "typeInfo": "Každý typ využívá vaše lokality jinak.",
+      "types": {
+        "existing_projects": {
+          "label": "Vybrané lokality",
+          "description": "Vámi vybrané zdroje a jímky na stávajících spojeních"
+        },
+        "region": {
+          "label": "Region",
+          "description": "Všechny zdroje v regionu NUTS a kam může jejich CO₂ jít"
+        },
+        "point_to_point": {
+          "label": "Bod–bod",
+          "description": "Jeden zdroj a jedna jímka"
+        },
+        "find_partners": {
+          "label": "Najít partnery",
+          "description": "Jedna lokalita, AdOpT hledá partnery v okolí"
+        }
+      }
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

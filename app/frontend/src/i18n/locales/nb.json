@@ -2572,7 +2572,27 @@
     "estimate": {
       "purpose": "Et grovt estimat med AdOpT-NET0: hver utslippskilde fanger all sin CO₂, og etterspørselen er jevn gjennom året.",
       "nextStepHint": "Deretter gjør vi en endelig gjennomgang før lagring.",
-      "expertOnly": "Estimatet er foreløpig bare tilgjengelig for ekspertbrukere. Du kan gå videre til den endelige gjennomgangen."
+      "expertOnly": "Estimatet er foreløpig bare tilgjengelig for ekspertbrukere. Du kan gå videre til den endelige gjennomgangen.",
+      "typeQuestion": "Hva vil du estimere?",
+      "typeInfo": "Hver type bruker stedene dine på en annen måte.",
+      "types": {
+        "existing_projects": {
+          "label": "Valgte steder",
+          "description": "Utslippskildene og mottakerne du velger, på eksisterende forbindelser"
+        },
+        "region": {
+          "label": "Region",
+          "description": "Alle utslippskilder i en NUTS-region og hvor CO₂-en kan gå"
+        },
+        "point_to_point": {
+          "label": "Punkt til punkt",
+          "description": "Én utslippskilde og én mottaker"
+        },
+        "find_partners": {
+          "label": "Finn partnere",
+          "description": "Ett sted, AdOpT ser etter partnere rundt det"
+        }
+      }
     },
     "layer5": {
       "purpose": "Gå gjennom modelloppsettet før du lagrer. Beregningen bruker de valgte datoene, området og datakildene.",
