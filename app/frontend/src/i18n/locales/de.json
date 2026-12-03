@@ -2467,6 +2467,8 @@
       "layer3Subtitle": "Verbindungen zwischen den Knoten finden",
       "layer4Title": "Kosten",
       "layer4Subtitle": "Transportkosten je Verbindung",
+      "estimateTitle": "Schätzung",
+      "estimateSubtitle": "Schnelle AdOpT-Prüfung von Kosten und Emissionen",
       "layer5Title": "Abschließende Prüfung",
       "layer5Subtitle": "Kontrolle vor dem Lauf",
       "layer6Title": "Speichern & Berechnen",
@@ -2533,7 +2535,7 @@
     },
     "layer4": {
       "purpose": "Pipeline-CAPEX skaliert mit dem Routenwiderstand; Lkw und Bahn nutzen Entfernungstarife.",
-      "nextStepHint": "Als Nächstes folgt die abschließende Prüfung vor dem Speichern.",
+      "nextStepHint": "Als Nächstes können Sie eine schnelle Schätzung mit AdOpT durchführen.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2566,6 +2568,11 @@
       "missingYears": "Start- oder Endjahr fehlt – zurück zu Schritt 1.",
       "yearOrder": "Das Startjahr liegt nach dem Endjahr.",
       "periodYears": "{{period}} · {{count}} Jahre"
+    },
+    "estimate": {
+      "purpose": "Eine Überschlagsschätzung mit AdOpT-NET0: Jeder Emittent scheidet sein gesamtes CO₂ ab und der Bedarf ist über das Jahr konstant.",
+      "nextStepHint": "Als Nächstes folgt die abschließende Prüfung vor dem Speichern.",
+      "expertOnly": "Die Schätzung ist vorerst nur für Expertinnen und Experten verfügbar. Sie können mit der abschließenden Prüfung fortfahren."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

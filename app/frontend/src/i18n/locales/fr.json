@@ -2471,6 +2471,8 @@
       "layer3Subtitle": "Trouver les connexions entre les nœuds",
       "layer4Title": "Coûts",
       "layer4Subtitle": "Coût de transport par connexion",
+      "estimateTitle": "Estimation",
+      "estimateSubtitle": "Vérification rapide des coûts et des émissions avec AdOpT",
       "layer5Title": "Vérification finale",
       "layer5Subtitle": "Contrôle avant le lancement",
       "layer6Title": "Enregistrer & Calculer",
@@ -2532,7 +2534,7 @@
     },
     "layer4": {
       "purpose": "Le CAPEX des conduites suit la résistance du tracé ; camion et rail utilisent des tarifs kilométriques.",
-      "nextStepHint": "Ensuite, une vérification finale avant l'enregistrement.",
+      "nextStepHint": "Ensuite, vous pouvez lancer une estimation rapide avec AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2562,6 +2564,11 @@
       "costsQuestion": "Combien coûtent ces itinéraires ?",
       "costsInfo": "Calculé à partir des itinéraires de l'étape précédente.",
       "noNodes": "Aucun nœud sélectionné — revenez à l'étape 2."
+    },
+    "estimate": {
+      "purpose": "Une estimation préliminaire avec AdOpT-NET0 : chaque émetteur capte tout son CO₂ et la demande est constante sur l'année.",
+      "nextStepHint": "Ensuite, une vérification finale avant l'enregistrement.",
+      "expertOnly": "L'estimation n'est disponible que pour les utilisateurs experts pour l'instant. Vous pouvez passer à la vérification finale."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

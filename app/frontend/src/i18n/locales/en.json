@@ -2467,6 +2467,8 @@
       "layer3Subtitle": "Find connections between the nodes",
       "layer4Title": "Costs",
       "layer4Subtitle": "Transport cost per connection",
+      "estimateTitle": "Estimate",
+      "estimateSubtitle": "Quick AdOpT cost and emissions check",
       "layer5Title": "Final Review",
       "layer5Subtitle": "Sanity check before run",
       "layer6Title": "Save & Calculate",
@@ -2533,7 +2535,7 @@
     },
     "layer4": {
       "purpose": "Pipeline CAPEX scales with route resistance; truck and railway use distance tariffs.",
-      "nextStepHint": "Next we'll do a final review before saving.",
+      "nextStepHint": "Next you can run a quick estimate with AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2566,6 +2568,11 @@
       "missingYears": "Start or end year missing — go back to Step 1.",
       "yearOrder": "The start year is after the end year.",
       "periodYears": "{{period}} · {{count}} years"
+    },
+    "estimate": {
+      "purpose": "A screening estimate with AdOpT-NET0: every emitter captures all its CO₂ and the demand is flat over the year.",
+      "nextStepHint": "Next we'll do a final review before saving.",
+      "expertOnly": "The estimate is only available for expert users for now. You can go on to the final review."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

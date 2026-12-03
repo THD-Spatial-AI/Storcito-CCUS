@@ -2467,6 +2467,8 @@
       "layer3Subtitle": "Finn forbindelser mellom nodene",
       "layer4Title": "Kostnader",
       "layer4Subtitle": "Transportkostnad per forbindelse",
+      "estimateTitle": "Estimat",
+      "estimateSubtitle": "Rask AdOpT-sjekk av kostnader og utslipp",
       "layer5Title": "Endelig gjennomgang",
       "layer5Subtitle": "Kontroll før kjøring",
       "layer6Title": "Lagre og beregn",
@@ -2533,7 +2535,7 @@
     },
     "layer4": {
       "purpose": "CAPEX for rørledning skalerer med rutens motstand; lastebil og jernbane bruker avstandstariffer.",
-      "nextStepHint": "Deretter gjør vi en endelig gjennomgang før lagring.",
+      "nextStepHint": "Deretter kan du kjøre et raskt estimat med AdOpT.",
       "missingModelName": "Mangler – gå tilbake til trinn 1.",
       "missingDates": "Start- eller sluttdato mangler.",
       "loadingDynamic": "Laster tilgjengelige dynamiske datoer…",
@@ -2566,6 +2568,11 @@
       "missingYears": "Start- eller sluttår mangler – gå tilbake til trinn 1.",
       "yearOrder": "Startåret er etter sluttåret.",
       "periodYears": "{{period}} · {{count}} år"
+    },
+    "estimate": {
+      "purpose": "Et grovt estimat med AdOpT-NET0: hver utslippskilde fanger all sin CO₂, og etterspørselen er jevn gjennom året.",
+      "nextStepHint": "Deretter gjør vi en endelig gjennomgang før lagring.",
+      "expertOnly": "Estimatet er foreløpig bare tilgjengelig for ekspertbrukere. Du kan gå videre til den endelige gjennomgangen."
     },
     "layer5": {
       "purpose": "Gå gjennom modelloppsettet før du lagrer. Beregningen bruker de valgte datoene, området og datakildene.",

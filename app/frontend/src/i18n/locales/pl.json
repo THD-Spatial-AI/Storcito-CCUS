@@ -2481,6 +2481,8 @@
       "layer3Subtitle": "Znajdź połączenia między węzłami",
       "layer4Title": "Koszty",
       "layer4Subtitle": "Koszt transportu na połączenie",
+      "estimateTitle": "Szacunek",
+      "estimateSubtitle": "Szybka kontrola kosztów i emisji w AdOpT",
       "layer5Title": "Przegląd końcowy",
       "layer5Subtitle": "Kontrola przed uruchomieniem",
       "layer6Title": "Zapisz i Oblicz",
@@ -2542,7 +2544,7 @@
     },
     "layer4": {
       "purpose": "CAPEX rurociągu skaluje się z oporem trasy; ciężarówka i kolej korzystają z taryf odległościowych.",
-      "nextStepHint": "Następnie sprawdzimy wszystko przed zapisaniem.",
+      "nextStepHint": "Następnie możesz wykonać szybki szacunek w AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2572,6 +2574,11 @@
       "costsQuestion": "Ile kosztują te trasy?",
       "costsInfo": "Obliczone na podstawie tras z poprzedniego kroku.",
       "noNodes": "Nie wybrano węzłów — wróć do kroku 2."
+    },
+    "estimate": {
+      "purpose": "Wstępne oszacowanie w AdOpT-NET0: każdy emitent wychwytuje całe swoje CO₂, a zapotrzebowanie jest stałe przez cały rok.",
+      "nextStepHint": "Następnie sprawdzimy wszystko przed zapisaniem.",
+      "expertOnly": "Na razie szacunek jest dostępny tylko dla użytkowników eksperckich. Możesz przejść do końcowego sprawdzenia."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

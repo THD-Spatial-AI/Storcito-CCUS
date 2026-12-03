@@ -19,7 +19,7 @@ export const Layer4Costs: FC<{ ctx: ConfiguratorContext }> = () => {
       )}
       nextStepHint={t(
         "configurator.layer4.nextStepHint",
-        "Next we'll do a final review before saving.",
+        "Next you can run a quick estimate with AdOpT.",
       )}
     >
       <QuestionSection

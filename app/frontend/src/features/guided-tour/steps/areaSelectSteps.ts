@@ -107,7 +107,7 @@ export const AREA_SELECT_TOUR_STEPS: TourStepDef[] = [
 		titleKey: "tour.areaSelect.finalReview.title",
 		descriptionKey: "tour.areaSelect.finalReview.description",
 		placement: "right",
-		configuratorStep: 5,
+		configuratorStep: 6,
 	},
 	{
 		id: "saveSummary",
@@ -118,7 +118,7 @@ export const AREA_SELECT_TOUR_STEPS: TourStepDef[] = [
 		titleKey: "tour.areaSelect.saveSummary.title",
 		descriptionKey: "tour.areaSelect.saveSummary.description",
 		placement: "right",
-		configuratorStep: 6,
+		configuratorStep: 7,
 	},
 	{
 		id: "save",
@@ -130,6 +130,6 @@ export const AREA_SELECT_TOUR_STEPS: TourStepDef[] = [
 		descriptionKey: "tour.areaSelect.save.description",
 		tipKey: "tour.areaSelect.save.tip",
 		placement: "top",
-		configuratorStep: 6,
+		configuratorStep: 7,
 	},
 ];

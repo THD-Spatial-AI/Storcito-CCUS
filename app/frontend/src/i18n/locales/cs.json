@@ -2481,6 +2481,8 @@
       "layer3Subtitle": "Najít spojení mezi uzly",
       "layer4Title": "Náklady",
       "layer4Subtitle": "Náklady na dopravu podle spojení",
+      "estimateTitle": "Odhad",
+      "estimateSubtitle": "Rychlá kontrola nákladů a emisí v AdOpT",
       "layer5Title": "Závěrečná kontrola",
       "layer5Subtitle": "Kontrola před spuštěním",
       "layer6Title": "Uložit a Spočítat",
@@ -2542,7 +2544,7 @@
     },
     "layer4": {
       "purpose": "CAPEX potrubí roste s odporem trasy; kamion a železnice používají vzdálenostní tarify.",
-      "nextStepHint": "Následuje závěrečná kontrola před uložením.",
+      "nextStepHint": "Dále můžete spustit rychlý odhad v AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2572,6 +2574,11 @@
       "costsQuestion": "Kolik tyto trasy stojí?",
       "costsInfo": "Spočítáno z tras nalezených v předchozím kroku.",
       "noNodes": "Nejsou vybrány uzly — vraťte se na krok 2."
+    },
+    "estimate": {
+      "purpose": "Orientační odhad v AdOpT-NET0: každý emitent zachytí veškerý svůj CO₂ a poptávka je po celý rok stejná.",
+      "nextStepHint": "Následuje závěrečná kontrola před uložením.",
+      "expertOnly": "Odhad je zatím dostupný jen pro expertní uživatele. Můžete pokračovat na závěrečnou kontrolu."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

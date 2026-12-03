@@ -2467,6 +2467,8 @@
       "layer3Subtitle": "Encontrar ligações entre os nós",
       "layer4Title": "Custos",
       "layer4Subtitle": "Custo de transporte por ligação",
+      "estimateTitle": "Estimativa",
+      "estimateSubtitle": "Verificação rápida de custos e emissões com AdOpT",
       "layer5Title": "Revisão final",
       "layer5Subtitle": "Verificação antes da execução",
       "layer6Title": "Guardar e Calcular",
@@ -2528,7 +2530,7 @@
     },
     "layer4": {
       "purpose": "O CAPEX de conduta acompanha a resistência do traçado; camião e ferrovia usam tarifas por distância.",
-      "nextStepHint": "A seguir faremos uma revisão final antes de guardar.",
+      "nextStepHint": "A seguir pode fazer uma estimativa rápida com AdOpT.",
       "missingModelName": "Em falta — volte ao passo 1.",
       "missingDates": "Falta a data de início ou de fim.",
       "loadingDynamic": "A carregar as datas dinâmicas disponíveis…",
@@ -2558,6 +2560,11 @@
       "costsQuestion": "Quanto custam estas rotas?",
       "costsInfo": "Calculado a partir das rotas encontradas no passo anterior.",
       "noNodes": "Nenhum nó selecionado — volte ao passo 2."
+    },
+    "estimate": {
+      "purpose": "Uma estimativa preliminar com AdOpT-NET0: cada emissor capta todo o seu CO₂ e a procura é constante ao longo do ano.",
+      "nextStepHint": "A seguir faremos uma revisão final antes de guardar.",
+      "expertOnly": "Por agora, a estimativa só está disponível para utilizadores especialistas. Pode avançar para a revisão final."
     },
     "layer5": {
       "purpose": "Reveja a configuração do modelo antes de guardar. O cálculo usará as datas, a área e as fontes de dados selecionadas.",

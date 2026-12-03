@@ -2471,6 +2471,8 @@
       "layer3Subtitle": "Encontrar conexiones entre los nodos",
       "layer4Title": "Costes",
       "layer4Subtitle": "Coste de transporte por conexión",
+      "estimateTitle": "Estimación",
+      "estimateSubtitle": "Comprobación rápida de costes y emisiones con AdOpT",
       "layer5Title": "Revisión final",
       "layer5Subtitle": "Comprobación antes de ejecutar",
       "layer6Title": "Guardar y Calcular",
@@ -2532,7 +2534,7 @@
     },
     "layer4": {
       "purpose": "El CAPEX de tubería escala con la resistencia de la ruta; camión y ferrocarril usan tarifas por distancia.",
-      "nextStepHint": "A continuación haremos una revisión final antes de guardar.",
+      "nextStepHint": "A continuación puede hacer una estimación rápida con AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2562,6 +2564,11 @@
       "costsQuestion": "¿Cuánto cuestan estas rutas?",
       "costsInfo": "Calculado a partir de las rutas del paso anterior.",
       "noNodes": "No hay nodos seleccionados: vuelve al paso 2."
+    },
+    "estimate": {
+      "purpose": "Una estimación preliminar con AdOpT-NET0: cada emisor captura todo su CO₂ y la demanda es constante durante el año.",
+      "nextStepHint": "A continuación haremos una revisión final antes de guardar.",
+      "expertOnly": "Por ahora, la estimación solo está disponible para usuarios expertos. Puede continuar con la revisión final."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

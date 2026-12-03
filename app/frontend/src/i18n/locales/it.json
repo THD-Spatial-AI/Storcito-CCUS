@@ -2477,6 +2477,8 @@
       "layer3Subtitle": "Trovare connessioni tra i nodi",
       "layer4Title": "Costi",
       "layer4Subtitle": "Costo di trasporto per connessione",
+      "estimateTitle": "Stima",
+      "estimateSubtitle": "Verifica rapida di costi ed emissioni con AdOpT",
       "layer5Title": "Revisione finale",
       "layer5Subtitle": "Controllo prima dell'esecuzione",
       "layer6Title": "Salva e Calcola",
@@ -2538,7 +2540,7 @@
     },
     "layer4": {
       "purpose": "Il CAPEX della condotta scala con la resistenza del percorso; camion e ferrovia usano tariffe a distanza.",
-      "nextStepHint": "Poi faremo una revisione finale prima di salvare.",
+      "nextStepHint": "Poi puoi fare una stima rapida con AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2568,6 +2570,11 @@
       "costsQuestion": "Quanto costano questi percorsi?",
       "costsInfo": "Calcolato dai percorsi trovati nel passaggio precedente.",
       "noNodes": "Nessun nodo selezionato — torna al passaggio 2."
+    },
+    "estimate": {
+      "purpose": "Una stima preliminare con AdOpT-NET0: ogni emettitore cattura tutta la sua CO₂ e la domanda è costante durante l'anno.",
+      "nextStepHint": "Poi faremo una revisione finale prima di salvare.",
+      "expertOnly": "Per ora la stima è disponibile solo per gli utenti esperti. Puoi passare alla revisione finale."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",

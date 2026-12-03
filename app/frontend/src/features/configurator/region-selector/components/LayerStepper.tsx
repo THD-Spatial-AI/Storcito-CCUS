@@ -15,6 +15,7 @@ import {
     Layer2NodeSelect,
     Layer3Routes,
     Layer4Costs,
+    Layer5Estimate,
     Layer5FinalReview,
     Layer6SaveCalculate,
     type ConfiguratorContext,
@@ -189,8 +190,9 @@ export const LayerStepper: FC<LayerStepperProps> = ({
                 {step === 2 && <Layer2NodeSelect ctx={ctx} />}
                 {step === 3 && <Layer3Routes ctx={ctx} />}
                 {step === 4 && <Layer4Costs ctx={ctx} />}
-                {step === 5 && <Layer5FinalReview ctx={ctx} />}
-                {step === 6 && <Layer6SaveCalculate ctx={ctx} />}
+                {step === 5 && <Layer5Estimate ctx={ctx} />}
+                {step === 6 && <Layer5FinalReview ctx={ctx} />}
+                {step === 7 && <Layer6SaveCalculate ctx={ctx} />}
             </section>
         </>
     );

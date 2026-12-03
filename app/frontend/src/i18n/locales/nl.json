@@ -2477,6 +2477,8 @@
       "layer3Subtitle": "Verbindingen tussen de knooppunten zoeken",
       "layer4Title": "Kosten",
       "layer4Subtitle": "Transportkosten per verbinding",
+      "estimateTitle": "Schatting",
+      "estimateSubtitle": "Snelle AdOpT-check van kosten en emissies",
       "layer5Title": "Laatste controle",
       "layer5Subtitle": "Controle voor de run",
       "layer6Title": "Opslaan & Berekenen",
@@ -2543,7 +2545,7 @@
     },
     "layer4": {
       "purpose": "Pijpleiding-CAPEX schaalt met routeweerstand; vrachtwagen en spoor gebruiken afstandstarieven.",
-      "nextStepHint": "Daarna volgt de laatste controle voor het opslaan.",
+      "nextStepHint": "Daarna kunt u een snelle schatting maken met AdOpT.",
       "missingModelName": "Missing — go back to Step 1.",
       "missingDates": "Start or end date missing.",
       "loadingDynamic": "Loading available dynamic dates…",
@@ -2576,6 +2578,11 @@
       "missingYears": "Begin- of eindjaar ontbreekt – ga terug naar stap 1.",
       "yearOrder": "Het beginjaar ligt na het eindjaar.",
       "periodYears": "{{period}} · {{count}} jaar"
+    },
+    "estimate": {
+      "purpose": "Een globale schatting met AdOpT-NET0: elke uitstoter vangt al zijn CO₂ af en de vraag is het hele jaar gelijk.",
+      "nextStepHint": "Daarna volgt de laatste controle voor het opslaan.",
+      "expertOnly": "De schatting is voorlopig alleen beschikbaar voor expertgebruikers. U kunt doorgaan naar de laatste controle."
     },
     "layer5": {
       "purpose": "Review the model setup before saving. The calculation will use the selected dates, area and data source choices.",
