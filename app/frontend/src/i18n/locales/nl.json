@@ -2495,7 +2495,7 @@
       "saveAndRun": "Save & run",
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
-      "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
+      "introDesc": "{{count}} begeleide stappen om uw gebied te bepalen, de invoer te controleren en een analyse te starten.",
       "introProgressSaved": "Your progress is saved as you go",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",

@@ -325,7 +325,10 @@ const IntroCard: FC<{
                             {t("configurator.stepper.introSubtitle", "Let's set up your simulation")}
                         </h2>
                         <p className="mt-2 max-w-prose text-[13px] leading-relaxed text-muted-foreground">
-                            {t("configurator.stepper.introDesc", "Six guided steps to define your area, validate inputs and launch a simulation.")}
+                            {t("configurator.stepper.introDesc", {
+                                count: LAYER_COUNT,
+                                defaultValue: "{{count}} guided steps to define your area, validate inputs and launch an analysis run.",
+                            })}
                         </p>
                     </div>
                     <button

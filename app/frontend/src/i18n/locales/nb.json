@@ -2485,7 +2485,7 @@
       "saveAndRun": "Lagre og kjør",
       "introTitle": "Ny analysemodell",
       "introSubtitle": "La oss sette opp simuleringen din",
-      "introDesc": "Seks veiledede trinn for å definere området, kontrollere inndata og starte en analysekjøring.",
+      "introDesc": "{{count}} veiledede trinn for å definere området, kontrollere inndata og starte en analysekjøring.",
       "introProgressSaved": "Fremdriften lagres underveis",
       "introDontShow": "Ikke vis denne introduksjonen igjen",
       "introCancel": "Avbryt",

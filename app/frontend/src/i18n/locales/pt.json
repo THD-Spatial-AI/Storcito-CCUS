@@ -2485,7 +2485,7 @@
       "saveAndRun": "Guardar e executar",
       "introTitle": "Novo modelo de análise",
       "introSubtitle": "Vamos configurar a sua simulação",
-      "introDesc": "Seis passos guiados para definir a área, validar os dados e iniciar uma análise.",
+      "introDesc": "{{count}} passos guiados para definir a área, validar os dados e iniciar uma análise.",
       "introProgressSaved": "O seu progresso é guardado à medida que avança",
       "introDontShow": "Não mostrar esta introdução novamente",
       "introCancel": "Cancelar",

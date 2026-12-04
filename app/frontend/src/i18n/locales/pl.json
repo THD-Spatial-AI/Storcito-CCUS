@@ -2499,7 +2499,7 @@
       "saveAndRun": "Save & run",
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
-      "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
+      "introDesc": "{{count}} kroków z przewodnikiem, aby określić obszar, sprawdzić dane i uruchomić analizę.",
       "introProgressSaved": "Your progress is saved as you go",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
