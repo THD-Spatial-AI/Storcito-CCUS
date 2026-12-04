@@ -40,14 +40,17 @@ export const CaseCheck: FC = () => {
 
       {report && (
         <div className="space-y-2 rounded-lg border border-border bg-card p-3 text-xs" aria-live="polite">
-          <p className="text-muted-foreground">
-            {t("configurator.estimate.check.size", {
-              emitters: report.emitters,
-              sinks: report.sinks,
-              connections: report.connections,
-              defaultValue: "Emitters: {{emitters}} · Sinks: {{sinks}} · Connections: {{connections}}",
-            })}
-          </p>
+          {/* all zeros when the model stopped before building the case */}
+          {report.nodes > 0 && (
+            <p className="text-muted-foreground">
+              {t("configurator.estimate.check.size", {
+                emitters: report.emitters,
+                sinks: report.sinks,
+                connections: report.connections,
+                defaultValue: "Emitters: {{emitters}} · Sinks: {{sinks}} · Connections: {{connections}}",
+              })}
+            </p>
+          )}
           {report.problems.map((problem) => (
             <p key={problem} className="flex items-start gap-2 text-destructive">
               <XCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
