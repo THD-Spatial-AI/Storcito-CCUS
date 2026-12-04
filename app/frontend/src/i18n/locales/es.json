@@ -2645,6 +2645,19 @@
         "failed": "La comprobación falló.",
         "size": "Emisores: {{emitters}} · Sumideros: {{sinks}} · Conexiones: {{connections}}",
         "ok": "El caso se puede estimar."
+      },
+      "run": {
+        "question": "¿Compensa la captura?",
+        "info": "Estimación preliminar: cada emisor captura todo lo que puede, la demanda es constante y el carbono cuenta en ambos lados.",
+        "share": "Electricidad de FV, eólica y batería propias",
+        "button": "Ejecutar la estimación",
+        "running": "En marcha desde hace {{seconds}} s. Los casos grandes pueden tardar unos minutos.",
+        "failed": "La estimación falló.",
+        "point1": "Menor coste",
+        "point3": "Menores emisiones",
+        "pays": "La captura compensa: {{amount}} al año más barato",
+        "doesNotPay": "La captura no compensa: {{amount}} más al año",
+        "totals": "{{withCapture}} con captura frente a {{baseline}} sin ella"
       }
     },
     "layer5": {

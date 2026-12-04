@@ -2655,6 +2655,19 @@
         "failed": "Kontrola selhala.",
         "size": "Zdroje: {{emitters}} · Jímky: {{sinks}} · Spojení: {{connections}}",
         "ok": "Případ lze odhadnout."
+      },
+      "run": {
+        "question": "Vyplatí se záchyt?",
+        "info": "Orientační odhad: každý zdroj zachytí, co může, poptávka je stálá a uhlík se počítá na obou stranách.",
+        "share": "Elektřina z vlastní FV, větru a baterie",
+        "button": "Spustit odhad",
+        "running": "Běží {{seconds}} s. Větší případy mohou trvat několik minut.",
+        "failed": "Odhad selhal.",
+        "point1": "Nejnižší náklady",
+        "point3": "Nejnižší emise",
+        "pays": "Záchyt se vyplatí: o {{amount}} ročně levnější",
+        "doesNotPay": "Záchyt se nevyplatí: o {{amount}} ročně dražší",
+        "totals": "{{withCapture}} se záchytem oproti {{baseline}} bez něj"
       }
     },
     "layer5": {

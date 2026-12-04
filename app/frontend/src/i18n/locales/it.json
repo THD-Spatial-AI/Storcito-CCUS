@@ -2651,6 +2651,19 @@
         "failed": "La verifica non è riuscita.",
         "size": "Emettitori: {{emitters}} · Pozzi: {{sinks}} · Collegamenti: {{connections}}",
         "ok": "Il caso può essere stimato."
+      },
+      "run": {
+        "question": "La cattura conviene?",
+        "info": "Stima preliminare: ogni emettitore cattura tutto ciò che può, la domanda è costante e il carbonio conta da entrambe le parti.",
+        "share": "Elettricità da FV, eolico e batteria propri",
+        "button": "Avvia la stima",
+        "running": "In corso da {{seconds}} s. I casi più grandi possono richiedere alcuni minuti.",
+        "failed": "La stima non è riuscita.",
+        "point1": "Costo più basso",
+        "point3": "Emissioni più basse",
+        "pays": "La cattura conviene: {{amount}} all'anno in meno",
+        "doesNotPay": "La cattura non conviene: {{amount}} all'anno in più",
+        "totals": "{{withCapture}} con cattura contro {{baseline}} senza"
       }
     },
     "layer5": {

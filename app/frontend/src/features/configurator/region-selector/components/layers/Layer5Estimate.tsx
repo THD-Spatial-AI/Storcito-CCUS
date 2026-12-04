@@ -12,6 +12,7 @@ import { SitePicker } from "./estimate/SitePicker";
 import { RegionPicker } from "./estimate/RegionPicker";
 import { CaseOptionsForm } from "./estimate/CaseOptionsForm";
 import { CaseCheck } from "./estimate/CaseCheck";
+import { EstimateRun } from "./estimate/EstimateRun";
 import type { ConfiguratorContext } from "./types";
 
 /** Quick AdOpT estimate step. */
@@ -93,6 +94,19 @@ export const Layer5Estimate: FC<{ ctx: ConfiguratorContext }> = ({ ctx }) => {
               )}
             >
               <CaseCheck />
+            </QuestionSection>
+          )}
+          {application && (
+            <QuestionSection
+              compact
+              index={5}
+              title={t("configurator.estimate.run.question", "Does capture pay?")}
+              description={t(
+                "configurator.estimate.run.info",
+                "Screening estimate: every emitter captures all it can, demand is flat, carbon is counted on both sides.",
+              )}
+            >
+              <EstimateRun />
             </QuestionSection>
           )}
         </div>

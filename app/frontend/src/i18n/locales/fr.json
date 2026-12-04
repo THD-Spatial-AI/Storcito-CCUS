@@ -2645,6 +2645,19 @@
         "failed": "La vérification a échoué.",
         "size": "Émetteurs : {{emitters}} · Puits : {{sinks}} · Connexions : {{connections}}",
         "ok": "Le cas peut être estimé."
+      },
+      "run": {
+        "question": "Le captage est-il rentable ?",
+        "info": "Estimation préliminaire : chaque émetteur capte tout ce qu'il peut, la demande est constante et le carbone compte des deux côtés.",
+        "share": "Électricité issue de votre PV, éolien et batterie",
+        "button": "Lancer l'estimation",
+        "running": "En cours depuis {{seconds}} s. Les cas plus grands peuvent prendre quelques minutes.",
+        "failed": "L'estimation a échoué.",
+        "point1": "Coût le plus bas",
+        "point3": "Émissions les plus basses",
+        "pays": "Le captage est rentable : {{amount}} de moins par an",
+        "doesNotPay": "Le captage n'est pas rentable : {{amount}} de plus par an",
+        "totals": "{{withCapture}} avec captage contre {{baseline}} sans"
       }
     },
     "layer5": {

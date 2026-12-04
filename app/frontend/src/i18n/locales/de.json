@@ -2649,6 +2649,19 @@
         "failed": "Die Prüfung ist fehlgeschlagen.",
         "size": "Emittenten: {{emitters}} · Senken: {{sinks}} · Verbindungen: {{connections}}",
         "ok": "Der Fall kann geschätzt werden."
+      },
+      "run": {
+        "question": "Lohnt sich die Abscheidung?",
+        "info": "Überschlagsschätzung: Jeder Emittent scheidet so viel wie möglich ab, der Bedarf ist konstant, CO₂-Kosten zählen auf beiden Seiten.",
+        "share": "Strom aus eigener PV, Wind und Batterie",
+        "button": "Schätzung starten",
+        "running": "Läuft seit {{seconds}} s. Größere Fälle können einige Minuten dauern.",
+        "failed": "Die Schätzung ist fehlgeschlagen.",
+        "point1": "Niedrigste Kosten",
+        "point3": "Niedrigste Emissionen",
+        "pays": "Abscheidung lohnt sich: {{amount}} pro Jahr günstiger",
+        "doesNotPay": "Abscheidung lohnt sich nicht: {{amount}} pro Jahr mehr",
+        "totals": "{{withCapture}} mit Abscheidung gegenüber {{baseline}} ohne"
       }
     },
     "layer5": {

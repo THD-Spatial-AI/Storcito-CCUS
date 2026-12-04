@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-import type { CaseApplication, CaseOptions, CaseRequest, NutsLevel } from "../types";
+import type { CaseApplication, CaseOptions, CaseRequest, NutsLevel, RenewableShare } from "../types";
 
 // kept in a store so going back and forth in the wizard doesn't lose it
 interface EstimateStore {
@@ -10,11 +10,13 @@ interface EstimateStore {
   nutsLevel: NutsLevel;
   nutsCodes: string[];
   options: CaseOptions;
+  renewableShare: RenewableShare;
   setApplication: (application: CaseApplication) => void;
   setSiteIds: (ids: number[]) => void;
   setNutsLevel: (level: NutsLevel) => void;
   setNutsCodes: (codes: string[]) => void;
   setOptions: (options: CaseOptions) => void;
+  setRenewableShare: (share: RenewableShare) => void;
   reset: () => void;
 }
 
@@ -24,6 +26,7 @@ const INITIAL = {
   nutsLevel: "nuts2" as NutsLevel,
   nutsCodes: [],
   options: {},
+  renewableShare: 0.8 as RenewableShare,
 };
 
 export const useEstimateStore = create<EstimateStore>()((set) => ({
@@ -35,6 +38,7 @@ export const useEstimateStore = create<EstimateStore>()((set) => ({
   setNutsLevel: (nutsLevel) => set({ nutsLevel, nutsCodes: [] }),
   setNutsCodes: (nutsCodes) => set({ nutsCodes }),
   setOptions: (options) => set({ options }),
+  setRenewableShare: (renewableShare) => set({ renewableShare }),
   reset: () => set(INITIAL),
 }));
 

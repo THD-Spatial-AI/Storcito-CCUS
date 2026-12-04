@@ -2659,6 +2659,19 @@
         "failed": "De controle is mislukt.",
         "size": "Uitstoters: {{emitters}} · Opslaglocaties: {{sinks}} · Verbindingen: {{connections}}",
         "ok": "De case kan worden geschat."
+      },
+      "run": {
+        "question": "Loont afvangst?",
+        "info": "Globale schatting: elke uitstoter vangt zoveel mogelijk af, de vraag is constant en CO₂-kosten tellen aan beide kanten.",
+        "share": "Stroom uit eigen zon, wind en batterij",
+        "button": "Schatting starten",
+        "running": "Loopt al {{seconds}} s. Grotere cases kunnen een paar minuten duren.",
+        "failed": "De schatting is mislukt.",
+        "point1": "Laagste kosten",
+        "point3": "Laagste emissies",
+        "pays": "Afvangst loont: {{amount}} per jaar goedkoper",
+        "doesNotPay": "Afvangst loont niet: {{amount}} per jaar meer",
+        "totals": "{{withCapture}} met afvangst tegenover {{baseline}} zonder"
       }
     },
     "layer5": {

@@ -2649,6 +2649,19 @@
         "failed": "The check failed.",
         "size": "Emitters: {{emitters}} · Sinks: {{sinks}} · Connections: {{connections}}",
         "ok": "The case can be estimated."
+      },
+      "run": {
+        "question": "Does capture pay?",
+        "info": "Screening estimate: every emitter captures all it can, demand is flat, carbon is counted on both sides.",
+        "share": "Electricity from own PV, wind and battery",
+        "button": "Run the estimate",
+        "running": "Running for {{seconds}} s. Bigger cases can take a few minutes.",
+        "failed": "The estimate failed.",
+        "point1": "Lowest cost",
+        "point3": "Lowest emissions",
+        "pays": "Capture pays: {{amount}} a year cheaper",
+        "doesNotPay": "Capture doesn't pay: {{amount}} a year more",
+        "totals": "{{withCapture}} with capture against {{baseline}} without"
       }
     },
     "layer5": {

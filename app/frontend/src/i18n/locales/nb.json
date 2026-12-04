@@ -2649,6 +2649,19 @@
         "failed": "Sjekken mislyktes.",
         "size": "Utslippskilder: {{emitters}} · Mottakere: {{sinks}} · Forbindelser: {{connections}}",
         "ok": "Caset kan estimeres."
+      },
+      "run": {
+        "question": "Lønner fangst seg?",
+        "info": "Grovt estimat: hver utslippskilde fanger alt den kan, etterspørselen er jevn, og karbon telles på begge sider.",
+        "share": "Strøm fra egen sol, vind og batteri",
+        "button": "Kjør estimatet",
+        "running": "Har kjørt i {{seconds}} s. Større caser kan ta noen minutter.",
+        "failed": "Estimatet mislyktes.",
+        "point1": "Lavest kostnad",
+        "point3": "Lavest utslipp",
+        "pays": "Fangst lønner seg: {{amount}} billigere i året",
+        "doesNotPay": "Fangst lønner seg ikke: {{amount}} mer i året",
+        "totals": "{{withCapture}} med fangst mot {{baseline}} uten"
       }
     },
     "layer5": {

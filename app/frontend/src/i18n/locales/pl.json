@@ -2655,6 +2655,19 @@
         "failed": "Sprawdzenie nie powiodło się.",
         "size": "Źródła: {{emitters}} · Odbiorniki: {{sinks}} · Połączenia: {{connections}}",
         "ok": "Ten przypadek można oszacować."
+      },
+      "run": {
+        "question": "Czy wychwyt się opłaca?",
+        "info": "Wstępny szacunek: każde źródło wychwytuje tyle, ile może, zapotrzebowanie jest stałe, a koszt CO₂ liczy się po obu stronach.",
+        "share": "Prąd z własnej PV, wiatru i baterii",
+        "button": "Uruchom szacunek",
+        "running": "Trwa od {{seconds}} s. Większe przypadki mogą zająć kilka minut.",
+        "failed": "Szacunek nie powiódł się.",
+        "point1": "Najniższy koszt",
+        "point3": "Najniższe emisje",
+        "pays": "Wychwyt się opłaca: {{amount}} rocznie taniej",
+        "doesNotPay": "Wychwyt się nie opłaca: {{amount}} rocznie więcej",
+        "totals": "{{withCapture}} z wychwytem wobec {{baseline}} bez"
       }
     },
     "layer5": {
