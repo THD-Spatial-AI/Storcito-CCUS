@@ -2646,7 +2646,7 @@
         "info": "AdOpT checks the sites and connections. It takes a second, not the full estimate.",
         "button": "Check the case",
         "failed": "The check failed.",
-        "size": "{{emitters}} emitters, {{sinks}} sinks, {{connections}} connections",
+        "size": "Emitters: {{emitters}} · Sinks: {{sinks}} · Connections: {{connections}}",
         "ok": "The case can be estimated."
       }
     },

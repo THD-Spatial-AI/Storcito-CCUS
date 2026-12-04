@@ -2638,7 +2638,7 @@
         "info": "O AdOpT verifica os locais e as ligações. Demora um segundo, não a estimativa inteira.",
         "button": "Verificar o caso",
         "failed": "A verificação falhou.",
-        "size": "{{emitters}} emissores, {{sinks}} sumidouros, {{connections}} ligações",
+        "size": "Emissores: {{emitters}} · Sumidouros: {{sinks}} · Ligações: {{connections}}",
         "ok": "O caso pode ser estimado."
       }
     },

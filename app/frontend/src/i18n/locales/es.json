@@ -2642,7 +2642,7 @@
         "info": "AdOpT comprueba los emplazamientos y las conexiones. Tarda un segundo, no toda la estimación.",
         "button": "Comprobar el caso",
         "failed": "La comprobación falló.",
-        "size": "{{emitters}} emisores, {{sinks}} sumideros, {{connections}} conexiones",
+        "size": "Emisores: {{emitters}} · Sumideros: {{sinks}} · Conexiones: {{connections}}",
         "ok": "El caso se puede estimar."
       }
     },

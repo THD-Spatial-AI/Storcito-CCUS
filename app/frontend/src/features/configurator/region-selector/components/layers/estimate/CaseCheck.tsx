@@ -45,7 +45,7 @@ export const CaseCheck: FC = () => {
               emitters: report.emitters,
               sinks: report.sinks,
               connections: report.connections,
-              defaultValue: "{{emitters}} emitters, {{sinks}} sinks, {{connections}} connections",
+              defaultValue: "Emitters: {{emitters}} · Sinks: {{sinks}} · Connections: {{connections}}",
             })}
           </p>
           {report.problems.map((problem) => (

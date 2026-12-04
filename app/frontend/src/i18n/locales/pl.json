@@ -2652,7 +2652,7 @@
         "info": "AdOpT sprawdza lokalizacje i połączenia. Trwa to sekundę, a nie cały szacunek.",
         "button": "Sprawdź przypadek",
         "failed": "Sprawdzenie nie powiodło się.",
-        "size": "Źródła: {{emitters}}, odbiorniki: {{sinks}}, połączenia: {{connections}}",
+        "size": "Źródła: {{emitters}} · Odbiorniki: {{sinks}} · Połączenia: {{connections}}",
         "ok": "Ten przypadek można oszacować."
       }
     },

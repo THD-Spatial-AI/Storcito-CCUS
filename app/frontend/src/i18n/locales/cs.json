@@ -2652,7 +2652,7 @@
         "info": "AdOpT zkontroluje lokality a spojení. Trvá to vteřinu, ne celý odhad.",
         "button": "Zkontrolovat případ",
         "failed": "Kontrola selhala.",
-        "size": "Zdroje: {{emitters}}, jímky: {{sinks}}, spojení: {{connections}}",
+        "size": "Zdroje: {{emitters}} · Jímky: {{sinks}} · Spojení: {{connections}}",
         "ok": "Případ lze odhadnout."
       }
     },

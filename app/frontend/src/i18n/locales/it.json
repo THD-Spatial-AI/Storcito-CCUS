@@ -2648,7 +2648,7 @@
         "info": "AdOpT controlla i siti e i collegamenti. Ci vuole un secondo, non tutta la stima.",
         "button": "Verifica il caso",
         "failed": "La verifica non è riuscita.",
-        "size": "{{emitters}} emettitori, {{sinks}} pozzi, {{connections}} collegamenti",
+        "size": "Emettitori: {{emitters}} · Pozzi: {{sinks}} · Collegamenti: {{connections}}",
         "ok": "Il caso può essere stimato."
       }
     },

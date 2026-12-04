@@ -2646,7 +2646,7 @@
         "info": "AdOpT sjekker stedene og forbindelsene. Det tar et sekund, ikke hele estimatet.",
         "button": "Sjekk caset",
         "failed": "Sjekken mislyktes.",
-        "size": "{{emitters}} utslippskilder, {{sinks}} mottakere, {{connections}} forbindelser",
+        "size": "Utslippskilder: {{emitters}} · Mottakere: {{sinks}} · Forbindelser: {{connections}}",
         "ok": "Caset kan estimeres."
       }
     },
