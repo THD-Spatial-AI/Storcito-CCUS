@@ -2672,6 +2672,31 @@
         "pays": "Afvangst loont: {{amount}} per jaar goedkoper",
         "doesNotPay": "Afvangst loont niet: {{amount}} per jaar meer",
         "totals": "{{withCapture}} met afvangst tegenover {{baseline}} zonder"
+      },
+      "result": {
+        "metric": "Indicator",
+        "costs": "Kosten per jaar",
+        "capture": "Afvangst",
+        "transport": "Transport",
+        "storage": "Opslag",
+        "grid": "Netstroom",
+        "renewables": "Zon, wind en batterij",
+        "bought": "CO₂ gekocht door gebruikers",
+        "carbon": "CO₂-kosten",
+        "total": "Totaal met afvangst",
+        "co2": "CO₂ per jaar",
+        "captured": "Afgevangen",
+        "stored": "Opgeslagen",
+        "utilised": "Naar gebruikers",
+        "vented": "Uitgestoten",
+        "net": "Netto-emissies",
+        "avoided": "Vermeden",
+        "energy": "Energie ter plaatse",
+        "pv": "Zon",
+        "wind": "Wind",
+        "battery": "Batterij",
+        "electricity": "Verbruikte stroom",
+        "assumptions": "Globale schatting, geen optimalisatie. CO₂ tegen {{price}} €/t, {{share}} % eigen hernieuwbaar, weer {{year}}, STORE_CO₂-gegevens {{snapshot}}."
       }
     },
     "layer5": {

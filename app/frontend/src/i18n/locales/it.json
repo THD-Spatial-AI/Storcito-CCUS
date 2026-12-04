@@ -2664,6 +2664,31 @@
         "pays": "La cattura conviene: {{amount}} all'anno in meno",
         "doesNotPay": "La cattura non conviene: {{amount}} all'anno in più",
         "totals": "{{withCapture}} con cattura contro {{baseline}} senza"
+      },
+      "result": {
+        "metric": "Indicatore",
+        "costs": "Costi all'anno",
+        "capture": "Cattura",
+        "transport": "Trasporto",
+        "storage": "Stoccaggio",
+        "grid": "Elettricità di rete",
+        "renewables": "FV, eolico e batteria",
+        "bought": "CO₂ acquistata dagli utilizzatori",
+        "carbon": "Costo del carbonio",
+        "total": "Totale con cattura",
+        "co2": "CO₂ all'anno",
+        "captured": "Catturata",
+        "stored": "Stoccata",
+        "utilised": "Agli utilizzatori",
+        "vented": "Rilasciata",
+        "net": "Emissioni nette",
+        "avoided": "Evitata",
+        "energy": "Energia in sito",
+        "pv": "FV",
+        "wind": "Eolico",
+        "battery": "Batteria",
+        "electricity": "Elettricità consumata",
+        "assumptions": "Stima preliminare, non un'ottimizzazione. CO₂ a {{price}} €/t, {{share}} % rinnovabili proprie, meteo {{year}}, dati STORE_CO₂ {{snapshot}}."
       }
     },
     "layer5": {

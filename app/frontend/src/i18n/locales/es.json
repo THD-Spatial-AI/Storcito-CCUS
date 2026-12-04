@@ -2658,6 +2658,31 @@
         "pays": "La captura compensa: {{amount}} al año más barato",
         "doesNotPay": "La captura no compensa: {{amount}} más al año",
         "totals": "{{withCapture}} con captura frente a {{baseline}} sin ella"
+      },
+      "result": {
+        "metric": "Indicador",
+        "costs": "Costes al año",
+        "capture": "Captura",
+        "transport": "Transporte",
+        "storage": "Almacenamiento",
+        "grid": "Electricidad de la red",
+        "renewables": "FV, eólica y batería",
+        "bought": "CO₂ comprado por los usuarios",
+        "carbon": "Coste del carbono",
+        "total": "Total con captura",
+        "co2": "CO₂ al año",
+        "captured": "Capturado",
+        "stored": "Almacenado",
+        "utilised": "A usuarios",
+        "vented": "Emitido",
+        "net": "Emisiones netas",
+        "avoided": "Evitado",
+        "energy": "Energía en el emplazamiento",
+        "pv": "FV",
+        "wind": "Eólica",
+        "battery": "Batería",
+        "electricity": "Electricidad consumida",
+        "assumptions": "Estimación preliminar, no una optimización. CO₂ a {{price}} €/t, {{share}} % renovables propias, clima {{year}}, datos STORE_CO₂ {{snapshot}}."
       }
     },
     "layer5": {

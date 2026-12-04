@@ -15,6 +15,8 @@ import {
 } from "@/features/optimisation";
 
 import { chipClass } from "./chip";
+import { EstimateComparison } from "./EstimateComparison";
+import { useFormat } from "./format";
 import { useEstimateCase } from "./useEstimateCase";
 
 const SHARES: RenewableShare[] = [0.5, 0.8, 1];
@@ -31,21 +33,10 @@ const useElapsed = (running: boolean) => {
   return seconds;
 };
 
-export const useEuro = () => {
-  const { i18n } = useTranslation();
-  const format = new Intl.NumberFormat(i18n.language, {
-    style: "currency",
-    currency: "EUR",
-    notation: "compact",
-    maximumFractionDigits: 2,
-  });
-  return (value: number) => format.format(value);
-};
-
 /** Point 1 or 3 with its verdict, carbon included. */
 const VerdictCard: FC<{ point: EstimatePoint }> = ({ point }) => {
   const { t } = useTranslation();
-  const euro = useEuro();
+  const { euro } = useFormat();
   const pays = point.verdict.capture_pays;
   const amount = euro(Math.abs(point.verdict.net_benefit_eur));
 
@@ -157,6 +148,7 @@ export const EstimateRun: FC = () => {
           ))}
         </div>
       )}
+      {result && <EstimateComparison estimate={result} />}
     </div>
   );
 };

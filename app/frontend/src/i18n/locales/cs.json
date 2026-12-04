@@ -2668,6 +2668,31 @@
         "pays": "Záchyt se vyplatí: o {{amount}} ročně levnější",
         "doesNotPay": "Záchyt se nevyplatí: o {{amount}} ročně dražší",
         "totals": "{{withCapture}} se záchytem oproti {{baseline}} bez něj"
+      },
+      "result": {
+        "metric": "Ukazatel",
+        "costs": "Náklady za rok",
+        "capture": "Záchyt",
+        "transport": "Doprava",
+        "storage": "Ukládání",
+        "grid": "Elektřina ze sítě",
+        "renewables": "FV, vítr a baterie",
+        "bought": "CO₂ nakoupený odběrateli",
+        "carbon": "Náklady na uhlík",
+        "total": "Celkem se záchytem",
+        "co2": "CO₂ za rok",
+        "captured": "Zachyceno",
+        "stored": "Uloženo",
+        "utilised": "Odběratelům",
+        "vented": "Vypuštěno",
+        "net": "Čisté emise",
+        "avoided": "Zabráněno",
+        "energy": "Energie na místě",
+        "pv": "FV",
+        "wind": "Vítr",
+        "battery": "Baterie",
+        "electricity": "Spotřebovaná elektřina",
+        "assumptions": "Orientační odhad, ne optimalizace. CO₂ za {{price}} €/t, {{share}} % vlastních OZE, počasí {{year}}, data STORE_CO₂ {{snapshot}}."
       }
     },
     "layer5": {

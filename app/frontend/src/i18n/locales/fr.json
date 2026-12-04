@@ -2658,6 +2658,31 @@
         "pays": "Le captage est rentable : {{amount}} de moins par an",
         "doesNotPay": "Le captage n'est pas rentable : {{amount}} de plus par an",
         "totals": "{{withCapture}} avec captage contre {{baseline}} sans"
+      },
+      "result": {
+        "metric": "Indicateur",
+        "costs": "Coûts par an",
+        "capture": "Captage",
+        "transport": "Transport",
+        "storage": "Stockage",
+        "grid": "Électricité du réseau",
+        "renewables": "PV, éolien et batterie",
+        "bought": "CO₂ acheté par les utilisateurs",
+        "carbon": "Coût du carbone",
+        "total": "Total avec captage",
+        "co2": "CO₂ par an",
+        "captured": "Capté",
+        "stored": "Stocké",
+        "utilised": "Vers les utilisateurs",
+        "vented": "Rejeté",
+        "net": "Émissions nettes",
+        "avoided": "Évité",
+        "energy": "Énergie sur site",
+        "pv": "PV",
+        "wind": "Éolien",
+        "battery": "Batterie",
+        "electricity": "Électricité consommée",
+        "assumptions": "Estimation préliminaire, pas une optimisation. CO₂ à {{price}} €/t, {{share}} % d'énergies renouvelables propres, météo {{year}}, données STORE_CO₂ {{snapshot}}."
       }
     },
     "layer5": {

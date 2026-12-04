@@ -2662,6 +2662,31 @@
         "pays": "Fangst lønner seg: {{amount}} billigere i året",
         "doesNotPay": "Fangst lønner seg ikke: {{amount}} mer i året",
         "totals": "{{withCapture}} med fangst mot {{baseline}} uten"
+      },
+      "result": {
+        "metric": "Nøkkeltall",
+        "costs": "Kostnader i året",
+        "capture": "Fangst",
+        "transport": "Transport",
+        "storage": "Lagring",
+        "grid": "Nettstrøm",
+        "renewables": "Sol, vind og batteri",
+        "bought": "CO₂ kjøpt av brukere",
+        "carbon": "Karbonkostnad",
+        "total": "Totalt med fangst",
+        "co2": "CO₂ i året",
+        "captured": "Fanget",
+        "stored": "Lagret",
+        "utilised": "Til brukere",
+        "vented": "Sluppet ut",
+        "net": "Netto utslipp",
+        "avoided": "Unngått",
+        "energy": "Energi på stedet",
+        "pv": "Sol",
+        "wind": "Vind",
+        "battery": "Batteri",
+        "electricity": "Strøm brukt",
+        "assumptions": "Grovt estimat, ikke en optimering. CO₂ til {{price}} €/t, {{share}} % egen fornybar, vær {{year}}, STORE_CO₂-data {{snapshot}}."
       }
     },
     "layer5": {

@@ -2662,6 +2662,31 @@
         "pays": "Abscheidung lohnt sich: {{amount}} pro Jahr günstiger",
         "doesNotPay": "Abscheidung lohnt sich nicht: {{amount}} pro Jahr mehr",
         "totals": "{{withCapture}} mit Abscheidung gegenüber {{baseline}} ohne"
+      },
+      "result": {
+        "metric": "Kennzahl",
+        "costs": "Kosten pro Jahr",
+        "capture": "Abscheidung",
+        "transport": "Transport",
+        "storage": "Speicherung",
+        "grid": "Netzstrom",
+        "renewables": "PV, Wind und Batterie",
+        "bought": "Von Nutzern gekauftes CO₂",
+        "carbon": "CO₂-Kosten",
+        "total": "Gesamt mit Abscheidung",
+        "co2": "CO₂ pro Jahr",
+        "captured": "Abgeschieden",
+        "stored": "Gespeichert",
+        "utilised": "An Nutzer",
+        "vented": "Freigesetzt",
+        "net": "Nettoemissionen",
+        "avoided": "Vermieden",
+        "energy": "Energie vor Ort",
+        "pv": "PV",
+        "wind": "Wind",
+        "battery": "Batterie",
+        "electricity": "Verbrauchter Strom",
+        "assumptions": "Überschlagsschätzung, keine Optimierung. CO₂ zu {{price}} €/t, {{share}} % eigene Erneuerbare, Wetter {{year}}, STORE_CO₂-Daten {{snapshot}}."
       }
     },
     "layer5": {

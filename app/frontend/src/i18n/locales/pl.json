@@ -2668,6 +2668,31 @@
         "pays": "Wychwyt się opłaca: {{amount}} rocznie taniej",
         "doesNotPay": "Wychwyt się nie opłaca: {{amount}} rocznie więcej",
         "totals": "{{withCapture}} z wychwytem wobec {{baseline}} bez"
+      },
+      "result": {
+        "metric": "Wskaźnik",
+        "costs": "Koszty rocznie",
+        "capture": "Wychwyt",
+        "transport": "Transport",
+        "storage": "Składowanie",
+        "grid": "Prąd z sieci",
+        "renewables": "PV, wiatr i bateria",
+        "bought": "CO₂ kupione przez odbiorców",
+        "carbon": "Koszt CO₂",
+        "total": "Razem z wychwytem",
+        "co2": "CO₂ rocznie",
+        "captured": "Wychwycone",
+        "stored": "Składowane",
+        "utilised": "Do odbiorców",
+        "vented": "Uwolnione",
+        "net": "Emisje netto",
+        "avoided": "Uniknięte",
+        "energy": "Energia na miejscu",
+        "pv": "PV",
+        "wind": "Wiatr",
+        "battery": "Bateria",
+        "electricity": "Zużyty prąd",
+        "assumptions": "Wstępny szacunek, nie optymalizacja. CO₂ po {{price}} €/t, {{share}} % własnych OZE, pogoda {{year}}, dane STORE_CO₂ {{snapshot}}."
       }
     },
     "layer5": {
