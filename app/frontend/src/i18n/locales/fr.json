@@ -2607,7 +2607,8 @@
         "level": "Niveau NUTS",
         "fromSelection": "Régions de vos sites choisis :",
         "placeholder": "Autre code, p. ex. NL13",
-        "addCode": "Ajouter un code NUTS"
+        "addCode": "Ajouter un code NUTS",
+        "hintPick": "Choisissez au moins une région."
       },
       "options": {
         "question": "Des options ?",

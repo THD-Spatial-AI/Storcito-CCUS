@@ -2617,7 +2617,8 @@
         "level": "Poziom NUTS",
         "fromSelection": "Regiony Twoich wybranych lokalizacji:",
         "placeholder": "Inny kod, np. NL13",
-        "addCode": "Dodaj kod NUTS"
+        "addCode": "Dodaj kod NUTS",
+        "hintPick": "Wybierz co najmniej jeden region."
       },
       "options": {
         "question": "Jakieś opcje?",

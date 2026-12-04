@@ -2617,7 +2617,8 @@
         "level": "Úroveň NUTS",
         "fromSelection": "Regiony vašich vybraných lokalit:",
         "placeholder": "Jiný kód, např. NL13",
-        "addCode": "Přidat kód NUTS"
+        "addCode": "Přidat kód NUTS",
+        "hintPick": "Vyberte alespoň jeden region."
       },
       "options": {
         "question": "Nějaké možnosti?",

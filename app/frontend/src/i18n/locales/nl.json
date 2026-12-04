@@ -2621,7 +2621,8 @@
         "level": "NUTS-niveau",
         "fromSelection": "Regio's van uw gekozen locaties:",
         "placeholder": "Andere code, bijv. NL13",
-        "addCode": "NUTS-code toevoegen"
+        "addCode": "NUTS-code toevoegen",
+        "hintPick": "Kies minstens één regio."
       },
       "options": {
         "question": "Nog opties?",

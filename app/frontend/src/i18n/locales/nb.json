@@ -2611,7 +2611,8 @@
         "level": "NUTS-nivå",
         "fromSelection": "Regioner for stedene du har valgt:",
         "placeholder": "Annen kode, f.eks. NL13",
-        "addCode": "Legg til en NUTS-kode"
+        "addCode": "Legg til en NUTS-kode",
+        "hintPick": "Velg minst én region."
       },
       "options": {
         "question": "Noen valg?",

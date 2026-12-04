@@ -2607,7 +2607,8 @@
         "level": "Nivel NUTS",
         "fromSelection": "Regiones de sus emplazamientos elegidos:",
         "placeholder": "Otro código, p. ej. NL13",
-        "addCode": "Añadir un código NUTS"
+        "addCode": "Añadir un código NUTS",
+        "hintPick": "Elija al menos una región."
       },
       "options": {
         "question": "¿Alguna opción?",

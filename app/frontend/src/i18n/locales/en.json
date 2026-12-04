@@ -2611,7 +2611,8 @@
         "level": "NUTS level",
         "fromSelection": "Regions of your selected sites:",
         "placeholder": "Other code, e.g. NL13",
-        "addCode": "Add a NUTS code"
+        "addCode": "Add a NUTS code",
+        "hintPick": "Pick at least one region."
       },
       "options": {
         "question": "Any options?",

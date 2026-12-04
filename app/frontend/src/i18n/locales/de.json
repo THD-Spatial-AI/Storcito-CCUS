@@ -2611,7 +2611,8 @@
         "level": "NUTS-Ebene",
         "fromSelection": "Regionen Ihrer ausgewählten Standorte:",
         "placeholder": "Anderer Code, z. B. NL13",
-        "addCode": "NUTS-Code hinzufügen"
+        "addCode": "NUTS-Code hinzufügen",
+        "hintPick": "Wählen Sie mindestens eine Region."
       },
       "options": {
         "question": "Weitere Optionen?",

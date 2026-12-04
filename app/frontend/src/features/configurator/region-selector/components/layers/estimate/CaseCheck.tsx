@@ -4,7 +4,10 @@ import { AlertTriangle, CheckCircle2, Loader2, XCircle } from "lucide-react";
 import { Button } from "@spatialhub/ui";
 import { useTranslation } from "@/i18n";
 
+import { useNodesQuery } from "@/features/co2-nodes";
 import { caseRequestOf, optimisationError, optimisationService, useEstimateStore } from "@/features/optimisation";
+
+import { missingPick } from "./readiness";
 
 /** Asks AdOpT if the case can run. */
 export const CaseCheck: FC = () => {
@@ -12,6 +15,14 @@ export const CaseCheck: FC = () => {
   const state = useEstimateStore();
   const request = useMemo(() => caseRequestOf(state), [state]);
   const check = useMutation({ mutationFn: optimisationService.check });
+  const { data: catalogue } = useNodesQuery();
+
+  // don't send a case the backend would refuse anyway, say what's missing instead
+  const missing = useMemo(() => {
+    if (!state.application) return null;
+    const picked = (catalogue ?? []).filter((node) => state.siteIds.includes(node.id));
+    return missingPick(state.application, picked, state.nutsCodes);
+  }, [catalogue, state.application, state.siteIds, state.nutsCodes]);
 
   // a result is only shown for the case it was made for
   const key = JSON.stringify(request);
@@ -24,12 +35,13 @@ export const CaseCheck: FC = () => {
         type="button"
         variant="outline"
         size="sm"
-        disabled={!request || check.isPending}
+        disabled={!request || !!missing || check.isPending}
         onClick={() => request && check.mutate(request)}
       >
         {check.isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden />}
         {t("configurator.estimate.check.button", "Check the case")}
       </Button>
+      {missing && <p className="text-xs text-muted-foreground">{t(missing.key, missing.fallback)}</p>}
 
       {current && check.isError && (
         <p className="flex items-start gap-2 rounded-lg border border-destructive/40 bg-destructive/5 p-3 text-xs text-destructive">
