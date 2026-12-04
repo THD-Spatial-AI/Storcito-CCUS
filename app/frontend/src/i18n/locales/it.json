@@ -2688,7 +2688,7 @@
         "wind": "Eolico",
         "battery": "Batteria",
         "electricity": "Elettricità consumata",
-        "assumptions": "Stima preliminare, non un'ottimizzazione. CO₂ a {{price}} €/t, {{share}} % rinnovabili proprie, meteo {{year}}, dati STORE_CO₂ {{snapshot}}."
+        "assumptions": "Stima preliminare, non un'ottimizzazione. CO₂ a {{price}} €/t, {{share}} % rinnovabili proprie, meteo {{year}}, dati STORE_CO2 {{snapshot}}."
       }
     },
     "layer5": {

@@ -2696,7 +2696,7 @@
         "wind": "Wind",
         "battery": "Batterij",
         "electricity": "Verbruikte stroom",
-        "assumptions": "Globale schatting, geen optimalisatie. CO₂ tegen {{price}} €/t, {{share}} % eigen hernieuwbaar, weer {{year}}, STORE_CO₂-gegevens {{snapshot}}."
+        "assumptions": "Globale schatting, geen optimalisatie. CO₂ tegen {{price}} €/t, {{share}} % eigen hernieuwbaar, weer {{year}}, STORE_CO2-gegevens {{snapshot}}."
       }
     },
     "layer5": {

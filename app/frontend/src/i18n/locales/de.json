@@ -2686,7 +2686,7 @@
         "wind": "Wind",
         "battery": "Batterie",
         "electricity": "Verbrauchter Strom",
-        "assumptions": "Überschlagsschätzung, keine Optimierung. CO₂ zu {{price}} €/t, {{share}} % eigene Erneuerbare, Wetter {{year}}, STORE_CO₂-Daten {{snapshot}}."
+        "assumptions": "Überschlagsschätzung, keine Optimierung. CO₂ zu {{price}} €/t, {{share}} % eigene Erneuerbare, Wetter {{year}}, STORE_CO2-Daten {{snapshot}}."
       }
     },
     "layer5": {

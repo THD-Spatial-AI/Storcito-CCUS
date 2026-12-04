@@ -2692,7 +2692,7 @@
         "wind": "Vítr",
         "battery": "Baterie",
         "electricity": "Spotřebovaná elektřina",
-        "assumptions": "Orientační odhad, ne optimalizace. CO₂ za {{price}} €/t, {{share}} % vlastních OZE, počasí {{year}}, data STORE_CO₂ {{snapshot}}."
+        "assumptions": "Orientační odhad, ne optimalizace. CO₂ za {{price}} €/t, {{share}} % vlastních OZE, počasí {{year}}, data STORE_CO2 {{snapshot}}."
       }
     },
     "layer5": {

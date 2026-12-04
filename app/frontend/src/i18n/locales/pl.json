@@ -2692,7 +2692,7 @@
         "wind": "Wiatr",
         "battery": "Bateria",
         "electricity": "Zużyty prąd",
-        "assumptions": "Wstępny szacunek, nie optymalizacja. CO₂ po {{price}} €/t, {{share}} % własnych OZE, pogoda {{year}}, dane STORE_CO₂ {{snapshot}}."
+        "assumptions": "Wstępny szacunek, nie optymalizacja. CO₂ po {{price}} €/t, {{share}} % własnych OZE, pogoda {{year}}, dane STORE_CO2 {{snapshot}}."
       }
     },
     "layer5": {

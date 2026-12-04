@@ -2686,7 +2686,7 @@
         "wind": "Wind",
         "battery": "Battery",
         "electricity": "Electricity used",
-        "assumptions": "Screening estimate, not an optimisation. CO₂ at {{price}} €/t, {{share}} % own renewables, weather {{year}}, STORE_CO₂ data {{snapshot}}."
+        "assumptions": "Screening estimate, not an optimisation. CO₂ at {{price}} €/t, {{share}} % own renewables, weather {{year}}, STORE_CO2 data {{snapshot}}."
       }
     },
     "layer5": {

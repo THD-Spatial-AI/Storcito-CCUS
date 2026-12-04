@@ -111,7 +111,7 @@ export const EstimateComparison: FC<{ estimate: Estimate }> = ({ estimate }) => 
           year: assumptions.climate_year,
           snapshot: assumptions.snapshot,
           defaultValue:
-            "Screening estimate, not an optimisation. CO₂ at {{price}} €/t, {{share}} % own renewables, weather {{year}}, STORE_CO₂ data {{snapshot}}.",
+            "Screening estimate, not an optimisation. CO₂ at {{price}} €/t, {{share}} % own renewables, weather {{year}}, STORE_CO2 data {{snapshot}}.",
         })}
       </p>
     </div>
