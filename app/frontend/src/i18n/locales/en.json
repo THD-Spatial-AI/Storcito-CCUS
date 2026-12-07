@@ -1207,6 +1207,10 @@
       "manageRiskModels": "Manage risk models",
       "settings": "Settings",
       "configurePreferences": "Configure preferences"
+    },
+    "groups": {
+      "platform": "Platform",
+      "people": "People"
     }
   },
   "userManagement": {
