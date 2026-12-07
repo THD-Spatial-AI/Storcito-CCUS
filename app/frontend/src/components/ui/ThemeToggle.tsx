@@ -24,6 +24,9 @@ const ThemeToggle: React.FC = () => {
 		<Tooltip>
 			<TooltipTrigger asChild>
 				<button
+					type="button"
+					role="switch"
+					aria-checked={isDark}
 					onClick={() => setTheme(isDark ? 'light' : 'dark')}
 					className="relative inline-flex h-5 w-10 items-center rounded-full bg-gray-300 dark:bg-gray-600 transition-colors duration-300 ease-in-out cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
 					aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}

@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
+import { useRemainingSeconds } from "@/hooks/useRemainingSeconds";
 import { Clock, RefreshCw, LogOut } from "lucide-react";
 import { Button } from "@spatialhub/ui";
 import { useSessionTimer } from "@/hooks/useSessionTimer";
@@ -10,27 +11,7 @@ export const SessionExpiryBanner: React.FC = () => {
   const { isWarning, resetTimer, formatTime, isActive, getRemainingSeconds } = useSessionTimer();
   const handleLogout = useLogout();
 
-  const [localSeconds, setLocalSeconds] = useState(0);
-
-  useEffect(() => {
-    if (!isActive || !isWarning) return;
-
-    let animationFrameId: number;
-    let lastTick = 0;
-
-    const tick = (timestamp: number) => {
-      // Throttle to roughly once per second
-      if (timestamp - lastTick > 1000) {
-        setLocalSeconds(getRemainingSeconds());
-        lastTick = timestamp;
-      }
-      animationFrameId = requestAnimationFrame(tick);
-    };
-
-    animationFrameId = requestAnimationFrame(tick);
-
-    return () => cancelAnimationFrame(animationFrameId);
-  }, [isActive, isWarning, getRemainingSeconds]);
+  const localSeconds = useRemainingSeconds(getRemainingSeconds, isActive && isWarning);
 
   if (!isActive || !isWarning || localSeconds > BANNER_THRESHOLD_SECONDS) return null;
 

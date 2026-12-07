@@ -86,9 +86,14 @@ const Pagination: React.FC<PaginationProps> = ({
 									<span className="text-muted-foreground">{t("common.pagination.noResults")}</span>
 								) : (
 									<>
-										{t("common.pagination.showing")} <span className="font-medium text-foreground">{startItem}</span> {t("common.pagination.to")}{" "}
-										<span className="font-medium text-foreground">{endItem}</span> {t("common.pagination.of")}{" "}
-										<span className="font-medium text-foreground">{totalItems}</span> {t("common.pagination.results")}
+										<span className="tabular-nums">
+											{t("common.pagination.range", {
+												start: startItem,
+												end: endItem,
+												total: totalItems,
+												defaultValue: "Showing {{start}}–{{end}} of {{total}}",
+											})}
+										</span>
 									</>
 								)}
 							</>

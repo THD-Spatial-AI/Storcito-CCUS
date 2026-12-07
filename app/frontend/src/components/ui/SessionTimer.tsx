@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
+import { useRemainingSeconds } from "@/hooks/useRemainingSeconds";
 import { Clock } from "lucide-react";
 import {
   Tooltip,
@@ -24,27 +25,7 @@ export const SessionTimer: React.FC<SessionTimerProps> = ({
   const { isWarning, resetTimer, formatTime, isActive, getRemainingSeconds } =
     useSessionTimer({ warningThreshold });
 
-  const [localSeconds, setLocalSeconds] = useState(0);
-
-  useEffect(() => {
-    if (!isActive) return;
-
-    let animationFrameId: number;
-    let lastTick = 0;
-
-    const tick = (timestamp: number) => {
-      // Update local state roughly once per second
-      if (timestamp - lastTick > 1000) {
-        setLocalSeconds(getRemainingSeconds());
-        lastTick = timestamp;
-      }
-      animationFrameId = requestAnimationFrame(tick);
-    };
-
-    animationFrameId = requestAnimationFrame(tick);
-
-    return () => cancelAnimationFrame(animationFrameId);
-  }, [isActive, getRemainingSeconds]);
+  const localSeconds = useRemainingSeconds(getRemainingSeconds, isActive);
 
   if (!isActive) return null;
 
