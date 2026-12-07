@@ -46,8 +46,9 @@ export function useUserCrud({
 			const payload: CreateUserPayload = {
 				email: userData.email,
 				name: userData.name,
-				password: userData.password || undefined,
+				password: userData.send_invite ? undefined : userData.password || undefined,
 				access_level: userData.access_level,
+				send_invite: Boolean(userData.send_invite),
 			};
 
 			if ((isManager(user) || isExpert(user)) && selectedGroup) {
@@ -59,7 +60,19 @@ export function useUserCrud({
 			if (data.success) {
 				await new Promise(resolve => setTimeout(resolve, 200));
 				await fetchUsers();
-				setNotification({ open: true, message: t("userManagement.notifications.userCreated"), severity: "success" });
+				// invite can fail
+				const inviteFailed = userData.send_invite && (data.data as { invite_sent?: boolean } | undefined)?.invite_sent === false;
+				setNotification(
+					inviteFailed
+						? { open: true, message: t("userManagement.notifications.inviteFailed", "User created, but the invite e-mail could not be sent. Send it again from the user menu."), severity: "warning" }
+						: {
+								open: true,
+								message: userData.send_invite
+									? t("userManagement.notifications.inviteSent", { email: userData.email, defaultValue: "User created. An e-mail to set the password was sent to {{email}}." })
+									: t("userManagement.notifications.userCreated"),
+								severity: "success",
+							}
+				);
 				if (onUsersMutated) onUsersMutated();
 				return true;
 			} else {

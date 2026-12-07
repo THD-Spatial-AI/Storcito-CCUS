@@ -1,6 +1,6 @@
 import type { User } from "@/types/user";
 
-export type AccessLevel = User["access_level"];
+type AccessLevel = User["access_level"];
 
 const ACCESS_LEVEL_ORDER: AccessLevel[] = ["very_low", "intermediate", "manager", "expert"];
 

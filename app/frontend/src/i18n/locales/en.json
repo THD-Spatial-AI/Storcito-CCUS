@@ -268,7 +268,8 @@
         "emailVerified": "Email Verified",
         "password": "Password",
         "confirmPassword": "Confirm Password",
-        "modelLimit": "Model Limit"
+        "modelLimit": "Model Limit",
+        "sendInvite": "E-mail the user a link to set their password"
       },
       "placeholders": {
         "fullName": "Enter full name",

@@ -1,5 +1,6 @@
 import type { Dispatch, SetStateAction } from "react";
 import { UniversalForm } from "@spatialhub/forms";
+import { UserPen, UserPlus } from "lucide-react";
 import Notification from "@/components/ui/Notification";
 import type { FormDataConvertible } from "@/hooks/useForm";
 import { getUserFormSections } from "@/configuration/formConfigurations";
@@ -53,6 +54,20 @@ export function UserManagementModals({
 	user, editDialog, addDialog, groupManagementDialog, changeGroupDialog, bulkChangeGroupDialog, renameGroupDialog, formData, formLoading, formErrors, handleFormChange, handleSaveUser, resetForm, fetchGroups, fetchUsers, setGroupReloadKey, setNotification, groups, selectedGroupId, setSelectedGroupId, handleConfirmGroupChange, selectedUsersCount, bulkSelectedGroupId, setBulkSelectedGroupId, handleConfirmBulkGroupChange, groupNewName, setGroupNewName, handleConfirmRenameGroup, notification, hideNotification,
 }: UserManagementModalsProps) {
 	const { t } = useTranslation();
+	// live mismatch hint
+	const confirmError: Record<string, string> =
+		formData.password_confirmation && formData.password !== formData.password_confirmation
+			? { password_confirmation: t("profile.password.mismatch", "Passwords do not match") }
+			: {};
+
+	// group picker field
+	const groupSelectField = {
+		key: "group_id",
+		label: t("userManagement.groups.selectGroup"),
+		type: "select" as const,
+		required: true,
+		options: groups.map((g) => ({ value: g.id, label: getGroupFullDisplayName(g) })),
+	};
 
 	return (
 		<>
@@ -64,13 +79,14 @@ export function UserManagementModals({
 				resetForm();
 			}}
 			title={editDialog.selectedItem ? t("userManagement.dialog.editTitle") : t("userManagement.dialog.addTitle")}
-			sections={getUserFormSections(!!editDialog.selectedItem, t, user?.access_level)}
+			sections={getUserFormSections(!!editDialog.selectedItem, t, user?.access_level, formData.access_level, formData.send_invite !== false)}
+			Icon={editDialog.selectedItem ? UserPen : UserPlus}
 			values={formData as unknown as Record<string, FormDataConvertible>}
 			onChange={handleFormChange}
 			onSubmit={handleSaveUser}
 			submitText={editDialog.selectedItem ? t("userManagement.dialog.updateUser") : t("userManagement.dialog.createUser")}
 			loading={formLoading}
-			errors={formErrors}
+			errors={{ ...formErrors, ...confirmError }}
 			maxWidth="lg"
 		/>
 		{isExpertOrManager(user) && (
@@ -105,16 +121,7 @@ export function UserManagementModals({
 							value: changeGroupDialog.selectedItem?.name || "",
 							disabled: true,
 						},
-						{
-							key: "group_id",
-							label: t("userManagement.groups.selectGroup"),
-							type: "select",
-							required: true,
-							options: groups.map(g => ({
-								value: g.id,
-								label: getGroupFullDisplayName(g)
-							})),
-						},
+						groupSelectField,
 					],
 			},
 		]}
@@ -149,16 +156,7 @@ export function UserManagementModals({
 						value: t("userManagement.actions.selected", { count: selectedUsersCount }),
 						disabled: true,
 					},
-					{
-						key: "group_id",
-						label: t("userManagement.groups.selectGroup"),
-						type: "select",
-						required: true,
-						options: groups.map(g => ({
-							value: g.id,
-							label: getGroupFullDisplayName(g)
-						})),
-					},
+					groupSelectField,
 				],
 			},
 		]}

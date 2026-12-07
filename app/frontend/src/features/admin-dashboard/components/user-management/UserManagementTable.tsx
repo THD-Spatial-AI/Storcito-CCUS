@@ -1,4 +1,4 @@
-import { Check, CheckCircle, Copy, Edit, KeyRound, Mail, Shield, Trash2, UserCheck, UserCog, Users, UserX, XCircle } from "lucide-react";
+import { Check, CheckCircle, Copy, Edit, KeyRound, MailPlus, Mail, Shield, Trash2, UserCheck, UserCog, Users, UserX, XCircle } from "lucide-react";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@spatialhub/ui";
 import Pagination from "@/components/ui/Pagination";
 import ModelActionGroup from "@/components/shared/ModelActionGroup";
@@ -8,7 +8,7 @@ import { getGroupDisplayName, getGroupFullDisplayName } from "@/components/works
 import { getAccessLevelColor, getAccessLevelIconColor, getAccessLevelName, isExpertOrManager, isManager } from "@/features/admin-dashboard/utils/accessLevelUtils";
 import { useTranslation } from "@/i18n";
 import type { User } from "./types";
-import { TableSkeleton } from "@/components/shared/TableSkeleton";
+import { TableSkeleton } from "@/components/ui/TableSkeleton";
 
 function getUsersEmptyMessage(t: (key: string, params?: Record<string, string>) => string, user: User | null | undefined, noResults: boolean, search: string): string {
 	if (user && isManager(user)) {
@@ -48,6 +48,7 @@ interface UserManagementTableProps {
 	handleEditUser: (user: User) => void;
 	handleDeleteUser: (user: User) => void | Promise<void>;
 	handleApiTokens: (user: User) => void;
+	handleSendPasswordEmail: (user: User) => void;
 	noResults: boolean;
 	debouncedSearch: string;
 	page: number;
@@ -58,7 +59,7 @@ interface UserManagementTableProps {
 }
 
 export function UserManagementTable({
-	user, users, groups, loading, selectedUsers, isSelected, handleSelectUser, handleSelectAll, handleCopyEmail, copiedEmail, handleChangeGroup, handleToggleUser, handleEditUser, handleDeleteUser, handleApiTokens, noResults, debouncedSearch, page, totalCount, rowsPerPage, setPage, setRowsPerPage,
+	user, users, groups, loading, selectedUsers, isSelected, handleSelectUser, handleSelectAll, handleCopyEmail, copiedEmail, handleChangeGroup, handleToggleUser, handleEditUser, handleDeleteUser, handleApiTokens, handleSendPasswordEmail, noResults, debouncedSearch, page, totalCount, rowsPerPage, setPage, setRowsPerPage,
 }: UserManagementTableProps) {
 	const { t } = useTranslation();
 	const canManageUsers = isExpertOrManager(user);
@@ -71,7 +72,7 @@ export function UserManagementTable({
 					<div className="flex items-center gap-2 text-sm text-muted-foreground">
 						<span>{t("userManagement.loadingUsers")}</span>
 					</div>
-					<TableSkeleton />
+					<TableSkeleton rows={6} withCheckbox />
 				</div>
 			) : users.length === 0 ? (
 				<div className="p-4 sm:p-5">
@@ -232,6 +233,14 @@ export function UserManagementTable({
 														? "!text-emerald-800 dark:!text-emerald-300 bg-emerald-600/20 hover:bg-emerald-600/30"
 														: undefined,
 													onClick: () => handleApiTokens(tableUser),
+												}] : []),
+												// set-password link
+												...(canManageUsers ? [{
+													key: "password-email",
+													icon: MailPlus,
+													tooltip: t("userManagement.actions.sendPasswordEmail", "E-mail a link to set a new password"),
+													variant: "default" as const,
+													onClick: () => handleSendPasswordEmail(tableUser),
 												}] : []),
 												{
 													key: "edit",

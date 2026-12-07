@@ -22,14 +22,8 @@ export interface UserFormData {
 	password?: string;
 	password_confirmation?: string;
 	model_limit?: number | string;
-}
-
-export interface ApiResponse<T> {
-	success: boolean;
-	message: string;
-	data?: T;
-	users?: T;
-	errors?: Record<string, string>;
+	/** email set-password link */
+	send_invite?: boolean;
 }
 
 export interface NotificationState {
@@ -44,4 +38,5 @@ export type CreateUserPayload = {
 	password?: string;
 	access_level: User["access_level"];
 	group_id?: Group["id"];
+	send_invite?: boolean;
 };
