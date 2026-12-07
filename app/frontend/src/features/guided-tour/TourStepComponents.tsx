@@ -91,7 +91,7 @@ const TourTooltip: React.FC<TourTooltipProps> = ({
 				tooltipProps.ref?.(el);
 			}}
 			tabIndex={-1}
-			className="tour-tooltip-card relative w-[min(380px,calc(100vw-2rem))] rounded-2xl border border-border bg-popover text-popover-foreground shadow-2xl focus:outline-2 focus:outline-ring focus:outline-offset-2"
+			className="tour-tooltip-card relative w-[min(420px,calc(100vw-2rem))] rounded-2xl border border-border bg-popover text-popover-foreground shadow-2xl focus:outline-2 focus:outline-ring focus:outline-offset-2"
 		>
 			<div key={index} className="tour-step-body space-y-3 p-4 sm:p-5">
 				<div className="flex items-start gap-3">
@@ -109,7 +109,7 @@ const TourTooltip: React.FC<TourTooltipProps> = ({
 								</span>
 							)}
 						</div>
-						<h3 className="mt-1 text-base font-semibold text-foreground">{t(def.titleKey)}</h3>
+						<h3 className="mt-1 text-lg font-semibold text-foreground">{t(def.titleKey)}</h3>
 					</div>
 					<button
 						{...closeProps}
@@ -119,12 +119,12 @@ const TourTooltip: React.FC<TourTooltipProps> = ({
 					</button>
 				</div>
 
-				<p className="text-sm leading-relaxed text-muted-foreground">{t(def.descriptionKey)}</p>
+				<p className="text-base leading-relaxed text-muted-foreground">{t(def.descriptionKey)}</p>
 
 				{def.preview && <TourPreviewChip def={def} />}
 
 				{def.tipKey && (
-					<div className="flex items-start gap-2 rounded-lg border border-border bg-muted p-2.5 text-xs">
+					<div className="flex items-start gap-2 rounded-lg border border-border bg-muted p-2.5 text-sm">
 						<Info className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
 						<span>
 							{def.tipTitleKey && (
