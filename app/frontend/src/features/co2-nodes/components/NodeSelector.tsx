@@ -1,5 +1,5 @@
 import { useMemo, useState, type FC } from "react";
-import { AlertCircle, Database, Factory, Globe, Loader2, RotateCcw, Search } from "lucide-react";
+import { AlertCircle, Database, Factory, Globe, Loader2, RotateCcw, Search, X } from "lucide-react";
 import { useTranslation } from "@/i18n";
 
 import { useEnsureNodes, useLoadDeferredNodes, useNodesQuery } from "../hooks/useNodesQuery";
@@ -266,8 +266,9 @@ export const NodeSelector: FC<NodeSelectorProps> = ({ selectedIds, onChange }) =
   // Selected, outside period.
   const outsidePeriod = nodes.filter((n) => selected.has(n.id) && !operatesIn(n, period)).length;
 
-  const emitterCount = nodes.filter((n) => selected.has(n.id) && isEmitterCategory(n.node_type)).length;
-  const sinkCount = nodes.filter((n) => selected.has(n.id) && isSinkCategory(n.node_type)).length;
+  const pickedNodes = nodes.filter((n) => selected.has(n.id));
+  const emitterCount = pickedNodes.filter((n) => isEmitterCategory(n.node_type)).length;
+  const sinkCount = pickedNodes.filter((n) => isSinkCategory(n.node_type)).length;
 
   const hasActiveFilters =
     countryFilter.size > 0 ||
@@ -341,6 +342,30 @@ export const NodeSelector: FC<NodeSelectorProps> = ({ selectedIds, onChange }) =
         {selectedIds.length === 0 && <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
           {t("co2Nodes.selectHint", "Nothing selected yet. Tick sites below or click them on the map.")}
         </p>}
+        {pickedNodes.length > 0 && (
+          <ul className="mt-3 max-h-48 space-y-1 overflow-y-auto">
+            {pickedNodes.map((node) => (
+              <li key={node.id} className="flex items-center gap-2 rounded-lg bg-background px-2 py-1.5 text-xs">
+                <span
+                  aria-hidden="true"
+                  className="h-2 w-2 shrink-0 rounded-full"
+                  style={{ backgroundColor: isEmitterCategory(node.node_type) ? EMITTER_COLOR : SINK_COLOR }}
+                />
+                <span className="min-w-0 flex-1 truncate" title={node.node_name ?? node.node_id}>
+                  {node.node_name || node.node_id}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => toggleNode(node)}
+                  aria-label={t("co2Nodes.removeSite", { name: node.node_name || node.node_id, defaultValue: "Remove {{name}}" })}
+                  className="rounded p-0.5 text-muted-foreground hover:text-destructive focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
 
 
