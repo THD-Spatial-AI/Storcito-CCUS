@@ -128,12 +128,8 @@ function sanitizeDownloadFilename(filename: string | null | undefined, fallback:
   return truncateKeepingExtension(sanitized, MAX_FILENAME_LENGTH);
 }
 
-export function downloadBlobResponse(response: AxiosResponse<Blob>, fallbackFilename: string): string {
-  const contentDisposition = getHeaderValue(response.headers, 'content-disposition');
-  const parsedFilename = extractFilenameFromContentDisposition(contentDisposition);
-  const filename = sanitizeDownloadFilename(parsedFilename, fallbackFilename);
-
-  const blob = response.data;
+/** save blob locally */
+export function saveBlob(blob: Blob, filename: string): void {
   const url = globalThis.URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
@@ -142,6 +138,14 @@ export function downloadBlobResponse(response: AxiosResponse<Blob>, fallbackFile
   link.click();
   link.remove();
   globalThis.URL.revokeObjectURL(url);
+}
+
+export function downloadBlobResponse(response: AxiosResponse<Blob>, fallbackFilename: string): string {
+  const contentDisposition = getHeaderValue(response.headers, 'content-disposition');
+  const parsedFilename = extractFilenameFromContentDisposition(contentDisposition);
+  const filename = sanitizeDownloadFilename(parsedFilename, fallbackFilename);
+
+  saveBlob(response.data, filename);
 
   return filename;
 }
