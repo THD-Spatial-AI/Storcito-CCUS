@@ -2199,7 +2199,7 @@
       "greeting": "Witaj na platformie symulacji CCUS!",
       "intro": "Poświęćmy chwilę na skonfigurowanie Twoich preferencji. Pomoże nam to spersonalizować Twoje doświadczenie i dostarczyć najbardziej odpowiednie informacje.",
       "step1": "Wybierz preferowany język",
-      "step2": "Ustaw preferencje mapy i powiadomień",
+      "step2": "Wybierz domyślną lokalizację na mapie",
       "step3": "Skonfiguruj ustawienia powiadomień",
       "timeNote": "To zajmie tylko minutę"
     },

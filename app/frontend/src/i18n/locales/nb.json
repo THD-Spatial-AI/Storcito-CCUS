@@ -2191,7 +2191,7 @@
       "greeting": "Velkommen til CCUS-simuleringsplattformen!",
       "intro": "La oss bruke et øyeblikk på å sette opp innstillingene dine. Det hjelper oss å tilpasse opplevelsen og gi deg den mest relevante informasjonen.",
       "step1": "Velg ønsket språk",
-      "step2": "Angi innstillinger for kart og varsler",
+      "step2": "Velg standardposisjonen på kartet",
       "step3": "Konfigurer varslingsinnstillinger",
       "timeNote": "Dette tar bare et minutt"
     },

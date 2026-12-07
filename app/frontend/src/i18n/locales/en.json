@@ -2196,7 +2196,7 @@
       "greeting": "Welcome to CCUS Simulation Platform!",
       "intro": "Let's take a moment to set up your preferences. This will help us personalize your experience and provide you with the most relevant information.",
       "step1": "Choose your preferred language",
-      "step2": "Set your map and notification preferences",
+      "step2": "Choose your default map location",
       "step3": "Configure notification settings",
       "timeNote": "This will only take a minute"
     },

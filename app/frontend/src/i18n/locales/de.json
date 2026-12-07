@@ -2191,7 +2191,7 @@
       "greeting": "Willkommen bei der CCUS-Simulationsplattform!",
       "intro": "Nehmen wir uns einen Moment Zeit, um Ihre Einstellungen festzulegen. Dies hilft uns, Ihr Erlebnis zu personalisieren und Ihnen die relevantesten Informationen bereitzustellen.",
       "step1": "Wählen Sie Ihre bevorzugte Sprache",
-      "step2": "Legen Sie Ihre Karten- und Benachrichtigungseinstellungen fest",
+      "step2": "Wählen Sie Ihren Standardort auf der Karte",
       "step3": "Konfigurieren Sie die Benachrichtigungseinstellungen",
       "timeNote": "Dies dauert nur eine Minute"
     },

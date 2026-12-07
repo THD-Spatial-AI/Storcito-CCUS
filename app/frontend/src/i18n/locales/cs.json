@@ -2199,7 +2199,7 @@
       "greeting": "Vítejte na platformě pro CCUS simulaci!",
       "intro": "Věnujme chvíli nastavení vašich preferencí. To nám pomůže přizpůsobit váš zážitek a poskytnout vám nejrelevantnější informace.",
       "step1": "Vyberte svůj preferovaný jazyk",
-      "step2": "Nastavte předvolby mapy a oznámení",
+      "step2": "Vyberte výchozí místo na mapě",
       "step3": "Nakonfigurujte nastavení oznámení",
       "timeNote": "Bude to trvat jen minutu"
     },

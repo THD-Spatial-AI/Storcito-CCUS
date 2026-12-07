@@ -2191,7 +2191,7 @@
       "greeting": "Bem-vindo à Plataforma de Simulação CCUS!",
       "intro": "Vamos dedicar um momento a configurar as suas preferências. Isto ajuda-nos a personalizar a sua experiência e a mostrar-lhe a informação mais relevante.",
       "step1": "Escolha o seu idioma preferido",
-      "step2": "Defina as suas preferências de mapa e notificações",
+      "step2": "Escolha a sua localização predefinida no mapa",
       "step3": "Configure as definições de notificações",
       "timeNote": "Isto demora apenas um minuto"
     },
