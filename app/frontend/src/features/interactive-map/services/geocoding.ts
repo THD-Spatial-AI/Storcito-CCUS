@@ -48,6 +48,7 @@ class GeocodingService {
 
       if (!Array.isArray(data)) return [];
 
+      const seen = new Set<string>();
       return (data as NominatimItem[]).map((item, index: number) => {
         const displayParts = [];
 
@@ -68,6 +69,12 @@ class GeocodingService {
           source: "nominatim",
           geojson: item.geojson,
         };
+      }).filter((place) => {
+        // nominatim repeats places
+        const key = place.name.toLowerCase();
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
       });
     } catch (error) {
       if (import.meta.env.DEV) console.error("Geocoding search failed:", error);
