@@ -1832,7 +1832,7 @@
       },
       "workspace": {
         "title": "Arbeidsområde",
-        "description": "Modeller hører til et arbeidsområde. Bytt arbeidsområde her, eller lag et nytt for å organisere prosjekter og dele dem med teamet ditt."
+        "description": "Modeller hører til et arbeidsområde. Bytt arbeidsområde her, eller lag et nytt. For å jobbe i team kan du dele et arbeidsområde fra menyen, eller én modell fra radmenyen, via e-post. Delte modeller åpnes her på plattformen og eksporteres ikke."
       },
       "demo": {
         "title": "CO₂-transport – Ruhr-området",

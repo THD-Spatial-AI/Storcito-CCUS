@@ -1832,7 +1832,7 @@
       },
       "workspace": {
         "title": "Arbeitsbereich",
-        "description": "Modelle gehören zu einem Arbeitsbereich. Wechseln Sie hier den Arbeitsbereich oder erstellen Sie einen neuen, um Projekte zu ordnen und mit Ihrem Team zu teilen."
+        "description": "Modelle gehören zu einem Arbeitsbereich. Wechseln Sie hier den Arbeitsbereich oder erstellen Sie einen neuen. Für die Arbeit im Team teilen Sie einen Arbeitsbereich über sein Menü oder ein einzelnes Modell über das Zeilenmenü per E-Mail. Geteilte Modelle öffnen sich hier in der Plattform und werden nicht exportiert."
       },
       "demo": {
         "title": "CO₂-Transport – Ruhrgebiet",

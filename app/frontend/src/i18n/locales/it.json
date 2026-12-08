@@ -1635,7 +1635,7 @@
       },
       "workspace": {
         "title": "Area di lavoro",
-        "description": "I modelli appartengono a un'area di lavoro. Cambia area qui o creane una nuova per organizzare i progetti e condividerli con il team."
+        "description": "I modelli appartengono a un'area di lavoro. Cambia area qui o creane una nuova. Per lavorare in team, condividi un'area dal suo menu, o un modello dal menu della riga, tramite email. I modelli condivisi si aprono qui nella piattaforma e non vengono esportati."
       },
       "demo": {
         "title": "Trasporto di CO₂ – bacino della Ruhr",

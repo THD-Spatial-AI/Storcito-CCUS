@@ -1639,7 +1639,7 @@
       },
       "workspace": {
         "title": "Pracovní prostor",
-        "description": "Modely patří do pracovního prostoru. Zde prostor přepnete nebo vytvoříte nový pro organizaci projektů a sdílení s týmem."
+        "description": "Modely patří do pracovního prostoru. Zde prostor přepnete nebo vytvoříte nový. Pro práci v týmu sdílejte prostor z jeho nabídky nebo jeden model z nabídky řádku pomocí e-mailu. Sdílené modely se otevírají zde na platformě a neexportují se."
       },
       "demo": {
         "title": "Doprava CO₂ – Porúří",

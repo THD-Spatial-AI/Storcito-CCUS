@@ -1836,7 +1836,7 @@
       },
       "workspace": {
         "title": "Espace de travail",
-        "description": "Les modèles appartiennent à un espace de travail. Changez d'espace ici ou créez-en un pour organiser vos projets et les partager avec votre équipe."
+        "description": "Les modèles appartiennent à un espace de travail. Changez d'espace ici ou créez-en un. Pour travailler en équipe, partagez un espace depuis son menu, ou un modèle depuis le menu de la ligne, par e-mail. Les modèles partagés s'ouvrent ici dans la plateforme et ne sont pas exportés."
       },
       "demo": {
         "title": "Transport de CO₂ – bassin de la Ruhr",

@@ -1635,7 +1635,7 @@
       },
       "workspace": {
         "title": "Werkruimte",
-        "description": "Modellen horen bij een werkruimte. Wissel hier van werkruimte of maak een nieuwe om projecten te ordenen en met je team te delen."
+        "description": "Modellen horen bij een werkruimte. Wissel hier van werkruimte of maak een nieuwe. Om met je team te werken, deel je een werkruimte via het menu, of één model via het rijmenu, per e-mail. Gedeelde modellen openen hier in het platform en worden niet geëxporteerd."
       },
       "demo": {
         "title": "CO₂-transport – Ruhrgebied",

@@ -1832,7 +1832,7 @@
       },
       "workspace": {
         "title": "Espaço de trabalho",
-        "description": "Os modelos pertencem a um espaço de trabalho. Troque de espaço aqui ou crie um novo para organizar projetos e partilhá-los com a sua equipa."
+        "description": "Os modelos pertencem a um espaço de trabalho. Troque de espaço aqui ou crie um novo. Para trabalhar em equipa, partilhe um espaço a partir do seu menu, ou um modelo a partir do menu da linha, por e-mail. Os modelos partilhados abrem aqui na plataforma e não são exportados."
       },
       "demo": {
         "title": "Transporte de CO₂ – bacia do Ruhr",

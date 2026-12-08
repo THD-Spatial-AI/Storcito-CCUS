@@ -1837,7 +1837,7 @@
       },
       "workspace": {
         "title": "Workspace",
-        "description": "Models belong to a workspace. Switch workspaces here, or create a new one to organise projects and share them with your team."
+        "description": "Models belong to a workspace. Switch workspaces here or create a new one. To work with your team, share a workspace from its menu, or one model from the row menu, by email. Shared models open here in the platform and are not exported."
       },
       "demo": {
         "title": "CO₂ transport – Ruhr area",

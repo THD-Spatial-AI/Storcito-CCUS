@@ -1639,7 +1639,7 @@
       },
       "workspace": {
         "title": "Obszar roboczy",
-        "description": "Modele należą do obszaru roboczego. Przełącz obszar tutaj lub utwórz nowy, aby porządkować projekty i udostępniać je zespołowi."
+        "description": "Modele należą do obszaru roboczego. Przełącz obszar tutaj lub utwórz nowy. Aby pracować w zespole, udostępnij obszar z jego menu albo jeden model z menu wiersza, podając e-mail. Udostępnione modele otwierają się tutaj na platformie i nie są eksportowane."
       },
       "demo": {
         "title": "Transport CO₂ – Zagłębie Ruhry",

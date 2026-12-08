@@ -1836,7 +1836,7 @@
       },
       "workspace": {
         "title": "Espacio de trabajo",
-        "description": "Los modelos pertenecen a un espacio de trabajo. Cambia de espacio aquí o crea uno nuevo para organizar proyectos y compartirlos con tu equipo."
+        "description": "Los modelos pertenecen a un espacio de trabajo. Cambia de espacio aquí o crea uno nuevo. Para trabajar en equipo, comparte un espacio desde su menú, o un modelo desde el menú de la fila, por correo electrónico. Los modelos compartidos se abren aquí en la plataforma y no se exportan."
       },
       "demo": {
         "title": "Transporte de CO₂ – cuenca del Ruhr",
