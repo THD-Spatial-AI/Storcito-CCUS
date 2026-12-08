@@ -1592,7 +1592,7 @@
         },
         "familyRow": {
           "title": "Jeden řádek na model",
-          "description": "Každý řádek je rodina modelů s původním modelem nahoře. Odznak verzí rozbalí kopie, od nejstarší."
+          "description": "Každý řádek je rodina modelů: původní model a verze z něj vytvořené. Kopírovat Konfiguraci vytvoří novou verzi (v2, v3 atd.) se stejným nastavením, které pak můžete změnit, například jiné roky nebo lokality. Odznak verzí je zobrazí, od nejstarší."
         },
         "columns": {
           "title": "Sloupce",

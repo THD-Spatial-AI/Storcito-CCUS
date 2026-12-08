@@ -1592,7 +1592,7 @@
         },
         "familyRow": {
           "title": "Jeden wiersz na model",
-          "description": "Każdy wiersz to rodzina modeli z modelem oryginalnym na górze. Odznaka wersji rozwija kopie, od najstarszej."
+          "description": "Każdy wiersz to rodzina modeli: model oryginalny i wersje z niego utworzone. Kopiuj Konfigurację tworzy nową wersję (v2, v3 itd.) z tymi samymi ustawieniami, które możesz potem zmienić, na przykład inne lata lub lokalizacje. Odznaka wersji je pokazuje, od najstarszej."
         },
         "columns": {
           "title": "Kolumny",

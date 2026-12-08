@@ -1790,7 +1790,7 @@
         },
         "familyRow": {
           "title": "One row per model",
-          "description": "Each row is a model family with the original model on top. The versions badge expands its copies, oldest first."
+          "description": "Each row is a model family: the original model and the versions made from it. Copy Configuration creates a new version (v2, v3 and so on) with the same settings, which you can then change, for example other years or sites. The versions badge lists them, oldest first."
         },
         "columns": {
           "title": "Columns",

@@ -1588,7 +1588,7 @@
         },
         "familyRow": {
           "title": "Una riga per modello",
-          "description": "Ogni riga è una famiglia di modelli con il modello originale in alto. Il badge delle versioni espande le copie, dalla più vecchia."
+          "description": "Ogni riga è una famiglia di modelli: il modello originale e le versioni create a partire da esso. Copia Configurazione crea una nuova versione (v2, v3 e così via) con le stesse impostazioni, che puoi poi modificare, ad esempio altri anni o altri siti. Il badge delle versioni le mostra, dalla più vecchia."
         },
         "columns": {
           "title": "Colonne",

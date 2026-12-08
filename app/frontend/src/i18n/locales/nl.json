@@ -1588,7 +1588,7 @@
         },
         "familyRow": {
           "title": "Eén rij per model",
-          "description": "Elke rij is een modelfamilie met het oorspronkelijke model bovenaan. De versiebadge klapt de kopieën uit, oudste eerst."
+          "description": "Elke rij is een modelfamilie: het oorspronkelijke model en de versies die ervan zijn gemaakt. Configuratie Kopiëren maakt een nieuwe versie (v2, v3 enzovoort) met dezelfde instellingen, die je daarna kunt aanpassen, bijvoorbeeld andere jaren of locaties. De versiebadge toont ze, oudste eerst."
         },
         "columns": {
           "title": "Kolommen",

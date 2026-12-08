@@ -1789,7 +1789,7 @@
         },
         "familyRow": {
           "title": "Una fila por modelo",
-          "description": "Cada fila es una familia de modelos con el modelo original arriba. La insignia de versiones despliega sus copias, de la más antigua a la más reciente."
+          "description": "Cada fila es una familia de modelos: el modelo original y las versiones creadas a partir de él. Copiar Configuración crea una nueva versión (v2, v3, etc.) con los mismos ajustes, que luego puedes cambiar, por ejemplo otros años u otros emplazamientos. La insignia de versiones las muestra, de la más antigua a la más reciente."
         },
         "columns": {
           "title": "Columnas",

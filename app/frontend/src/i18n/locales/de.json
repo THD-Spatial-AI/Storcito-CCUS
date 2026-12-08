@@ -1785,7 +1785,7 @@
         },
         "familyRow": {
           "title": "Eine Zeile pro Modell",
-          "description": "Jede Zeile ist eine Modellfamilie mit dem Originalmodell oben. Das Versions-Badge klappt die Kopien auf, die älteste zuerst."
+          "description": "Jede Zeile ist eine Modellfamilie: das Originalmodell und die daraus erstellten Versionen. Konfiguration kopieren erstellt eine neue Version (v2, v3 usw.) mit denselben Einstellungen, die Sie dann ändern können, zum Beispiel andere Jahre oder Standorte. Das Versions-Badge zeigt sie an, die älteste zuerst."
         },
         "columns": {
           "title": "Spalten",

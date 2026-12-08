@@ -1785,7 +1785,7 @@
         },
         "familyRow": {
           "title": "Uma linha por modelo",
-          "description": "Cada linha é uma família de modelos com o modelo original no topo. O distintivo de versões mostra as cópias, da mais antiga para a mais recente."
+          "description": "Cada linha é uma família de modelos: o modelo original e as versões criadas a partir dele. Copiar configuração cria uma nova versão (v2, v3, etc.) com as mesmas definições, que pode depois alterar, por exemplo outros anos ou locais. O distintivo de versões mostra-as, da mais antiga para a mais recente."
         },
         "columns": {
           "title": "Colunas",

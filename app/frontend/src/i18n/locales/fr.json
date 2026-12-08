@@ -1789,7 +1789,7 @@
         },
         "familyRow": {
           "title": "Une ligne par modèle",
-          "description": "Chaque ligne est une famille de modèles avec le modèle d'origine en haut. Le badge de versions déploie ses copies, de la plus ancienne à la plus récente."
+          "description": "Chaque ligne est une famille de modèles : le modèle d'origine et les versions créées à partir de lui. Copier la Configuration crée une nouvelle version (v2, v3, etc.) avec les mêmes réglages, que vous pouvez ensuite modifier, par exemple d'autres années ou d'autres sites. Le badge de versions les affiche, de la plus ancienne à la plus récente."
         },
         "columns": {
           "title": "Colonnes",

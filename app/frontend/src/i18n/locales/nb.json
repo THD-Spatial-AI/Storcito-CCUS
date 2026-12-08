@@ -1785,7 +1785,7 @@
         },
         "familyRow": {
           "title": "Én rad per modell",
-          "description": "Hver rad er en modellfamilie med den opprinnelige modellen øverst. Versjonsmerket viser kopiene, eldste først."
+          "description": "Hver rad er en modellfamilie: den opprinnelige modellen og versjonene laget fra den. Kopier konfigurasjon lager en ny versjon (v2, v3 osv.) med de samme innstillingene, som du så kan endre, for eksempel andre år eller anlegg. Versjonsmerket viser dem, eldste først."
         },
         "columns": {
           "title": "Kolonner",
