@@ -1769,7 +1769,7 @@
         },
         "tabRunning": {
           "title": "En cours",
-          "description": "Modèles en file d'attente, en calcul, en cours d'exécution ou en traitement. La liste se met à jour en direct pendant leur exécution."
+          "description": "Modèles en file d'attente, en cours d'exécution ou en traitement. En cours d'exécution signifie que la simulation calcule. En traitement signifie qu'elle est terminée et que les résultats sont enregistrés. La liste se met à jour en direct."
         },
         "tabCompleted": {
           "title": "Terminés",

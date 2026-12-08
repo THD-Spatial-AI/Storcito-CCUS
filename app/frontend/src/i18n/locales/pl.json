@@ -1572,7 +1572,7 @@
         },
         "tabRunning": {
           "title": "W trakcie",
-          "description": "Modele w kolejce, obliczane, uruchomione lub przetwarzane. Lista aktualizuje się na żywo podczas ich działania."
+          "description": "Modele w kolejce, uruchomione lub przetwarzane. Uruchomiony oznacza, że symulacja trwa. Przetwarzany oznacza, że się zakończyła i wyniki są zapisywane. Lista aktualizuje się na żywo."
         },
         "tabCompleted": {
           "title": "Ukończone",

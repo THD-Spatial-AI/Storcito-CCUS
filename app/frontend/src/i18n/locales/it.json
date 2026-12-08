@@ -1568,7 +1568,7 @@
         },
         "tabRunning": {
           "title": "In esecuzione",
-          "description": "Modelli in coda, in calcolo, in esecuzione o in elaborazione. L'elenco si aggiorna in tempo reale mentre sono in corso."
+          "description": "Modelli in coda, in esecuzione o in elaborazione. In esecuzione significa che la simulazione sta calcolando. In elaborazione significa che è finita e i risultati vengono salvati. L'elenco si aggiorna in tempo reale."
         },
         "tabCompleted": {
           "title": "Completati",

@@ -1765,7 +1765,7 @@
         },
         "tabRunning": {
           "title": "Laufend",
-          "description": "Wartende, berechnende, laufende oder in Verarbeitung befindliche Modelle. Die Liste aktualisiert sich live während der Ausführung."
+          "description": "Wartende, laufende oder in Verarbeitung befindliche Modelle. Laufend heißt, die Simulation rechnet. In Verarbeitung heißt, sie ist fertig und die Ergebnisse werden gespeichert. Die Liste aktualisiert sich live."
         },
         "tabCompleted": {
           "title": "Abgeschlossen",

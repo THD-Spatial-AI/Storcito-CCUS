@@ -1769,7 +1769,7 @@
         },
         "tabRunning": {
           "title": "En ejecución",
-          "description": "Modelos en cola, calculando, ejecutándose o procesando. La lista se actualiza en vivo mientras se ejecutan."
+          "description": "Modelos en cola, ejecutándose o procesando. Ejecutándose significa que la simulación está calculando. Procesando significa que ya terminó y se están guardando los resultados. La lista se actualiza en vivo."
         },
         "tabCompleted": {
           "title": "Completados",

@@ -1765,7 +1765,7 @@
         },
         "tabRunning": {
           "title": "Em execução",
-          "description": "Modelos em fila, a calcular, em execução ou a processar. A lista atualiza em tempo real enquanto executam."
+          "description": "Modelos em fila, em execução ou a processar. Em execução significa que a simulação está a calcular. A processar significa que terminou e os resultados estão a ser guardados. A lista atualiza em tempo real."
         },
         "tabCompleted": {
           "title": "Concluídos",

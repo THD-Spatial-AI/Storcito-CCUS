@@ -1765,7 +1765,7 @@
         },
         "tabRunning": {
           "title": "Kjører",
-          "description": "Modeller som står i kø, beregnes, kjører eller behandles. Listen oppdateres fortløpende mens de kjører."
+          "description": "Modeller som står i kø, kjører eller behandles. Kjører betyr at simuleringen regner. Behandles betyr at den er ferdig og resultatene lagres. Listen oppdateres fortløpende."
         },
         "tabCompleted": {
           "title": "Fullført",

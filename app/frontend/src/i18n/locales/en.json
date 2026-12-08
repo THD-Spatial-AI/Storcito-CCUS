@@ -1770,7 +1770,7 @@
         },
         "tabRunning": {
           "title": "Running",
-          "description": "Queued, calculating, running or processing models. The list updates live while they run."
+          "description": "Queued, running or processing models. Running means the simulation is calculating. Processing means it has finished and the results are being saved. The list updates live."
         },
         "tabCompleted": {
           "title": "Completed",

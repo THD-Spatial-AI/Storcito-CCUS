@@ -1568,7 +1568,7 @@
         },
         "tabRunning": {
           "title": "Actief",
-          "description": "Modellen in de wachtrij, in berekening, actief of in verwerking. De lijst wordt live bijgewerkt terwijl ze lopen."
+          "description": "Modellen in de wachtrij, actief of in verwerking. Actief betekent dat de simulatie rekent. In verwerking betekent dat ze klaar is en de resultaten worden opgeslagen. De lijst wordt live bijgewerkt."
         },
         "tabCompleted": {
           "title": "Voltooid",

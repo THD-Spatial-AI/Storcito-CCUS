@@ -1572,7 +1572,7 @@
         },
         "tabRunning": {
           "title": "Běžící",
-          "description": "Modely ve frontě, ve výpočtu, běžící nebo zpracovávané. Seznam se během běhu aktualizuje živě."
+          "description": "Modely ve frontě, běžící nebo zpracovávané. Běžící znamená, že simulace počítá. Zpracovávané znamená, že je hotová a výsledky se ukládají. Seznam se aktualizuje živě."
         },
         "tabCompleted": {
           "title": "Dokončené",
