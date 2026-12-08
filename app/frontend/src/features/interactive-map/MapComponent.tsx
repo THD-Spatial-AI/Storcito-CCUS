@@ -240,7 +240,7 @@ export const MapComponent: React.FC = () => {
     if (mapAccepted) {
       return (
         <>
-          <div ref={mapRef} className={cn("w-full h-full")} data-tour="map" />
+          <div ref={mapRef} className={cn("w-full h-full")} data-tour="map-view" />
           {map && isMapLibre && (
             <MapLibreOverlay
               olMap={map}

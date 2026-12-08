@@ -28,7 +28,9 @@
 /* Static ring; no flicker. */
 .react-joyride__spotlight {
 	border-radius: 10px !important;
-	box-shadow: 0 0 0 3px rgb(99 102 241 / 0.4);
+	box-shadow:
+		0 0 0 4px #fff,
+		0 0 0 7px rgb(79 70 229);
 }
 
 /* Mobile bottom sheet. */

@@ -39,9 +39,6 @@ const JOYRIDE_STYLES = {
 	overlay: {
 		backgroundColor: "rgba(0, 0, 0, 0.55)",
 	},
-	spotlight: {
-		backgroundColor: "transparent",
-	},
 } as const;
 
 export const TourController: React.FC<TourControllerProps> = ({
@@ -244,7 +241,12 @@ export const TourController: React.FC<TourControllerProps> = ({
 				block: "center",
 			});
 		}, 80);
-		return () => window.clearTimeout(timeout);
+		// re-place after scroll
+		const settle = window.setTimeout(() => window.dispatchEvent(new Event("resize")), 600);
+		return () => {
+			window.clearTimeout(timeout);
+			window.clearTimeout(settle);
+		};
 	}, [run, stepIndex, steps, pendingStep]);
 
 	// Arrow and Esc keys.
