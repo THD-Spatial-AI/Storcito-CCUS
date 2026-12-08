@@ -144,6 +144,16 @@ export const PRODUCT_TOUR_STEPS: TourStepDef[] = [
 		placement: "bottom",
 	},
 	{
+		id: "toDashboard",
+		section: "dashboard",
+		target: "body",
+		icon: FolderOpen,
+		accent: ACCENTS.primary,
+		titleKey: "tour.product.toDashboard.title",
+		descriptionKey: "tour.product.toDashboard.description",
+		placement: "center",
+	},
+	{
 		id: "newAssessment",
 		section: "dashboard",
 		target: '[data-tour="new-assessment"]',

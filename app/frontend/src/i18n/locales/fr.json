@@ -1704,6 +1704,10 @@
         "description": "Faisons un tour rapide pour vous aider à démarrer avec votre Plateforme de Simulation CCUS.",
         "tip": "Ce tour ne s'affichera qu'une fois. Vous pouvez le passer à tout moment ou le redémarrer depuis la barre latérale."
       },
+      "toDashboard": {
+        "title": "Ensuite : vos modèles",
+        "description": "Vous connaissez maintenant le menu principal. Les étapes suivantes se trouvent dans le tableau de bord des modèles, où vous créez une évaluation et suivez vos modèles."
+      },
       "newAssessment": {
         "title": "Créer une Nouvelle Évaluation",
         "description": "Prêt à commencer ? Cliquez sur ce bouton pour créer votre première évaluation CCUS. Cela ouvrira l'assistant de sélection de zone.",

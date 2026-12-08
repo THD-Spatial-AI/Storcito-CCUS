@@ -1503,6 +1503,10 @@
         "description": "Laten we een snelle rondleiding maken om u te helpen aan de slag te gaan met uw CCUS-simulatieplatform.",
         "tip": "Deze rondleiding wordt slechts één keer getoond. U kunt hem op elk moment overslaan of opnieuw starten vanuit de zijbalk."
       },
+      "toDashboard": {
+        "title": "Volgende: uw modellen",
+        "description": "Dat was het hoofdmenu. De volgende stappen staan op het modeldashboard, waar u een beoordeling aanmaakt en uw modellen volgt."
+      },
       "newAssessment": {
         "title": "Nieuwe Beoordeling Maken",
         "description": "Klaar om te beginnen? Klik op deze knop om uw eerste CCUS-beoordeling te maken. Dit opent de wizard voor gebiedsselectie.",

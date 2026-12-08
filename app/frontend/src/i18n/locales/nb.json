@@ -1700,6 +1700,10 @@
         "description": "La oss ta en rask omvisning for å hjelpe deg i gang med CCUS-simuleringsplattformen.",
         "tip": "Denne omvisningen vises bare én gang. Du kan hoppe over den når som helst, eller starte den på nytt fra sidepanelet."
       },
+      "toDashboard": {
+        "title": "Neste: modellene dine",
+        "description": "Det var hovedmenyen. De neste stegene er på modelloversikten, der du oppretter en vurdering og følger modellene dine."
+      },
       "newAssessment": {
         "title": "Opprett ny vurdering",
         "description": "Klar til å starte? Klikk på denne knappen for å lage din første CCUS-vurdering. Da åpnes veiviseren for områdevalg.",

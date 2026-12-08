@@ -1700,6 +1700,10 @@
         "description": "Vamos fazer uma visita rápida para o ajudar a começar com a Plataforma de Simulação CCUS.",
         "tip": "Esta visita só aparece uma vez. Pode ignorá-la a qualquer momento ou reiniciá-la a partir da barra lateral."
       },
+      "toDashboard": {
+        "title": "A seguir: os seus modelos",
+        "description": "Isto foi o menu principal. Os próximos passos estão no painel de modelos, onde cria uma avaliação e acompanha os seus modelos."
+      },
       "newAssessment": {
         "title": "Criar nova avaliação",
         "description": "Pronto para começar? Clique neste botão para criar a sua primeira avaliação CCUS. Abrirá o assistente de seleção de área.",

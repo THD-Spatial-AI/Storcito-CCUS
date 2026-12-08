@@ -1700,6 +1700,10 @@
         "description": "Machen wir eine kurze Tour, um Ihnen den Einstieg in die CCUS-Simulationsplattform zu erleichtern.",
         "tip": "Diese Tour wird nur einmal angezeigt. Sie können sie jederzeit überspringen oder über die Seitenleiste neu starten."
       },
+      "toDashboard": {
+        "title": "Weiter: Ihre Modelle",
+        "description": "Damit kennen Sie das Hauptmenü. Die nächsten Schritte sind im Modell-Dashboard, wo Sie eine Bewertung anlegen und Ihre Modelle verwalten."
+      },
       "newAssessment": {
         "title": "Neue Bewertung erstellen",
         "description": "Bereit zum Starten? Klicken Sie auf diese Schaltfläche, um Ihre erste CCUS-Bewertung zu erstellen. Dies öffnet den Bereichsauswahl-Assistenten.",

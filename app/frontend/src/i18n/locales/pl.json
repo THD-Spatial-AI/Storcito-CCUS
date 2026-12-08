@@ -1507,6 +1507,10 @@
         "description": "Zróbmy szybką wycieczkę, aby pomóc Ci rozpocząć pracę z Platformą Symulacji CCUS.",
         "tip": "Ta wycieczka pokaże się tylko raz. Możesz ją pominąć w dowolnym momencie lub uruchomić ponownie z paska bocznego."
       },
+      "toDashboard": {
+        "title": "Dalej: Twoje modele",
+        "description": "To było menu główne. Kolejne kroki są na pulpicie modeli, gdzie tworzysz ocenę i śledzisz swoje modele."
+      },
       "newAssessment": {
         "title": "Utwórz Nową Ocenę",
         "description": "Gotowy do rozpoczęcia? Kliknij ten przycisk, aby utworzyć swoją pierwszą ocenę CCUS. Otworzy to kreator wyboru obszaru.",

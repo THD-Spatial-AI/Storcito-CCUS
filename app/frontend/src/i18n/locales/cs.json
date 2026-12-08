@@ -1507,6 +1507,10 @@
         "description": "Udělejme si rychlou prohlídku, která vám pomůže začít s Platformou CCUS Simulace.",
         "tip": "Tato prohlídka se zobrazí pouze jednou. Můžete ji kdykoli přeskočit nebo restartovat z postranního panelu."
       },
+      "toDashboard": {
+        "title": "Dále: vaše modely",
+        "description": "Tím jsme prošli hlavní nabídku. Další kroky jsou na přehledu modelů, kde vytvoříte hodnocení a sledujete své modely."
+      },
       "newAssessment": {
         "title": "Vytvořit Nové Hodnocení",
         "description": "Připraveni začít? Klikněte na toto tlačítko pro vytvoření prvního CCUS hodnocení. Otevře se průvodce výběrem oblasti.",

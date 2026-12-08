@@ -1503,6 +1503,10 @@
         "description": "Facciamo un tour rapido per aiutarti a iniziare con la tua Piattaforma di Simulazione CCUS.",
         "tip": "Questo tour verrà mostrato solo una volta. Puoi saltarlo in qualsiasi momento o riavviarlo dalla barra laterale."
       },
+      "toDashboard": {
+        "title": "Avanti: i tuoi modelli",
+        "description": "Questo era il menu principale. I prossimi passi sono nella dashboard dei modelli, dove crei una valutazione e segui i tuoi modelli."
+      },
       "newAssessment": {
         "title": "Crea Nuova Valutazione",
         "description": "Pronto per iniziare? Clicca questo pulsante per creare la tua prima valutazione CCUS. Questo aprirà la procedura guidata di selezione dell'area.",
