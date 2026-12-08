@@ -1576,7 +1576,7 @@
         },
         "tabCompleted": {
           "title": "Ukończone",
-          "description": "Ukończone i opublikowane modele, gotowe do otwarcia i przeglądania."
+          "description": "Zakończone obliczenia, gotowe do otwarcia i przeglądania. Ukończony nie znaczy udostępniony: widzisz je tylko Ty, osoby, którym je udostępnisz, i administratorzy platformy."
         },
         "tabDrafts": {
           "title": "Wersje robocze",

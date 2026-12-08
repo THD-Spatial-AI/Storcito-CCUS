@@ -1769,7 +1769,7 @@
         },
         "tabCompleted": {
           "title": "Concluídos",
-          "description": "Modelos concluídos e publicados, prontos a abrir e explorar."
+          "description": "Execuções concluídas, prontas a abrir e explorar. Concluído não significa partilhado: só você, as pessoas com quem partilha e os administradores da plataforma as podem ver."
         },
         "tabDrafts": {
           "title": "Rascunhos",

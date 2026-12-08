@@ -1572,7 +1572,7 @@
         },
         "tabCompleted": {
           "title": "Completati",
-          "description": "Modelli completati e pubblicati, pronti da aprire ed esplorare."
+          "description": "Esecuzioni completate, pronte da aprire ed esplorare. Completato non significa condiviso: possono vederle solo tu, le persone con cui condividi e gli amministratori della piattaforma."
         },
         "tabDrafts": {
           "title": "Bozze",

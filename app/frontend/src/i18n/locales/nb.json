@@ -1769,7 +1769,7 @@
         },
         "tabCompleted": {
           "title": "Fullført",
-          "description": "Fullførte og publiserte modeller, klare til å åpnes og utforskes."
+          "description": "Fullførte kjøringer, klare til å åpnes og utforskes. Fullført betyr ikke delt: bare du, de du deler med og administratorer av plattformen kan se dem."
         },
         "tabDrafts": {
           "title": "Utkast",

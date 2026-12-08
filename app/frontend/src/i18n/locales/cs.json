@@ -1576,7 +1576,7 @@
         },
         "tabCompleted": {
           "title": "Dokončené",
-          "description": "Dokončené a publikované modely, připravené k otevření a prozkoumání."
+          "description": "Dokončené výpočty, připravené k otevření a prozkoumání. Dokončené neznamená sdílené: vidíte je jen vy, lidé, se kterými je sdílíte, a správci platformy."
         },
         "tabDrafts": {
           "title": "Koncepty",

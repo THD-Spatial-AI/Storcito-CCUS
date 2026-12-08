@@ -1773,7 +1773,7 @@
         },
         "tabCompleted": {
           "title": "Terminés",
-          "description": "Modèles terminés et publiés, prêts à être ouverts et explorés."
+          "description": "Exécutions terminées, prêtes à être ouvertes et explorées. Terminé ne veut pas dire partagé : seuls vous, les personnes avec qui vous partagez et les administrateurs de la plateforme peuvent les voir."
         },
         "tabDrafts": {
           "title": "Brouillons",

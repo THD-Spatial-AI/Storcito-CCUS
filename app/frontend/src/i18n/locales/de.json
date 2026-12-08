@@ -1769,7 +1769,7 @@
         },
         "tabCompleted": {
           "title": "Abgeschlossen",
-          "description": "Abgeschlossene und veröffentlichte Modelle, bereit zum Öffnen und Erkunden."
+          "description": "Abgeschlossene Läufe, bereit zum Öffnen und Erkunden. Abgeschlossen heißt nicht geteilt: Nur Sie, Personen, mit denen Sie teilen, und Plattform-Admins können sie sehen."
         },
         "tabDrafts": {
           "title": "Entwürfe",

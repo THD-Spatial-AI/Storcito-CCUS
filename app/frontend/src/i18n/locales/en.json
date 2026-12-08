@@ -1774,7 +1774,7 @@
         },
         "tabCompleted": {
           "title": "Completed",
-          "description": "Completed and published models, ready to open and explore."
+          "description": "Finished runs, ready to open and explore. Finished does not mean shared: only you, the people you share with and platform admins can see them."
         },
         "tabDrafts": {
           "title": "Drafts",

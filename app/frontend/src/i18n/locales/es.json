@@ -1773,7 +1773,7 @@
         },
         "tabCompleted": {
           "title": "Completados",
-          "description": "Modelos completados y publicados, listos para abrir y explorar."
+          "description": "Ejecuciones terminadas, listas para abrir y explorar. Terminado no significa compartido: solo las ves tú, las personas con quienes compartes y los administradores de la plataforma."
         },
         "tabDrafts": {
           "title": "Borradores",
