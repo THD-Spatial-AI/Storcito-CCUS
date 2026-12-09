@@ -6,6 +6,7 @@ import { AppLayout } from "@/components/app-layout/AppLayout";
 import { Middleware } from "@/middleware/middleware";
 import { ensureCSRFToken } from "@/utils/csrf";
 import { useAccessibilityStore } from "@/features/settings/store/accessibility";
+import { useDataDisplayStore, TEXT_SIZE_PX } from "@/features/settings/store/data-display";
 import { TooltipProvider } from "@spatialhub/ui";
 import { Loader2 } from 'lucide-react';
 
@@ -55,6 +56,12 @@ const App: React.FC<AppProps> = () => {
     root.toggle("a11y-large-targets", largeTargets);
     root.toggle("a11y-colorblind", palette === "colorblind");
   }, [highContrast, motion, largeTargets, palette]);
+
+  // root font size
+  const textSize = useDataDisplayStore((s) => s.textSize);
+  useEffect(() => {
+    document.documentElement.style.fontSize = TEXT_SIZE_PX[textSize] ?? TEXT_SIZE_PX.normal;
+  }, [textSize]);
 
   return (
     <Router>
