@@ -1605,7 +1605,7 @@
         },
         "moreMenu": {
           "title": "Meer acties",
-          "description": "Bewerken, kopiëren, downloaden, delen, verplaatsen naar een werkruimte of verwijderen via dit menu."
+          "description": "Bewerken, kopiëren, downloaden, delen, verplaatsen naar een werkruimte of verwijderen via dit menu. Downloaden kan bij voltooide modellen en geeft een ZIP met de resultaatbestanden van die run."
         },
         "newBadge": {
           "title": "Nieuwe resultaten",

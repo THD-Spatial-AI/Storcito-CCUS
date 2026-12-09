@@ -1802,7 +1802,7 @@
         },
         "moreMenu": {
           "title": "Flere handlinger",
-          "description": "Rediger, kopier, last ned, del, flytt til et arbeidsområde eller slett fra denne menyen."
+          "description": "Rediger, kopier, last ned, del, flytt til et arbeidsområde eller slett fra denne menyen. Nedlasting er tilgjengelig for fullførte modeller og gir en ZIP med resultatfilene fra den kjøringen."
         },
         "newBadge": {
           "title": "Nye resultater",

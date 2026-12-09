@@ -1806,7 +1806,7 @@
         },
         "moreMenu": {
           "title": "Más acciones",
-          "description": "Edita, copia, descarga, comparte, mueve a un espacio de trabajo o elimina desde este menú."
+          "description": "Edita, copia, descarga, comparte, mueve a un espacio de trabajo o elimina desde este menú. La descarga está disponible en los modelos terminados y es un ZIP con los archivos de resultados de esa ejecución."
         },
         "newBadge": {
           "title": "Resultados nuevos",

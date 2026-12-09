@@ -1605,7 +1605,7 @@
         },
         "moreMenu": {
           "title": "Altre azioni",
-          "description": "Modifica, copia, scarica, condividi, sposta in un workspace o elimina da questo menu."
+          "description": "Modifica, copia, scarica, condividi, sposta in un workspace o elimina da questo menu. Il download è disponibile per i modelli completati e fornisce uno ZIP con i file dei risultati di quell'esecuzione."
         },
         "newBadge": {
           "title": "Nuovi risultati",

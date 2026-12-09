@@ -1609,7 +1609,7 @@
         },
         "moreMenu": {
           "title": "Więcej akcji",
-          "description": "Edytuj, kopiuj, pobieraj, udostępniaj, przenoś do przestrzeni roboczej lub usuwaj z tego menu."
+          "description": "Edytuj, kopiuj, pobieraj, udostępniaj, przenoś do przestrzeni roboczej lub usuwaj z tego menu. Pobieranie jest dostępne dla ukończonych modeli i daje plik ZIP z plikami wyników tego obliczenia."
         },
         "newBadge": {
           "title": "Nowe wyniki",

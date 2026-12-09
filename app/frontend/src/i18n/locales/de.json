@@ -1802,7 +1802,7 @@
         },
         "moreMenu": {
           "title": "Weitere Aktionen",
-          "description": "Bearbeiten, kopieren, herunterladen, teilen, in einen Arbeitsbereich verschieben oder löschen – über dieses Menü."
+          "description": "Über dieses Menü können Sie bearbeiten, kopieren, herunterladen, teilen, in einen Arbeitsbereich verschieben oder löschen. Herunterladen gibt es bei abgeschlossenen Modellen, Sie erhalten eine ZIP-Datei mit den Ergebnisdateien dieses Laufs."
         },
         "newBadge": {
           "title": "Neue Ergebnisse",

@@ -1806,7 +1806,7 @@
         },
         "moreMenu": {
           "title": "Plus d'actions",
-          "description": "Modifier, copier, télécharger, partager, déplacer vers un espace de travail ou supprimer depuis ce menu."
+          "description": "Modifier, copier, télécharger, partager, déplacer vers un espace de travail ou supprimer depuis ce menu. Le téléchargement est disponible pour les modèles terminés et fournit un ZIP avec les fichiers de résultats de cette exécution."
         },
         "newBadge": {
           "title": "Nouveaux résultats",

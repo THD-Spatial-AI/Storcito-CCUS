@@ -1609,7 +1609,7 @@
         },
         "moreMenu": {
           "title": "Další akce",
-          "description": "Upravte, kopírujte, stáhněte, sdílejte, přesuňte do pracovního prostoru nebo smažte z této nabídky."
+          "description": "Upravte, kopírujte, stáhněte, sdílejte, přesuňte do pracovního prostoru nebo smažte z této nabídky. Stažení je dostupné u dokončených modelů a obsahuje ZIP s výslednými soubory daného výpočtu."
         },
         "newBadge": {
           "title": "Nové výsledky",

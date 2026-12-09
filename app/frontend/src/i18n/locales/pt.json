@@ -1802,7 +1802,7 @@
         },
         "moreMenu": {
           "title": "Mais ações",
-          "description": "Edite, copie, transfira, partilhe, mova para um espaço de trabalho ou elimine a partir deste menu."
+          "description": "Edite, copie, transfira, partilhe, mova para um espaço de trabalho ou elimine a partir deste menu. A transferência está disponível nos modelos concluídos e dá um ZIP com os ficheiros de resultados dessa execução."
         },
         "newBadge": {
           "title": "Novos resultados",

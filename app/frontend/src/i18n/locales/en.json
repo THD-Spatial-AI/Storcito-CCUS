@@ -1807,7 +1807,7 @@
         },
         "moreMenu": {
           "title": "More actions",
-          "description": "Edit, copy, download, share, move to a workspace or delete from this menu."
+          "description": "Edit, copy, download, share, move to a workspace or delete from this menu. Download is available on finished models and gives a zip with the result files of that run."
         },
         "newBadge": {
           "title": "New results",
