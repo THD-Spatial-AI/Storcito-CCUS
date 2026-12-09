@@ -817,6 +817,7 @@
     "parent": "Nadrzędny",
     "anotherModel": "innego modelu",
     "failedDefaultMessage": "Obliczenie nieudane - usługa internetowa niedostępna lub przekroczono limit czasu",
+    "failedHint": "Kliknij wiersz, aby poprawić ustawienia, a potem uruchom go ponownie.",
     "waiting": "Oczekiwanie",
     "queuedTooltip": "Twój model jest w kolejce - silnik symulacji przetwarza inne obliczenia",
     "compareRequires2Completed": "Wybierz dokładnie 2 ukończone modele do porównania",
@@ -1596,7 +1597,7 @@
         },
         "columns": {
           "title": "Kolumny",
-          "description": "Ostatnia aktywność pokazuje najpierw uruchomione modele, potem ostatnio zakończone. Okres, obszar i status w jednym miejscu."
+          "description": "Od lewej: nazwa, obszar, okres (lata oceny), status, a na szerokich ekranach data utworzenia i ostatnia aktywność. Modele są sortowane według ostatniej aktywności, od najnowszej, czyli ostatniego obliczenia lub edycji w rodzinie. Kliknij nagłówek kolumny, aby po nim sortować."
         },
         "pin": {
           "title": "Przypnij modele",

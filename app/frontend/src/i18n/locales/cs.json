@@ -816,6 +816,7 @@
     "parent": "Nadřazený",
     "anotherModel": "jiného modelu",
     "failedDefaultMessage": "Výpočet selhal - webová služba nedostupná nebo vypršel časový limit",
+    "failedHint": "Klikněte na řádek, upravte nastavení a spusťte výpočet znovu.",
     "waiting": "Čekání",
     "queuedTooltip": "Váš model je ve frontě - simulační engine zpracovává jiné výpočty",
     "compareRequires2Completed": "Vyberte přesně 2 dokončené modely k porovnání",
@@ -1596,7 +1597,7 @@
         },
         "columns": {
           "title": "Sloupce",
-          "description": "Poslední aktivita řadí nejprve běžící modely, poté naposledy dokončené. Období, oblast a stav na první pohled."
+          "description": "Zleva: název, oblast, období (roky hodnocení), stav a na širokých obrazovkách vytvořeno a poslední aktivita. Modely jsou seřazeny podle poslední aktivity, od nejnovější, tedy podle posledního výpočtu nebo úpravy v rodině. Kliknutím na záhlaví sloupce podle něj seřadíte."
         },
         "pin": {
           "title": "Připnout modely",

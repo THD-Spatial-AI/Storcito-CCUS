@@ -816,6 +816,7 @@
     "parent": "Bovenliggend",
     "anotherModel": "een ander model",
     "failedDefaultMessage": "Berekening mislukt - webservice niet beschikbaar of time-out",
+    "failedHint": "Klik op de rij om de instellingen aan te passen en start hem opnieuw.",
     "waiting": "Wachtend",
     "queuedTooltip": "Uw model staat in de wachtrij - de simulatie-engine verwerkt andere berekeningen",
     "compareRequires2Completed": "Selecteer precies 2 voltooide modellen om te vergelijken",
@@ -1592,7 +1593,7 @@
         },
         "columns": {
           "title": "Kolommen",
-          "description": "Laatste activiteit toont eerst actieve modellen, daarna de meest recent afgeronde. Periode, gebied en status in één oogopslag."
+          "description": "Van links: naam, gebied, periode (de beoordelingsjaren), status en op brede schermen aangemaakt en laatste activiteit. Modellen zijn gesorteerd op laatste activiteit, nieuwste eerst, dus de laatste run of wijziging in de familie. Klik op een kolomkop om daarop te sorteren."
         },
         "pin": {
           "title": "Modellen pinnen",

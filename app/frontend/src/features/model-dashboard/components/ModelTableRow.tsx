@@ -550,6 +550,9 @@ const ModelTableRowBase: React.FC<ModelTableRowProps> = ({
                 {model.results?.error
                   ? `${t("model.failed")}: ${getErrorMessage(model.results.error)}`
                   : t("model.failedDefaultMessage")}
+                <span className="mt-1 block opacity-80">
+                  {t("model.failedHint", "Click the row to fix the settings, then run it again.")}
+                </span>
               </TooltipContent>
             </Tooltip>
           ) : (

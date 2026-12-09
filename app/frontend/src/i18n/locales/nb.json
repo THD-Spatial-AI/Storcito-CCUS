@@ -1026,6 +1026,7 @@
     "parent": "Opprinnelig",
     "anotherModel": "en annen modell",
     "failedDefaultMessage": "Beregningen mislyktes – nettjenesten er utilgjengelig eller tidsavbrudd",
+    "failedHint": "Klikk på raden for å rette innstillingene, og kjør den på nytt.",
     "waiting": "Venter",
     "queuedTooltip": "Modellen din står i kø – simuleringsmotoren behandler andre beregninger",
     "compareRequires2Completed": "Velg nøyaktig 2 fullførte modeller for å sammenligne",
@@ -1789,7 +1790,7 @@
         },
         "columns": {
           "title": "Kolonner",
-          "description": "Siste aktivitet viser modeller som kjører først, deretter de sist fullførte. Periode, område og status på et øyeblikk."
+          "description": "Fra venstre: navn, område, periode (vurderingsårene), status og på brede skjermer opprettet og siste aktivitet. Modellene er sortert etter siste aktivitet, nyeste først, altså siste kjøring eller endring i familien. Klikk på en kolonneoverskrift for å sortere etter den."
         },
         "pin": {
           "title": "Fest modeller",

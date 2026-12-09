@@ -1026,6 +1026,7 @@
     "parent": "Übergeordnet",
     "anotherModel": "einem anderen Modell",
     "failedDefaultMessage": "Berechnung fehlgeschlagen - Webservice nicht verfügbar oder Zeitüberschreitung",
+    "failedHint": "Klicken Sie auf die Zeile, um die Einstellungen zu korrigieren, und starten Sie den Lauf erneut.",
     "waiting": "Wartend",
     "queuedTooltip": "Ihr Modell ist in der Warteschlange - der Simulationsmotor verarbeitet andere Berechnungen",
     "compareRequires2Completed": "Wählen Sie genau 2 abgeschlossene Modelle zum Vergleichen aus",
@@ -1789,7 +1790,7 @@
         },
         "columns": {
           "title": "Spalten",
-          "description": "Letzte Aktivität listet zuerst laufende Modelle, dann die zuletzt abgeschlossenen. Zeitraum, Gebiet und Status auf einen Blick."
+          "description": "Von links: Name, Gebiet, Zeitraum (die Bewertungsjahre), Status und auf breiten Bildschirmen Erstellt und Letzte Aktivität. Modelle sind nach letzter Aktivität sortiert, die neueste zuerst, also nach dem letzten Lauf oder der letzten Änderung in der Familie. Klicken Sie auf eine Spaltenüberschrift, um danach zu sortieren."
         },
         "pin": {
           "title": "Modelle anpinnen",

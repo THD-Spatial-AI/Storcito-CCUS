@@ -1027,6 +1027,7 @@
     "parent": "Parent",
     "anotherModel": "another model",
     "failedDefaultMessage": "Calculation failed - webservice unavailable or timeout",
+    "failedHint": "Click the row to fix the settings, then run it again.",
     "waiting": "Waiting",
     "queuedTooltip": "Your model is in the queue - the simulation engine is processing other calculations",
     "compareRequires2Completed": "Select exactly 2 completed models to compare",
@@ -1794,7 +1795,7 @@
         },
         "columns": {
           "title": "Columns",
-          "description": "Last activity lists running models first, then the most recently finished. Period, area and status at a glance."
+          "description": "From left: name, area, period (the assessment years), status, and on wide screens created and last activity. Models are sorted by last activity, newest first, meaning the latest run or edit in the family. Click a column header to sort by it."
         },
         "pin": {
           "title": "Pin models",

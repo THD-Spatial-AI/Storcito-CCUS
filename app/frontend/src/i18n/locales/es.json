@@ -1019,6 +1019,7 @@
     "parent": "Principal",
     "anotherModel": "otro modelo",
     "failedDefaultMessage": "Cálculo fallido - servicio web no disponible o tiempo agotado",
+    "failedHint": "Haz clic en la fila para corregir los ajustes y vuelve a ejecutarlo.",
     "waiting": "Esperando",
     "queuedTooltip": "Su modelo está en la cola - el motor de simulación está procesando otros cálculos",
     "compareRequires2Completed": "Seleccione exactamente 2 modelos completados para comparar",
@@ -1793,7 +1794,7 @@
         },
         "columns": {
           "title": "Columnas",
-          "description": "Última actividad lista primero los modelos en ejecución y luego los finalizados más recientemente. Período, área y estado de un vistazo."
+          "description": "De izquierda a derecha: nombre, área, periodo (los años de la evaluación), estado y, en pantallas anchas, creado y última actividad. Los modelos se ordenan por última actividad, de la más reciente a la más antigua, es decir, la última ejecución o edición de la familia. Haz clic en el encabezado de una columna para ordenar por ella."
         },
         "pin": {
           "title": "Fijar modelos",
