@@ -1671,8 +1671,8 @@
     "areaSelect": {
       "welcome": {
         "title": "Przewodnik Symulacji CCUS",
-        "description": "Witamy! Ta wycieczka przeprowadzi Cię przez tworzenie symulacji CCUS dla wybranego regionu.",
-        "tip": "Nauczysz się, jak skonfigurować model, rysować obszary i tworzyć symulację."
+        "description": "Jesteś teraz w konfiguratorze. Ocena ma sześć kroków: nazwa i lata, źródła i miejsca składowania CO₂, trasy, koszty, przegląd końcowy, a na koniec zapis i uruchomienie. Pasek kroków na górze pokazuje, gdzie jesteś.",
+        "tip": "Znasz już podstawy? Pomiń wycieczkę. Pomoc, Ponownie rozpocznij wycieczkę na tej stronie pokaże tylko tę część."
       },
       "modelName": {
         "title": "Nazwa Modelu",

@@ -1667,8 +1667,8 @@
     "areaSelect": {
       "welcome": {
         "title": "CCUS-simulatie Gids",
-        "description": "Welkom! Deze rondleiding begeleidt u bij het maken van een CCUS-simulatie voor uw gekozen regio.",
-        "tip": "U leert hoe u uw model configureert, gebieden tekent en uw simulatie maakt."
+        "description": "Je bent nu in de configurator. Een beoordeling heeft zes stappen: naam en jaren, CO₂-bronnen en -opslag, routes, kosten, een laatste controle en daarna opslaan en starten. De stappenbalk bovenaan laat zien waar je bent.",
+        "tip": "Ken je de basis al? Sla de tour over. Help, Tour herstarten op deze pagina toont alleen dit deel opnieuw."
       },
       "modelName": {
         "title": "Modelnaam",

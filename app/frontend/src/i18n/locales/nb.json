@@ -1864,8 +1864,8 @@
     "areaSelect": {
       "welcome": {
         "title": "Veiledning for CCUS-simulering",
-        "description": "Velkommen! Denne omvisningen viser deg hvordan du lager en CCUS-simulering for regionen du velger.",
-        "tip": "Du lærer å konfigurere modellen, tegne områder og opprette simuleringen."
+        "description": "Du er nå i konfiguratoren. En vurdering har seks steg: navn og år, CO₂-kilder og -lagre, ruter, kostnader, en endelig gjennomgang, og til slutt lagre og kjøre. Steglinjen øverst viser hvor du er.",
+        "tip": "Kan du det grunnleggende? Hopp over omvisningen. Hjelp, Start omvisningen på nytt på denne siden viser bare denne delen igjen."
       },
       "modelName": {
         "title": "Modellnavn",

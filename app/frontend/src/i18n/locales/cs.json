@@ -1671,8 +1671,8 @@
     "areaSelect": {
       "welcome": {
         "title": "Průvodce CCUS Simulací",
-        "description": "Vítejte! Tato prohlídka vás provede vytvořením CCUS simulace pro vámi zvolenou oblast.",
-        "tip": "Naučíte se, jak nakonfigurovat model, kreslit oblasti a vytvořit simulaci."
+        "description": "Jste v konfigurátoru. Hodnocení má šest kroků: název a roky, zdroje a úložiště CO₂, trasy, náklady, závěrečná kontrola a nakonec uložení a spuštění. Lišta kroků nahoře ukazuje, kde jste.",
+        "tip": "Znáte základy? Prohlídku přeskočte. Nápověda, Restartovat prohlídku na této stránce znovu ukáže jen tuto část."
       },
       "modelName": {
         "title": "Název Modelu",

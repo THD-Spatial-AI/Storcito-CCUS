@@ -1667,8 +1667,8 @@
     "areaSelect": {
       "welcome": {
         "title": "Guida alla Simulazione CCUS",
-        "description": "Benvenuto! Questo tour ti guiderà nella creazione di una simulazione CCUS per la tua regione scelta.",
-        "tip": "Imparerai a configurare il tuo modello, disegnare aree e creare la tua simulazione."
+        "description": "Ora sei nel configuratore. Una valutazione ha sei passaggi: nome e anni, fonti e pozzi di CO₂, percorsi, costi, una revisione finale, poi salva ed esegui. La barra dei passaggi in alto mostra dove ti trovi.",
+        "tip": "Conosci già le basi? Salta il tour. Aiuto, Riavvia tour su questa pagina mostra di nuovo solo questa parte."
       },
       "modelName": {
         "title": "Nome Modello",
