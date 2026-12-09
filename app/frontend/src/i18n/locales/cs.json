@@ -1605,7 +1605,7 @@
         },
         "primaryAction": {
           "title": "Hlavní akce",
-          "description": "Zobrazte dokončené modely nebo spusťte koncepty přímo z řádku."
+          "description": "Koncepty a neúspěšné výpočty mají Spustit, dokončené modely Zobrazit. Kliknutí na název nebo řádek u dokončených modelů dělá totéž co Zobrazit a u konceptů otevře editor."
         },
         "moreMenu": {
           "title": "Další akce",

@@ -1798,7 +1798,7 @@
         },
         "primaryAction": {
           "title": "Hauptaktion",
-          "description": "Öffnen Sie abgeschlossene Modelle oder starten Sie Entwürfe direkt aus der Zeile."
+          "description": "Entwürfe und fehlgeschlagene Läufe zeigen Starten, abgeschlossene Modelle zeigen Anzeigen. Ein Klick auf den Namen oder die Zeile entspricht bei abgeschlossenen Modellen Anzeigen und öffnet bei Entwürfen den Editor."
         },
         "moreMenu": {
           "title": "Weitere Aktionen",

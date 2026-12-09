@@ -1601,7 +1601,7 @@
         },
         "primaryAction": {
           "title": "Primaire actie",
-          "description": "Open voltooide modellen of voer concepten direct vanuit de rij uit."
+          "description": "Concepten en mislukte runs tonen Starten, voltooide modellen tonen Bekijken. Klikken op de naam of de rij doet hetzelfde als Bekijken bij voltooide modellen en opent de editor bij concepten."
         },
         "moreMenu": {
           "title": "Meer acties",

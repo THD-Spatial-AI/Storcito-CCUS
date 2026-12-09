@@ -1798,7 +1798,7 @@
         },
         "primaryAction": {
           "title": "Hovedhandling",
-          "description": "Se ferdige modeller eller kjør utkast rett fra raden."
+          "description": "Utkast og mislykkede kjøringer viser Kjør, fullførte modeller viser Vis. Et klikk på navnet eller raden gjør det samme som Vis for fullførte modeller, og åpner redigeringen for utkast."
         },
         "moreMenu": {
           "title": "Flere handlinger",

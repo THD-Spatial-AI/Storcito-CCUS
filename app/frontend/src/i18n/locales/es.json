@@ -1802,7 +1802,7 @@
         },
         "primaryAction": {
           "title": "Acción principal",
-          "description": "Ve los modelos finalizados o ejecuta borradores directamente desde la fila."
+          "description": "Los borradores y las ejecuciones fallidas muestran Ejecutar, los modelos terminados muestran Ver. Hacer clic en el nombre o en la fila equivale a Ver en los modelos terminados y abre el editor en los borradores."
         },
         "moreMenu": {
           "title": "Más acciones",

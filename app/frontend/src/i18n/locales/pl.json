@@ -1605,7 +1605,7 @@
         },
         "primaryAction": {
           "title": "Główna akcja",
-          "description": "Przeglądaj ukończone modele lub uruchamiaj wersje robocze bezpośrednio z wiersza."
+          "description": "Wersje robocze i nieudane obliczenia mają Uruchom, ukończone modele mają Zobacz. Kliknięcie nazwy lub wiersza działa jak Zobacz dla ukończonych modeli, a dla wersji roboczych otwiera edytor."
         },
         "moreMenu": {
           "title": "Więcej akcji",

@@ -1798,7 +1798,7 @@
         },
         "primaryAction": {
           "title": "Ação principal",
-          "description": "Veja modelos concluídos ou execute rascunhos diretamente a partir da linha."
+          "description": "Os rascunhos e as execuções falhadas mostram Executar, os modelos concluídos mostram Ver. Clicar no nome ou na linha faz o mesmo que Ver nos modelos concluídos e abre o editor nos rascunhos."
         },
         "moreMenu": {
           "title": "Mais ações",

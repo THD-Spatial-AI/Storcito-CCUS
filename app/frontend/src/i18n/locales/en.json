@@ -1803,7 +1803,7 @@
         },
         "primaryAction": {
           "title": "Primary action",
-          "description": "View finished models or run drafts straight from the row."
+          "description": "Drafts and failed runs show Run, finished models show View. Clicking the name or the row does the same as View on finished models, and opens the editor on drafts."
         },
         "moreMenu": {
           "title": "More actions",

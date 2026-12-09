@@ -1601,7 +1601,7 @@
         },
         "primaryAction": {
           "title": "Azione principale",
-          "description": "Visualizza i modelli completati o esegui le bozze direttamente dalla riga."
+          "description": "Le bozze e le esecuzioni non riuscite mostrano Esegui, i modelli completati mostrano Vedi. Fare clic sul nome o sulla riga equivale a Vedi per i modelli completati e apre l'editor per le bozze."
         },
         "moreMenu": {
           "title": "Altre azioni",

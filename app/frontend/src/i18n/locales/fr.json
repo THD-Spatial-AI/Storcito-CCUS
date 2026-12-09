@@ -1802,7 +1802,7 @@
         },
         "primaryAction": {
           "title": "Action principale",
-          "description": "Consultez les modèles terminés ou lancez les brouillons directement depuis la ligne."
+          "description": "Les brouillons et les exécutions en échec affichent Lancer, les modèles terminés affichent Voir. Cliquer sur le nom ou la ligne revient à Voir pour les modèles terminés et ouvre l'éditeur pour les brouillons."
         },
         "moreMenu": {
           "title": "Plus d'actions",
