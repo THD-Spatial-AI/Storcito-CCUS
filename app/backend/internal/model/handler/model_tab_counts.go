@@ -21,6 +21,11 @@ var tabStatuses = map[string][]string{
 	"published":      {"published"},
 }
 
+// root or any version
+func familyStatusCondition(q *gorm.DB, statuses []string) *gorm.DB {
+	return q.Where("status IN ? OR id IN (SELECT parent_model_id FROM models family_versions WHERE family_versions.deleted_at IS NULL AND family_versions.status IN ?)", statuses, statuses)
+}
+
 // count per tab
 func (h *ModelHandler) GetTabCounts(c *gin.Context) {
 	userCtx, ok := httputil.GetUserContext(c)
@@ -62,7 +67,7 @@ func (h *ModelHandler) GetTabCounts(c *gin.Context) {
 	}
 	// split by status
 	for tab, statuses := range tabStatuses {
-		if counts[tab], err = count(families().Where("status IN ?", statuses)); err != nil {
+		if counts[tab], err = count(familyStatusCondition(families(), statuses)); err != nil {
 			httputil.InternalError(c, "Failed to count models")
 			return
 		}

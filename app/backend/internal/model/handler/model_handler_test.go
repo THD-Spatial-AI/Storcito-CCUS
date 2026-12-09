@@ -138,6 +138,16 @@ func TestApplyOwnerTerritoryFilters(t *testing.T) {
 	assert.Contains(t, sql, "region ILIKE '%lugo%' OR country ILIKE '%lugo%'")
 }
 
+func TestFamilyStatusCondition_MatchesVersions(t *testing.T) {
+	db, _ := testutil.NewMockDB(t)
+	sql := db.ToSQL(func(tx *gorm.DB) *gorm.DB {
+		q := tx.Model(&commonmodels.Model{}).Where("parent_model_id IS NULL")
+		return familyStatusCondition(q, []string{"completed"}).Find(&[]commonmodels.Model{})
+	})
+	assert.Contains(t, sql, "parent_model_id IS NULL AND (status IN ('completed') OR id IN (SELECT parent_model_id FROM models family_versions")
+	assert.Contains(t, sql, "family_versions.status IN ('completed')")
+}
+
 func TestAdminTabsCoverEveryStatus(t *testing.T) {
 	// tabs sum up
 	seen := map[string]int{}

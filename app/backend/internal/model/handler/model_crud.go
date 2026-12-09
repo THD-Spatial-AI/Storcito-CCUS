@@ -69,7 +69,7 @@ func (h *ModelHandler) GetModels(c *gin.Context) {
 		query = query.Where("parent_model_id IS NULL")
 		query = h.applyFamilyListFilters(query, search, fromDate, toDate, nil)
 		if statuses := parseStatusFilter(c); len(statuses) > 0 {
-			query = query.Where("status IN ?", statuses)
+			query = familyStatusCondition(query, statuses)
 		}
 		if c.Query("pinned_only") == "true" {
 			if len(pinnedIDs) == 0 {
