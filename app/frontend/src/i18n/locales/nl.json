@@ -1696,9 +1696,9 @@
         "tip": "Typ een locatienaam om direct resultaten te zien"
       },
       "save": {
-        "title": "Simulatie Maken",
-        "description": "Zodra u alles heeft geconfigureerd, klikt u hier om uw CCUS-simulatiemodel te maken en de analyse te starten.",
-        "tip": "Alle velden moeten zijn ingevuld voordat u kunt opslaan"
+        "title": "Opslaan of starten",
+        "description": "Save slaat het model op als concept. Het verschijnt in het tabblad Concepten en u kunt het later openen om verder te werken. Save & run slaat het op en start de berekening.",
+        "tip": "Om op te slaan heeft het model een naam, een begin- en eindjaar en minstens één locatie nodig. Er wordt pas iets opgeslagen als u op een van deze knoppen klikt."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2499,7 +2499,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save in de laatste stap bewaart een concept",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

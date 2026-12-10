@@ -1898,9 +1898,9 @@
         "tip": "Try typing a location name to see instant results"
       },
       "save": {
-        "title": "Create Simulation",
-        "description": "Once you've configured everything, click here to create your CCUS simulation model and start the analysis.",
-        "tip": "All fields must be completed before you can save"
+        "title": "Save or run",
+        "description": "Save keeps the model as a draft. It shows up in the Drafts tab, and you can open it later to keep editing. Save & run saves it and starts the calculation.",
+        "tip": "To save, the model needs a name, start and end years and at least one site. Nothing is saved until you click one of these buttons."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2494,7 +2494,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save on the last step keeps a draft",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

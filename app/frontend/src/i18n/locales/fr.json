@@ -1897,9 +1897,9 @@
         "tip": "Essayez de taper un nom d'emplacement pour voir des résultats instantanés"
       },
       "save": {
-        "title": "Créer la Simulation",
-        "description": "Une fois tout configuré, cliquez ici pour créer votre modèle de simulation CCUS et démarrer l'analyse.",
-        "tip": "Tous les champs doivent être complétés avant de pouvoir enregistrer"
+        "title": "Enregistrer ou lancer",
+        "description": "Save enregistre le modèle comme brouillon. Il apparaît dans l'onglet Brouillons et vous pouvez le rouvrir plus tard pour continuer. Save & run l'enregistre et lance le calcul.",
+        "tip": "Pour enregistrer, le modèle doit avoir un nom, une année de début et de fin et au moins un site. Rien n'est enregistré avant de cliquer sur l'un de ces boutons."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2493,7 +2493,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save à la dernière étape enregistre un brouillon",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

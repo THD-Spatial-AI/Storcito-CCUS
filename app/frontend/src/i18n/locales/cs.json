@@ -1700,9 +1700,9 @@
         "tip": "Zkuste zadat název lokace pro zobrazení okamžitých výsledků"
       },
       "save": {
-        "title": "Vytvořit Simulaci",
-        "description": "Jakmile vše nakonfigurujete, klikněte zde pro vytvoření modelu CCUS simulace a spuštění analýzy.",
-        "tip": "Všechna pole musí být vyplněna, než budete moci uložit"
+        "title": "Uložit nebo spustit",
+        "description": "Save uloží model jako koncept. Objeví se na kartě Koncepty a později ho můžete otevřít a pokračovat v úpravách. Save & run ho uloží a spustí výpočet.",
+        "tip": "Pro uložení potřebuje model název, počáteční a koncový rok a alespoň jednu lokalitu. Nic se neuloží, dokud nekliknete na jedno z těchto tlačítek."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2503,7 +2503,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save v posledním kroku uloží koncept",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

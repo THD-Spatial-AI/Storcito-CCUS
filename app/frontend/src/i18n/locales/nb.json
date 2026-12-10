@@ -1893,9 +1893,9 @@
         "tip": "Prøv å skrive et stedsnavn for å se treff med en gang"
       },
       "save": {
-        "title": "Opprett simulering",
-        "description": "Når alt er konfigurert, klikker du her for å opprette CCUS-simuleringsmodellen og starte analysen.",
-        "tip": "Alle feltene må fylles ut før du kan lagre"
+        "title": "Lagre eller kjør",
+        "description": "Lagre lagrer modellen som utkast. Den vises i fanen Utkast, og du kan åpne den senere og fortsette å redigere. Lagre og kjør lagrer den og starter beregningen.",
+        "tip": "For å lagre trenger modellen et navn, start- og sluttår og minst ett anlegg. Ingenting lagres før du klikker på en av disse knappene."
       },
       "calculationStatus": {
         "title": "Beregningsstatus",
@@ -2489,7 +2489,7 @@
       "introTitle": "Ny analysemodell",
       "introSubtitle": "La oss sette opp simuleringen din",
       "introDesc": "Seks veiledede trinn for å definere området, kontrollere inndata og starte en analysekjøring.",
-      "introProgressSaved": "Fremdriften lagres underveis",
+      "introProgressSaved": "Lagre i siste steg lagrer et utkast",
       "introDontShow": "Ikke vis denne introduksjonen igjen",
       "introCancel": "Avbryt",
       "introStart": "Kom i gang",

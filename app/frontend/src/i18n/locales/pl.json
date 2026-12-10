@@ -1700,9 +1700,9 @@
         "tip": "Spróbuj wpisać nazwę lokalizacji, aby zobaczyć natychmiastowe wyniki"
       },
       "save": {
-        "title": "Utwórz Symulację",
-        "description": "Po skonfigurowaniu wszystkiego, kliknij tutaj, aby utworzyć model symulacji CCUS i rozpocząć analizę.",
-        "tip": "Wszystkie pola muszą być wypełnione, zanim będziesz mógł zapisać"
+        "title": "Zapisz lub uruchom",
+        "description": "Save zapisuje model jako wersję roboczą. Pojawia się w zakładce Szkice i można go później otworzyć, aby kontynuować edycję. Save & run zapisuje go i uruchamia obliczenia.",
+        "tip": "Aby zapisać, model musi mieć nazwę, rok początkowy i końcowy oraz co najmniej jedną lokalizację. Nic nie zostanie zapisane, dopóki nie klikniesz jednego z tych przycisków."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2503,7 +2503,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save w ostatnim kroku zapisuje szkic",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

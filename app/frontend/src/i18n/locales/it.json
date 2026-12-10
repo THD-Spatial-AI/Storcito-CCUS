@@ -1696,9 +1696,9 @@
         "tip": "Prova a digitare un nome di posizione per vedere risultati istantanei"
       },
       "save": {
-        "title": "Crea Simulazione",
-        "description": "Una volta configurato tutto, clicca qui per creare il tuo modello di simulazione CCUS e avviare l'analisi.",
-        "tip": "Tutti i campi devono essere completati prima di poter salvare"
+        "title": "Salva o avvia",
+        "description": "Save salva il modello come bozza. Compare nella scheda Bozze e puoi riaprirlo in seguito per continuare a modificarlo. Save & run lo salva e avvia il calcolo.",
+        "tip": "Per salvare, il modello deve avere un nome, un anno di inizio e di fine e almeno un sito. Nulla viene salvato finché non clicchi uno di questi pulsanti."
       },
       "calculationStatus": {
         "title": "Calculation status",
@@ -2499,7 +2499,7 @@
       "introTitle": "New analysis model",
       "introSubtitle": "Let's set up your simulation",
       "introDesc": "Six guided steps to define your area, validate inputs and launch a analysis run.",
-      "introProgressSaved": "Your progress is saved as you go",
+      "introProgressSaved": "Save nell'ultimo passaggio salva una bozza",
       "introDontShow": "Don't show this intro again",
       "introCancel": "Cancel",
       "introStart": "Get started",

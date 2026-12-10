@@ -380,7 +380,7 @@ const IntroCard: FC<{
                 <div className="space-y-2">
                     <div className="flex items-center gap-2 text-[11px] text-muted-foreground">
                         <span className="inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                        {t("configurator.stepper.introProgressSaved", "Your progress is saved as you go")}
+                        {t("configurator.stepper.introProgressSaved", "Save on the last step keeps a draft")}
                     </div>
                     <label className="flex cursor-pointer items-center gap-2 text-[11px] text-foreground">
                         <input
