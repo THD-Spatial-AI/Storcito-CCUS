@@ -283,6 +283,17 @@
 	}
 }
 
+@keyframes md-slide {
+	from {
+		opacity: 0;
+		transform: translateX(var(--md-slide-from, 48px));
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
 @keyframes md-skeleton {
 	0%, 100% { opacity: 1; }
 	50% { opacity: 0.45; }
@@ -294,6 +305,10 @@
 
 .md-rise {
 	animation: md-rise 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.md-slide {
+	animation: md-slide 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .md-row-in {
@@ -318,6 +333,7 @@
 @media (prefers-reduced-motion: reduce) {
 	.md-fade-in,
 	.md-rise,
+	.md-slide,
 	.md-row-in,
 	.md-skeleton {
 		animation: none;

@@ -35,7 +35,7 @@ export const WizardStepBar: FC<WizardStepBarProps> = ({ step, completed, editMod
                                 title={title}
                                 className={cn(
                                     "flex items-center gap-1.5 rounded-lg px-2 py-1 text-xs transition-colors duration-150",
-                                    isCurrent && "bg-primary/10 font-semibold text-primary",
+                                    isCurrent && "bg-primary font-semibold text-primary-foreground shadow-sm",
                                     !isCurrent && reachable && "text-muted-foreground hover:bg-muted hover:text-foreground",
                                     !reachable && "cursor-not-allowed text-muted-foreground/40",
                                 )}
@@ -43,22 +43,32 @@ export const WizardStepBar: FC<WizardStepBarProps> = ({ step, completed, editMod
                                 <span
                                     className={cn(
                                         "flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full text-[10px] font-semibold tabular-nums",
-                                        isCurrent && "bg-primary text-primary-foreground",
+                                        isCurrent && "bg-primary-foreground text-primary",
                                         isDone && "bg-primary/20 text-primary",
                                         !isCurrent && !isDone && "border border-border text-muted-foreground",
                                     )}
                                 >
                                     {isDone ? <Check className="h-2.5 w-2.5" /> : layer.id}
                                 </span>
-                                <span className="hidden whitespace-nowrap md:inline">{title}</span>
+                                <span className={cn("whitespace-nowrap", !isCurrent && "hidden md:inline")}>{title}</span>
                             </button>
                             {index < LAYERS.length - 1 && (
-                                <ChevronRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground/40" aria-hidden="true" />
+                                <ChevronRight
+                                    className={cn("h-3.5 w-3.5 shrink-0", isDone ? "text-primary" : "text-muted-foreground/40")}
+                                    aria-hidden="true"
+                                />
                             )}
                         </li>
                     );
                 })}
             </ol>
+            {/* progress line */}
+            <div className="mt-1 h-0.5 overflow-hidden rounded-full bg-muted">
+                <div
+                    className="h-full bg-primary transition-[width] duration-500 ease-out motion-reduce:transition-none"
+                    style={{ width: `${(step / LAYERS.length) * 100}%` }}
+                />
+            </div>
         </nav>
     );
 };

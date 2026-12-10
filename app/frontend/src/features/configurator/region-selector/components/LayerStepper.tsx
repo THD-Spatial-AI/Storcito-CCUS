@@ -1,4 +1,4 @@
-import { useEffect, useMemo, type ChangeEvent, type FC } from "react";
+import { useEffect, useMemo, useRef, type ChangeEvent, type CSSProperties, type FC } from "react";
 import { ChevronLeft, ChevronRight, Loader2, CheckCircle2, Sparkles, X, Play } from "lucide-react";
 import { useTranslation } from "@/i18n";
 import { cn } from "@/lib/utils";
@@ -58,6 +58,14 @@ export const LayerStepper: FC<LayerStepperProps> = ({
         setStep,
     } = wizard;
     const { t } = useTranslation();
+    // slide by direction
+    const lastStep = useRef(step);
+    const slideFrom = useRef("48px");
+    if (lastStep.current !== step) {
+        slideFrom.current = step > lastStep.current ? "48px" : "-48px";
+        lastStep.current = step;
+    }
+    const slideStyle = { "--md-slide-from": slideFrom.current } as CSSProperties;
 
     useEffect(() => {
         onStepChange?.(hasStarted ? step : 0);
@@ -161,7 +169,7 @@ export const LayerStepper: FC<LayerStepperProps> = ({
         <>
             {/* One-line header. */}
             {isMapStep ? (
-                <header className="md-rise mb-2 flex items-baseline gap-2">
+                <header key={step} style={slideStyle} className="md-slide mb-2 flex items-baseline gap-2">
                     <h2 className="text-sm font-semibold tracking-tight text-foreground">
                         {t(currentLayer.titleKey, currentLayer.title)}
                     </h2>
@@ -170,7 +178,7 @@ export const LayerStepper: FC<LayerStepperProps> = ({
                     </span>
                 </header>
             ) : (
-                <header className="md-rise mb-8 text-center">
+                <header key={step} style={slideStyle} className="md-slide mb-8 text-center">
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                         {t("configurator.stepper.stepOf", `Step ${step} of ${LAYER_COUNT}`, { step, total: LAYER_COUNT })}
                     </p>
@@ -184,7 +192,7 @@ export const LayerStepper: FC<LayerStepperProps> = ({
             )}
 
             {/* Keyed for motion. */}
-            <section key={step} className="md-rise">
+            <section key={step} style={slideStyle} className="md-slide">
                 {step === 1 && <Layer1ModelInit ctx={ctx} />}
                 {step === 2 && <Layer2NodeSelect ctx={ctx} />}
                 {step === 3 && <Layer3Routes ctx={ctx} />}
