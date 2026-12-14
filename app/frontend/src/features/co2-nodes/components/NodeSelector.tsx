@@ -26,7 +26,7 @@ import { CategoryRow } from "./selector/CategoryRow";
 import { EMITTER_COLOR, SINK_COLOR } from "../hooks/useNodeOLLayers";
 import { FilterSection } from "./selector/FilterSection";
 import { LocationRows } from "./selector/LocationRows";
-import { sameRange } from "./selector/shared";
+import { checkboxClass, sameRange } from "./selector/shared";
 
 // Sink label fallbacks.
 const CATEGORY_LABELS: Record<string, string> = {
@@ -293,6 +293,10 @@ export const NodeSelector: FC<NodeSelectorProps> = ({ selectedIds, onChange }) =
   };
 
   const categoryLabel = (category: string) => t(`co2Nodes.types.${category}`, CATEGORY_LABELS[category] ?? category);
+  // top matches, biggest first
+  const searchHits = search.trim()
+    ? [...filtered].sort((a, b) => (b.annual_flux ?? 0) - (a.annual_flux ?? 0)).slice(0, 8)
+    : [];
   const pickedIn = (category: string) =>
     (facilitiesByCategory.get(category) ?? []).reduce((sum, node) => sum + (isSelected(node) ? 1 : 0), 0);
 
@@ -396,6 +400,24 @@ export const NodeSelector: FC<NodeSelectorProps> = ({ selectedIds, onChange }) =
         </div>
         <AdvancedFilters nodes={nodes} />
       </div>
+
+      {searchHits.length > 0 && (
+        <ul className="divide-y divide-border/60 overflow-hidden rounded-xl border border-border bg-card">
+          {searchHits.map((node) => (
+            <li key={node.id} className={isSelected(node) ? "bg-primary/5" : "hover:bg-muted/40"}>
+              <label className="flex cursor-pointer items-center gap-3 px-3 py-2">
+                <input type="checkbox" checked={isSelected(node)} onChange={() => toggleNode(node)} className={checkboxClass} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm text-foreground">{node.node_name || node.node_id}</span>
+                  <span className="block truncate text-xs text-muted-foreground">
+                    {[categoryLabel(nodeCategory(node)), node.municipality?.trim(), node.country_code].filter(Boolean).join(" · ")}
+                  </span>
+                </span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      )}
 
       {/* Map-linked filters. */}
       <div className="space-y-2">
