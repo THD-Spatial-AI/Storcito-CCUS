@@ -2712,6 +2712,7 @@
       "low": "Basso"
     },
     "clearSelection": "Cancella selezione",
+    "removeSite": "Rimuovi {{name}}",
     "selectHint": "Nessuna selezione. Spunta i siti qui sotto o cliccali sulla mappa.",
     "searchIn": "Cerca in {{name}}…",
     "showSites": "Mostra siti",

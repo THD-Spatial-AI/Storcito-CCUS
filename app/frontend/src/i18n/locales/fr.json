@@ -2706,6 +2706,7 @@
       "low": "Faible"
     },
     "clearSelection": "Effacer la sélection",
+    "removeSite": "Retirer {{name}}",
     "selectHint": "Rien de sélectionné. Cochez des sites ci-dessous ou cliquez-les sur la carte.",
     "searchIn": "Rechercher dans {{name}}…",
     "showSites": "Afficher les sites",

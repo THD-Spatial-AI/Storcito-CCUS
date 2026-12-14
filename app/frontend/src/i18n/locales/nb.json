@@ -2737,6 +2737,7 @@
       "low": "Lav"
     },
     "clearSelection": "Fjern valg",
+    "removeSite": "Fjern {{name}}",
     "selectHint": "Ingenting er valgt ennå. Kryss av anlegg nedenfor eller klikk på dem i kartet.",
     "searchIn": "Søk i {{name}}…",
     "showSites": "Vis anlegg",

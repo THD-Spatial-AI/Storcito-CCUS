@@ -2706,6 +2706,7 @@
       "low": "Bajo"
     },
     "clearSelection": "Borrar selección",
+    "removeSite": "Quitar {{name}}",
     "selectHint": "Nada seleccionado aún. Marque sitios abajo o haga clic en ellos en el mapa.",
     "searchIn": "Buscar en {{name}}…",
     "showSites": "Mostrar sitios",

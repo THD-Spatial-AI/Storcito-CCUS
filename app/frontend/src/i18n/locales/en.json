@@ -2742,6 +2742,7 @@
       "low": "Low"
     },
     "clearSelection": "Clear selection",
+    "removeSite": "Remove {{name}}",
     "selectHint": "Nothing selected yet. Tick sites below or click them on the map.",
     "searchIn": "Search in {{name}}…",
     "showSites": "Show sites",

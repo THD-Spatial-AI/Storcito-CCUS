@@ -2747,6 +2747,7 @@
       "low": "Laag"
     },
     "clearSelection": "Selectie wissen",
+    "removeSite": "{{name}} verwijderen",
     "selectHint": "Nog niets geselecteerd. Vink locaties hieronder aan of klik ze op de kaart.",
     "searchIn": "Zoeken in {{name}}…",
     "showSites": "Locaties tonen",

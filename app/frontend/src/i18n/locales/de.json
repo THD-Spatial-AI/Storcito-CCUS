@@ -2737,6 +2737,7 @@
       "low": "Niedrig"
     },
     "clearSelection": "Auswahl löschen",
+    "removeSite": "{{name}} entfernen",
     "selectHint": "Noch nichts ausgewählt. Standorte unten ankreuzen oder auf der Karte anklicken.",
     "searchIn": "In {{name}} suchen…",
     "showSites": "Standorte zeigen",

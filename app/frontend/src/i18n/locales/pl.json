@@ -2716,6 +2716,7 @@
       "low": "Niskie"
     },
     "clearSelection": "Wyczyść wybór",
+    "removeSite": "Usuń {{name}}",
     "selectHint": "Nic nie wybrano. Zaznacz obiekty poniżej lub kliknij je na mapie.",
     "searchIn": "Szukaj w {{name}}…",
     "showSites": "Pokaż obiekty",

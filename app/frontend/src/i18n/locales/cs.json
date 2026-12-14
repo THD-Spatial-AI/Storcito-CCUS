@@ -2716,6 +2716,7 @@
       "low": "Nízké"
     },
     "clearSelection": "Zrušit výběr",
+    "removeSite": "Odebrat {{name}}",
     "selectHint": "Zatím nic nevybráno. Zaškrtněte místa níže nebo je klikněte na mapě.",
     "searchIn": "Hledat v {{name}}…",
     "showSites": "Zobrazit místa",

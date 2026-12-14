@@ -2702,6 +2702,7 @@
       "low": "Baixo"
     },
     "clearSelection": "Limpar seleção",
+    "removeSite": "Remover {{name}}",
     "selectHint": "Nada selecionado. Marque locais abaixo ou clique neles no mapa.",
     "searchIn": "Pesquisar em {{name}}…",
     "showSites": "Mostrar locais",
